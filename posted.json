@@ -303,7 +303,8 @@
       "OpenSet LLM: Self-hosted local LLM inference that replaces your OpenAI API subscription",
       "ARTEX: Self-hosted AI penetration testing that replaces paid pentest services",
       "Your checkout trusts the price the browser sends",
-      "RegisterHub \u2013 Automate account registrations to replace manual sign\u2011ups"
+      "RegisterHub \u2013 Automate account registrations to replace manual sign\u2011ups",
+      "The open-source download manager that replaces paid torrent accelerators"
     ]
   },
   "uploads": [
@@ -6663,6 +6664,32 @@
       "linkedin_post_id": "6b0a9879057799d308b201dd",
       "archetype": "StarRising",
       "ts": "2026-11-28T09:01:18"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "The open-source download manager that replaces paid torrent accelerators",
+      "title": "Free Torrent Accelerator? Meet MisterDownloadManager \u2013 Open Source Power!",
+      "question": "What is anefzaoui/misterdownloadmanager and should I run it?",
+      "question_id": null,
+      "question_url": null,
+      "rescue": null,
+      "rescue_format": null,
+      "mode": "star_rising",
+      "repo": "anefzaoui/misterdownloadmanager",
+      "repo_url": "https://github.com/anefzaoui/misterdownloadmanager",
+      "repo_stars": 19217,
+      "repo_replaces": "Paid download accelerators",
+      "youtube": "sHvYO3pTRlE",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b0b10825e276ead9fbe510b",
+      "tiktok_caption": "Free Torrent Accelerator? Meet MisterDownloadManager \u2013 Open Source Power!\n\nDiscover how MisterDownloadManager outshines paid torrent boosters with blazing speed and zero cost. Hit follow for more open\u2011source hacks and tutorials!\n\nanefzaoui/misterdownloadmanager: https://github.com/anefzaoui/misterdownloadmanager\n\n#opensource #torrent #downloadmanager #nocodefounder #freetech",
+      "instagram": true,
+      "instagram_post_id": "6b0b108d6deb644351c68d71",
+      "linkedin": true,
+      "linkedin_post_id": "6b0b10986deb644351c69286",
+      "archetype": "mpt",
+      "ts": "2026-11-28T17:33:51"
     }
   ],
   "repos": {
@@ -6847,7 +6874,8 @@
       "peach-mitao/peach",
       "opensetlabs/openset-llm",
       "BaaRai/ARTEX",
-      "waw666waw666/RegisterHub"
+      "waw666waw666/RegisterHub",
+      "anefzaoui/misterdownloadmanager"
     ]
   },
   "modes": {
@@ -7085,6 +7113,7 @@
       "star_rising",
       "star_rising",
       "rescue",
+      "star_rising",
       "star_rising"
     ]
   },

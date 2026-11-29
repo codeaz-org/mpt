@@ -306,7 +306,8 @@
       "RegisterHub \u2013 Automate account registrations to replace manual sign\u2011ups",
       "The open-source download manager that replaces paid torrent accelerators",
       "Launch checklist #15: The server rejects bad data, not just the form",
-      "Validate a Problem on a Budget: Free Tools Workflow"
+      "Validate a Problem on a Budget: Free Tools Workflow",
+      "What Happens When You Buy an Etsy Item From a Shop With No Sales?"
     ]
   },
   "uploads": [
@@ -6744,6 +6745,32 @@
       "linkedin_post_id": "6b0be460247644ad4c3f9458",
       "archetype": "mpt",
       "ts": "2026-11-29T08:37:28"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "What Happens When You Buy an Etsy Item From a Shop With No Sales?",
+      "title": "Mystery Sale: Buying From an Etsy Shop With Zero Sales!",
+      "question": "I Bought Etsy Products With 0 Sales",
+      "question_id": "yt:sP2RHlT9hUc",
+      "question_url": "https://youtube.com/watch?v=sP2RHlT9hUc",
+      "rescue": null,
+      "rescue_format": null,
+      "mode": "question",
+      "repo": null,
+      "repo_url": null,
+      "repo_stars": null,
+      "repo_replaces": null,
+      "youtube": "hnP3NECtEc0",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b0c6f16f3fb62025657ec13",
+      "tiktok_caption": "Mystery Sale: Buying From an Etsy Shop With Zero Sales!\n\nEver wondered what happens when you click \u2018Buy\u2019 on a shop with no sales? Watch the surprise unfold and learn the truth behind Etsy\u2019s hidden corners. Follow for more Etsy hacks!\n\n#etsyhacks #shopsecrets #etsytips #etsymystery #onlineshopping",
+      "instagram": true,
+      "instagram_post_id": "6b0c6f21f3fb62025657f066",
+      "linkedin": true,
+      "linkedin_post_id": "6b0c6f2c7409e3e8629fa834",
+      "archetype": "QuestionAnswer",
+      "ts": "2026-11-29T18:29:39"
     }
   ],
   "repos": {
@@ -6929,7 +6956,9 @@
       "opensetlabs/openset-llm",
       "BaaRai/ARTEX",
       "waw666waw666/RegisterHub",
-      "anefzaoui/misterdownloadmanager"
+      "anefzaoui/misterdownloadmanager",
+      "influxdata/telegraf",
+      "keystonejs/keystone"
     ]
   },
   "modes": {
@@ -7170,6 +7199,7 @@
       "star_rising",
       "star_rising",
       "rescue",
+      "question",
       "question"
     ]
   },

@@ -307,7 +307,8 @@
       "The open-source download manager that replaces paid torrent accelerators",
       "Launch checklist #15: The server rejects bad data, not just the form",
       "Validate a Problem on a Budget: Free Tools Workflow",
-      "What Happens When You Buy an Etsy Item From a Shop With No Sales?"
+      "What Happens When You Buy an Etsy Item From a Shop With No Sales?",
+      "Your app was fast with 10 users and crawls with 1,000 rows"
     ]
   },
   "uploads": [
@@ -6771,6 +6772,32 @@
       "linkedin_post_id": "6b0c6f2c7409e3e8629fa834",
       "archetype": "QuestionAnswer",
       "ts": "2026-11-29T18:29:39"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "Your app was fast with 10 users and crawls with 1,000 rows",
+      "title": "App slows dramatically when scaling from 10 to 1,000 rows",
+      "question": "My app has this problem: Your app was fast with 10 users and crawls with 1,000 rows. What is going on and how do I fix it?",
+      "question_id": null,
+      "question_url": null,
+      "rescue": "slow-no-index",
+      "rescue_format": "explainer",
+      "mode": "rescue",
+      "repo": null,
+      "repo_url": null,
+      "repo_stars": null,
+      "repo_replaces": null,
+      "youtube": "6aKAtjbAopM",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b0cb3f3fdca5b48941201fa",
+      "tiktok_caption": "App slows dramatically when scaling from 10 to 1,000 rows\n\nYour app was fast with 10 users and crawls with 1,000 rows. Without indexes on the columns you filter and sort by, the database reads every row on every request. It is invisible with test data and painful with real data.\n\nBuilt your app with Lovable, Bolt, v0 or Replit and it keeps breaking? Get it audited: https://rescue.codeaz.org\n\n#lovable #boltnew #supabase #vibecoding #nocode",
+      "instagram": true,
+      "instagram_post_id": "6b0cb3fe3e3c740122f722a7",
+      "linkedin": true,
+      "linkedin_post_id": "6b0cb408f3fb620256782576",
+      "archetype": "mpt",
+      "ts": "2026-11-29T23:23:28"
     }
   ],
   "repos": {
@@ -7200,7 +7227,8 @@
       "star_rising",
       "rescue",
       "question",
-      "question"
+      "question",
+      "rescue"
     ]
   },
   "rescue": {
@@ -7233,7 +7261,8 @@
         "double-charge",
         "service-role-in-frontend",
         "stripe-success-page",
-        "auth-redirect-localhost"
+        "auth-redirect-localhost",
+        "slow-no-index"
       ],
       "check": [
         "edge-function-no-auth",

@@ -305,7 +305,8 @@
       "Your checkout trusts the price the browser sends",
       "RegisterHub \u2013 Automate account registrations to replace manual sign\u2011ups",
       "The open-source download manager that replaces paid torrent accelerators",
-      "Launch checklist #15: The server rejects bad data, not just the form"
+      "Launch checklist #15: The server rejects bad data, not just the form",
+      "Validate a Problem on a Budget: Free Tools Workflow"
     ]
   },
   "uploads": [
@@ -6717,6 +6718,32 @@
       "linkedin_post_id": "6b0b5edbc2c05b6cf4acbe14",
       "archetype": "RescueSplit",
       "ts": "2026-11-28T23:07:47"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "Validate a Problem on a Budget: Free Tools Workflow",
+      "title": "Validate Your Problem on a Budget with Free Tools\u2014No Cash Needed!",
+      "question": "What's the cheapest way you've validated a problem before building anything?",
+      "question_id": "reddit:1y6pq7g",
+      "question_url": "https://reddit.com/r/nocode/comments/1y6pq7g/whats_the_cheapest_way_youve_validated_a_problem/",
+      "rescue": null,
+      "rescue_format": null,
+      "mode": "question",
+      "repo": null,
+      "repo_url": null,
+      "repo_stars": null,
+      "repo_replaces": null,
+      "youtube": "8SuOejg66bc",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b0be44b247644ad4c3f8de9",
+      "tiktok_caption": "Validate Your Problem on a Budget with Free Tools\u2014No Cash Needed!\n\nLearn how to test your startup idea using zero-cost tools and a smart workflow that saves you time and money. Hit follow for more budget\u2011friendly startup hacks!\n\n#nocodefounder #startuphacks #budgetvalidation #ideatest #freetools",
+      "instagram": true,
+      "instagram_post_id": "6b0be45626fc92a50f0e2c9b",
+      "linkedin": true,
+      "linkedin_post_id": "6b0be460247644ad4c3f9458",
+      "archetype": "mpt",
+      "ts": "2026-11-29T08:37:28"
     }
   ],
   "repos": {
@@ -7142,7 +7169,8 @@
       "rescue",
       "star_rising",
       "star_rising",
-      "rescue"
+      "rescue",
+      "question"
     ]
   },
   "rescue": {

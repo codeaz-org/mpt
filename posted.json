@@ -308,7 +308,8 @@
       "Launch checklist #15: The server rejects bad data, not just the form",
       "Validate a Problem on a Budget: Free Tools Workflow",
       "What Happens When You Buy an Etsy Item From a Shop With No Sales?",
-      "Your app was fast with 10 users and crawls with 1,000 rows"
+      "Your app was fast with 10 users and crawls with 1,000 rows",
+      "Magpie: Self-hosted hub that replaces multiple AI SaaS subscriptions"
     ]
   },
   "uploads": [
@@ -6798,6 +6799,32 @@
       "linkedin_post_id": "6b0cb408f3fb620256782576",
       "archetype": "mpt",
       "ts": "2026-11-29T23:23:28"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "Magpie: Self-hosted hub that replaces multiple AI SaaS subscriptions",
+      "title": "Magpie: One Hub to Rule All AI SaaS\u2014Self\u2011Hosted!",
+      "question": "What is yetone/magpie and should I run it?",
+      "question_id": null,
+      "question_url": null,
+      "rescue": null,
+      "rescue_format": null,
+      "mode": "star_rising",
+      "repo": "yetone/magpie",
+      "repo_url": "https://github.com/yetone/magpie",
+      "repo_stars": 43706,
+      "repo_replaces": "Claude, ChatGPT, Copilot, GLM, Kimi",
+      "youtube": "xRQg_9liiqU",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b0df44d781fd717b299c3e5",
+      "tiktok_caption": "Magpie: One Hub to Rule All AI SaaS\u2014Self\u2011Hosted!\n\nDiscover how Magpie can replace dozens of AI SaaS subscriptions with a single self\u2011hosted solution. Try it today and reclaim control over your AI stack\u2014follow for more open\u2011source insights!\n\nyetone/magpie: https://github.com/yetone/magpie\n\n#magpie #opensource #aiproductivity #selfhosted #nocode",
+      "instagram": true,
+      "instagram_post_id": "6b0df458de24adde91fd407b",
+      "linkedin": true,
+      "linkedin_post_id": "6b0df4636ce35db846ae1e43",
+      "archetype": "StarRising",
+      "ts": "2026-11-30T22:10:14"
     }
   ],
   "repos": {
@@ -6985,7 +7012,8 @@
       "waw666waw666/RegisterHub",
       "anefzaoui/misterdownloadmanager",
       "influxdata/telegraf",
-      "keystonejs/keystone"
+      "keystonejs/keystone",
+      "yetone/magpie"
     ]
   },
   "modes": {
@@ -7228,7 +7256,8 @@
       "rescue",
       "question",
       "question",
-      "rescue"
+      "rescue",
+      "star_rising"
     ]
   },
   "rescue": {

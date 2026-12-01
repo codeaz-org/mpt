@@ -309,7 +309,8 @@
       "Validate a Problem on a Budget: Free Tools Workflow",
       "What Happens When You Buy an Etsy Item From a Shop With No Sales?",
       "Your app was fast with 10 users and crawls with 1,000 rows",
-      "Magpie: Self-hosted hub that replaces multiple AI SaaS subscriptions"
+      "Magpie: Self-hosted hub that replaces multiple AI SaaS subscriptions",
+      "The self-hosted Cypress testing platform that replaces paid Cypress Cloud"
     ]
   },
   "uploads": [
@@ -6825,6 +6826,32 @@
       "linkedin_post_id": "6b0df4636ce35db846ae1e43",
       "archetype": "StarRising",
       "ts": "2026-11-30T22:10:14"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "The self-hosted Cypress testing platform that replaces paid Cypress Cloud",
+      "title": "Free & Self\u2011Hosted Cypress \u2013 No Cloud Fees!",
+      "question": "What is cypress-io/cypress and should I run it?",
+      "question_id": null,
+      "question_url": null,
+      "rescue": null,
+      "rescue_format": null,
+      "mode": "star_rising",
+      "repo": "cypress-io/cypress",
+      "repo_url": "https://github.com/cypress-io/cypress",
+      "repo_stars": 51059,
+      "repo_replaces": "paid Cypress Cloud",
+      "youtube": "BnIyUcinjz0",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b0e819a15153606512f7e45",
+      "tiktok_caption": "Free & Self\u2011Hosted Cypress \u2013 No Cloud Fees!\n\nDiscover how to run Cypress tests on your own servers, cutting out the cost of Cypress Cloud. Set up, secure, and scale your tests with this open\u2011source solution today. Follow for more tips!\n\ncypress-io/cypress: https://github.com/cypress-io/cypress\n\n#cypress #opensource #testing #devops #nocode",
+      "instagram": true,
+      "instagram_post_id": "6b0e81a5dc7b624937ae52ec",
+      "linkedin": true,
+      "linkedin_post_id": "6b0e81afd74abf6991d5eeb9",
+      "archetype": "StarRising",
+      "ts": "2026-12-01T08:13:10"
     }
   ],
   "repos": {
@@ -7013,7 +7040,8 @@
       "anefzaoui/misterdownloadmanager",
       "influxdata/telegraf",
       "keystonejs/keystone",
-      "yetone/magpie"
+      "yetone/magpie",
+      "cypress-io/cypress"
     ]
   },
   "modes": {
@@ -7257,6 +7285,7 @@
       "question",
       "question",
       "rescue",
+      "star_rising",
       "star_rising"
     ]
   },

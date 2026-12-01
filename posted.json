@@ -310,7 +310,8 @@
       "What Happens When You Buy an Etsy Item From a Shop With No Sales?",
       "Your app was fast with 10 users and crawls with 1,000 rows",
       "Magpie: Self-hosted hub that replaces multiple AI SaaS subscriptions",
-      "The self-hosted Cypress testing platform that replaces paid Cypress Cloud"
+      "The self-hosted Cypress testing platform that replaces paid Cypress Cloud",
+      "Your app fails silently, so you only hear about bugs from angry users"
     ]
   },
   "uploads": [
@@ -6852,6 +6853,32 @@
       "linkedin_post_id": "6b0e81afd74abf6991d5eeb9",
       "archetype": "StarRising",
       "ts": "2026-12-01T08:13:10"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "Your app fails silently, so you only hear about bugs from angry users",
+      "title": "App fails silently: bugs only surface when users complain",
+      "question": "How do I check whether my app has this problem: Your app fails silently, so you only hear about bugs from angry users?",
+      "question_id": null,
+      "question_url": null,
+      "rescue": "errors-swallowed",
+      "rescue_format": "check",
+      "mode": "rescue",
+      "repo": null,
+      "repo_url": null,
+      "repo_stars": null,
+      "repo_replaces": null,
+      "youtube": "8iJC9MCdXuY",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b0f00d5688e0d5418439a63",
+      "tiktok_caption": "App fails silently: bugs only surface when users complain\n\nHow to check your own app for this: your app fails silently, so you only hear about bugs from angry users. If errors are caught and ignored, the user sees nothing and you get no record. You cannot fix what you cannot see.\n\nBuilt your app with Lovable, Bolt, v0 or Replit and it keeps breaking? Get it audited: https://rescue.codeaz.org\n\n#lovable #boltnew #supabase #vibecoding #nocode",
+      "instagram": true,
+      "instagram_post_id": "6b0f00e08dbacba4d49104b7",
+      "linkedin": true,
+      "linkedin_post_id": "6b0f00eabfb4e8cc1238994c",
+      "archetype": "RescueSplit",
+      "ts": "2026-12-01T17:16:02"
     }
   ],
   "repos": {
@@ -7286,7 +7313,8 @@
       "question",
       "rescue",
       "star_rising",
-      "star_rising"
+      "star_rising",
+      "rescue"
     ]
   },
   "rescue": {
@@ -7337,7 +7365,9 @@
         "vite-env-exposed",
         "no-backups",
         "no-version-control",
-        "double-charge"
+        "double-charge",
+        "no-rate-limit",
+        "errors-swallowed"
       ],
       "prompt_fix": [
         "vite-env-exposed",

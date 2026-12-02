@@ -311,7 +311,8 @@
       "Your app was fast with 10 users and crawls with 1,000 rows",
       "Magpie: Self-hosted hub that replaces multiple AI SaaS subscriptions",
       "The self-hosted Cypress testing platform that replaces paid Cypress Cloud",
-      "Your app fails silently, so you only hear about bugs from angry users"
+      "Your app fails silently, so you only hear about bugs from angry users",
+      "Invobook: Self-hosted invoicing and time-tracking that replaces paid SaaS"
     ]
   },
   "uploads": [
@@ -6879,6 +6880,32 @@
       "linkedin_post_id": "6b0f00eabfb4e8cc1238994c",
       "archetype": "RescueSplit",
       "ts": "2026-12-01T17:16:02"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "Invobook: Self-hosted invoicing and time-tracking that replaces paid SaaS",
+      "title": "Say Goodbye to SaaS: Invobook Self\u2011Hosted Invoicing & Time\u2011Tracking",
+      "question": "What is Hasnayeen/invobook and should I run it?",
+      "question_id": null,
+      "question_url": null,
+      "rescue": null,
+      "rescue_format": null,
+      "mode": "star_rising",
+      "repo": "Hasnayeen/invobook",
+      "repo_url": "https://github.com/Hasnayeen/invobook",
+      "repo_stars": 2234,
+      "repo_replaces": "Paid invoicing and time-tracking SaaS",
+      "youtube": "LAnwjw2mBhw",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b0fbd45587c7033f59fa9b3",
+      "tiktok_caption": "Say Goodbye to SaaS: Invobook Self\u2011Hosted Invoicing & Time\u2011Tracking\n\nDiscover how Invobook lets you run invoicing and time\u2011tracking on your own servers, cutting costs and keeping data in your control. Want more open\u2011source hacks? Follow for more insights!\n\nHasnayeen/invobook: https://github.com/Hasnayeen/invobook\n\n#opensource #selfhosted #invoicing #timetracking #nocode",
+      "instagram": true,
+      "instagram_post_id": "6b0fbd5043b88a018ed09d28",
+      "linkedin": true,
+      "linkedin_post_id": "6b0fbd5adaec19e797f5aa4e",
+      "archetype": "StarRising",
+      "ts": "2026-12-02T06:40:01"
     }
   ],
   "repos": {
@@ -7068,7 +7095,8 @@
       "influxdata/telegraf",
       "keystonejs/keystone",
       "yetone/magpie",
-      "cypress-io/cypress"
+      "cypress-io/cypress",
+      "Hasnayeen/invobook"
     ]
   },
   "modes": {
@@ -7314,7 +7342,8 @@
       "rescue",
       "star_rising",
       "star_rising",
-      "rescue"
+      "rescue",
+      "star_rising"
     ]
   },
   "rescue": {

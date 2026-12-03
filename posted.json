@@ -313,7 +313,8 @@
       "The self-hosted Cypress testing platform that replaces paid Cypress Cloud",
       "Your app fails silently, so you only hear about bugs from angry users",
       "Invobook: Self-hosted invoicing and time-tracking that replaces paid SaaS",
-      "Qualify Leads Before Calls: A Founder\u2019s Proven Workflow"
+      "Qualify Leads Before Calls: A Founder\u2019s Proven Workflow",
+      "Customers get charged twice when they double-click pay"
     ]
   },
   "uploads": [
@@ -6933,6 +6934,32 @@
       "linkedin_post_id": "6b10348257338ac70adc4c09",
       "archetype": "mpt",
       "ts": "2026-12-02T15:08:24"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "Customers get charged twice when they double-click pay",
+      "title": "Double-Click Pay Charges Customers Twice",
+      "question": "Why hasn't prompting the AI fixed this: Customers get charged twice when they double-click pay?",
+      "question_id": null,
+      "question_url": null,
+      "rescue": "double-charge",
+      "rescue_format": "prompt_fix",
+      "mode": "rescue",
+      "repo": null,
+      "repo_url": null,
+      "repo_stars": null,
+      "repo_replaces": null,
+      "youtube": "HZGsFH_vzAU",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b114e4b8bf2d5522a156acc",
+      "tiktok_caption": "Double-Click Pay Charges Customers Twice\n\nCustomers get charged twice when they double-click pay. Disabling the button helps, but retries and repeated webhooks happen on the server, where the screen fix cannot reach.\n\nBuilt your app with Lovable, Bolt, v0 or Replit and it keeps breaking? Get it audited: https://rescue.codeaz.org\n\n#lovable #boltnew #supabase #vibecoding #nocode",
+      "instagram": true,
+      "instagram_post_id": "6b114e56fef4679ca106cb36",
+      "linkedin": true,
+      "linkedin_post_id": "6b114e61a89de4ba5f57fe17",
+      "archetype": "mpt",
+      "ts": "2026-12-03T11:11:03"
     }
   ],
   "repos": {
@@ -7372,7 +7399,8 @@
       "star_rising",
       "rescue",
       "star_rising",
-      "question"
+      "question",
+      "rescue"
     ]
   },
   "rescue": {
@@ -7443,7 +7471,8 @@
         "edge-function-no-auth",
         "fix-loop",
         "rls-off",
-        "price-from-client"
+        "price-from-client",
+        "double-charge"
       ],
       "question": [
         "rls-off",

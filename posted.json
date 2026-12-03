@@ -314,7 +314,8 @@
       "Your app fails silently, so you only hear about bugs from angry users",
       "Invobook: Self-hosted invoicing and time-tracking that replaces paid SaaS",
       "Qualify Leads Before Calls: A Founder\u2019s Proven Workflow",
-      "Customers get charged twice when they double-click pay"
+      "Customers get charged twice when they double-click pay",
+      "The self-hosted AI platform that replaces your ChatGPT subscription"
     ]
   },
   "uploads": [
@@ -6960,6 +6961,32 @@
       "linkedin_post_id": "6b114e61a89de4ba5f57fe17",
       "archetype": "mpt",
       "ts": "2026-12-03T11:11:03"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "The self-hosted AI platform that replaces your ChatGPT subscription",
+      "title": "Say Goodbye to ChatGPT Subscriptions\u2014Meet LibreChat AI",
+      "question": "What is LibreChat-AI/LibreChat and should I run it?",
+      "question_id": null,
+      "question_url": null,
+      "rescue": null,
+      "rescue_format": null,
+      "mode": "star_rising",
+      "repo": "LibreChat-AI/LibreChat",
+      "repo_url": "https://github.com/LibreChat-AI/LibreChat",
+      "repo_stars": 47799,
+      "repo_replaces": "ChatGPT",
+      "youtube": "fLEj88adi2k",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b11bb34146db81b641dfedf",
+      "tiktok_caption": "Say Goodbye to ChatGPT Subscriptions\u2014Meet LibreChat AI\n\nDiscover how this self\u2011hosted AI platform can replace your ChatGPT subscription, giving you full control and no monthly fees. Dive into the open\u2011source world and start your own AI chatbot today\u2014follow for more tech hacks!\n\nLibreChat-AI/LibreChat: https://github.com/LibreChat-AI/LibreChat\n\n#opensource #aichatbot #selfhosted #nocodefounder #techsavvy",
+      "instagram": true,
+      "instagram_post_id": "6b11bb3f37ed7aeaecd2a931",
+      "linkedin": true,
+      "linkedin_post_id": "6b11bb4a4689bb56a2ce6ed3",
+      "archetype": "mpt",
+      "ts": "2026-12-03T18:55:44"
     }
   ],
   "repos": {
@@ -7151,7 +7178,8 @@
       "yetone/magpie",
       "cypress-io/cypress",
       "Hasnayeen/invobook",
-      "wheresryan22/anatomy"
+      "wheresryan22/anatomy",
+      "LibreChat-AI/LibreChat"
     ]
   },
   "modes": {
@@ -7400,7 +7428,8 @@
       "rescue",
       "star_rising",
       "question",
-      "rescue"
+      "rescue",
+      "star_rising"
     ]
   },
   "rescue": {

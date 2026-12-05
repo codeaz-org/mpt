@@ -317,7 +317,8 @@
       "Customers get charged twice when they double-click pay",
       "The self-hosted AI platform that replaces your ChatGPT subscription",
       "Self-host your website backend on a Raspberry Pi: a step\u2011by\u2011step guide",
-      "Launch checklist #16: Payments cannot be charged twice"
+      "Launch checklist #16: Payments cannot be charged twice",
+      "AutoGPT: Self-hosted AI team that replaces paid content, sales, and ops tools"
     ]
   },
   "uploads": [
@@ -7041,6 +7042,32 @@
       "linkedin_post_id": "6b130c4f8375ebce2d72ef4f",
       "archetype": "mpt",
       "ts": "2026-12-04T18:53:43"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "AutoGPT: Self-hosted AI team that replaces paid content, sales, and ops tools",
+      "title": "AutoGPT: Build a Self\u2011Hosted AI Team to Replace Paid Tools",
+      "question": "What is Significant-Gravitas/AutoGPT and should I run it?",
+      "question_id": null,
+      "question_url": null,
+      "rescue": null,
+      "rescue_format": null,
+      "mode": "star_rising",
+      "repo": "Significant-Gravitas/AutoGPT",
+      "repo_url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "repo_stars": 188281,
+      "repo_replaces": "paid content creation, sales automation, and operations tools",
+      "youtube": "OlQTvwBgpLk",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b13552f440ea31429444a5c",
+      "tiktok_caption": "AutoGPT: Build a Self\u2011Hosted AI Team to Replace Paid Tools\n\nDiscover how this open\u2011source project lets you run a full AI team\u2014content, sales, ops\u2014without costly subscriptions. Try it out and see how much you can save! Follow for more AI hacks.\n\nSignificant-Gravitas/AutoGPT: https://github.com/Significant-Gravitas/AutoGPT\n\n#aiteam #opensource #selfhosted #nocode #productivity",
+      "instagram": true,
+      "instagram_post_id": "6b13553a7dfe7571aa1069b9",
+      "linkedin": true,
+      "linkedin_post_id": "6b135545553e4aa09ccf73e9",
+      "archetype": "StarRising",
+      "ts": "2026-12-05T00:05:00"
     }
   ],
   "repos": {
@@ -7233,7 +7260,8 @@
       "cypress-io/cypress",
       "Hasnayeen/invobook",
       "wheresryan22/anatomy",
-      "LibreChat-AI/LibreChat"
+      "LibreChat-AI/LibreChat",
+      "Significant-Gravitas/AutoGPT"
     ]
   },
   "modes": {
@@ -7485,7 +7513,8 @@
       "rescue",
       "star_rising",
       "question",
-      "rescue"
+      "rescue",
+      "star_rising"
     ]
   },
   "rescue": {

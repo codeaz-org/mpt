@@ -318,7 +318,8 @@
       "The self-hosted AI platform that replaces your ChatGPT subscription",
       "Self-host your website backend on a Raspberry Pi: a step\u2011by\u2011step guide",
       "Launch checklist #16: Payments cannot be charged twice",
-      "AutoGPT: Self-hosted AI team that replaces paid content, sales, and ops tools"
+      "AutoGPT: Self-hosted AI team that replaces paid content, sales, and ops tools",
+      "OpenSearch \u2013 self\u2011hosted search engine that replaces Elastic Cloud"
     ]
   },
   "uploads": [
@@ -7068,6 +7069,32 @@
       "linkedin_post_id": "6b135545553e4aa09ccf73e9",
       "archetype": "StarRising",
       "ts": "2026-12-05T00:05:00"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "OpenSearch \u2013 self\u2011hosted search engine that replaces Elastic Cloud",
+      "title": "OpenSearch: The Self\u2011Hosted Search Engine that Outshines Elastic Cloud",
+      "question": "What is opensearch-project/OpenSearch and should I run it?",
+      "question_id": null,
+      "question_url": null,
+      "rescue": null,
+      "rescue_format": null,
+      "mode": "star_rising",
+      "repo": "opensearch-project/OpenSearch",
+      "repo_url": "https://github.com/opensearch-project/OpenSearch",
+      "repo_stars": 14113,
+      "repo_replaces": "Elastic Cloud",
+      "youtube": "Wzpl4zvioDE",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b13d1bb553e4aa09c0490e4",
+      "tiktok_caption": "OpenSearch: The Self\u2011Hosted Search Engine that Outshines Elastic Cloud\n\nDiscover how OpenSearch lets you host your own powerful search engine without paying for Elastic Cloud. Dive into the features and see why it\u2019s the go\u2011to choice for developers today. Follow for more tech insights!\n\nopensearch-project/OpenSearch: https://github.com/opensearch-project/OpenSearch\n\n#opensearch #selfhosted #searchengine #elasticcloud #developertools",
+      "instagram": true,
+      "instagram_post_id": "6b13d1c5a9e9f3efc019e53d",
+      "linkedin": true,
+      "linkedin_post_id": "6b13d1d0a9e9f3efc019e6f4",
+      "archetype": "StarRising",
+      "ts": "2026-12-05T08:56:23"
     }
   ],
   "repos": {
@@ -7261,7 +7288,8 @@
       "Hasnayeen/invobook",
       "wheresryan22/anatomy",
       "LibreChat-AI/LibreChat",
-      "Significant-Gravitas/AutoGPT"
+      "Significant-Gravitas/AutoGPT",
+      "opensearch-project/OpenSearch"
     ]
   },
   "modes": {
@@ -7514,6 +7542,7 @@
       "star_rising",
       "question",
       "rescue",
+      "star_rising",
       "star_rising"
     ]
   },

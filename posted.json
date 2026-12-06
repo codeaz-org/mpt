@@ -323,7 +323,8 @@
       "How do you show non-coders why their flow broke?",
       "The open-source ERP/CRM platform Gauzy that replaces paid business management suites",
       "PeakCut: Self-hosted AI video clipping that replaces paid editing services",
-      "Your Supabase tables are readable by anyone because Row Level Security is off"
+      "Your Supabase tables are readable by anyone because Row Level Security is off",
+      "SystemInformer: self-hosted performance monitor that replaces paid SaaS like Datadog"
     ]
   },
   "uploads": [
@@ -7203,6 +7204,32 @@
       "linkedin_post_id": "6b15a0e6584d9bf481e38f26",
       "archetype": "RescueSplit",
       "ts": "2026-12-06T17:52:13"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "SystemInformer: self-hosted performance monitor that replaces paid SaaS like Datadog",
+      "title": "Free Alternative to Datadog? Meet SystemInformer!",
+      "question": "What is winsiderss/systeminformer and should I run it?",
+      "question_id": null,
+      "question_url": null,
+      "rescue": null,
+      "rescue_format": null,
+      "mode": "star_rising",
+      "repo": "winsiderss/systeminformer",
+      "repo_url": "https://github.com/winsiderss/systeminformer",
+      "repo_stars": 16671,
+      "repo_replaces": "Datadog, New Relic",
+      "youtube": "6jKC-U91shE",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b15efe668318216fab761fc",
+      "tiktok_caption": "Free Alternative to Datadog? Meet SystemInformer!\n\nDiscover how SystemInformer, a self-hosted open\u2011source performance monitor, can replace pricey SaaS tools. Dive in and level up your server insights\u2014follow for more tech hacks!\n\nwinsiderss/systeminformer: https://github.com/winsiderss/systeminformer\n\n#opensource #selfhosted #monitoring #nocodefounder #devops",
+      "instagram": true,
+      "instagram_post_id": "6b15eff0e154bdb5d42e8a5f",
+      "linkedin": true,
+      "linkedin_post_id": "6b15effce73672f5f7cea233",
+      "archetype": "StarRising",
+      "ts": "2026-12-06T23:29:38"
     }
   ],
   "repos": {
@@ -7399,7 +7426,8 @@
       "Significant-Gravitas/AutoGPT",
       "opensearch-project/OpenSearch",
       "ever-co/gauzy",
-      "haziqahmedqasmi/PeakCut"
+      "haziqahmedqasmi/PeakCut",
+      "winsiderss/systeminformer"
     ]
   },
   "modes": {
@@ -7657,7 +7685,8 @@
       "rescue",
       "star_rising",
       "star_rising",
-      "rescue"
+      "rescue",
+      "star_rising"
     ]
   },
   "rescue": {

@@ -321,7 +321,8 @@
       "AutoGPT: Self-hosted AI team that replaces paid content, sales, and ops tools",
       "OpenSearch \u2013 self\u2011hosted search engine that replaces Elastic Cloud",
       "How do you show non-coders why their flow broke?",
-      "The open-source ERP/CRM platform Gauzy that replaces paid business management suites"
+      "The open-source ERP/CRM platform Gauzy that replaces paid business management suites",
+      "PeakCut: Self-hosted AI video clipping that replaces paid editing services"
     ]
   },
   "uploads": [
@@ -7149,6 +7150,32 @@
       "linkedin_post_id": "6b149d068f3fff7d729be8dc",
       "archetype": "StarRising",
       "ts": "2026-12-05T23:23:25"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "PeakCut: Self-hosted AI video clipping that replaces paid editing services",
+      "title": "PeakCut: Cut Videos Fast, No Subscription Needed!",
+      "question": "What is haziqahmedqasmi/PeakCut and should I run it?",
+      "question_id": null,
+      "question_url": null,
+      "rescue": null,
+      "rescue_format": null,
+      "mode": "star_rising",
+      "repo": "haziqahmedqasmi/PeakCut",
+      "repo_url": "https://github.com/haziqahmedqasmi/PeakCut",
+      "repo_stars": 2215,
+      "repo_replaces": "Paid video clipping tools",
+      "youtube": "xCllQlkW-nI",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b1520901835e1e9e92fb847",
+      "tiktok_caption": "PeakCut: Cut Videos Fast, No Subscription Needed!\n\nDiscover how PeakCut, an open\u2011source AI tool, lets you clip videos on your own server, beating pricey editors. Try it today and ditch the costs\u2014follow for more AI hacks!\n\nhaziqahmedqasmi/PeakCut: https://github.com/haziqahmedqasmi/PeakCut\n\n#aiediting #selfhosted #opensource #videoediting #nocode",
+      "instagram": true,
+      "instagram_post_id": "6b15209b1c202fc1dc6bf942",
+      "linkedin": true,
+      "linkedin_post_id": "6b1520a68f3fff7d72d4905f",
+      "archetype": "mpt",
+      "ts": "2026-12-06T08:45:01"
     }
   ],
   "repos": {
@@ -7344,7 +7371,8 @@
       "LibreChat-AI/LibreChat",
       "Significant-Gravitas/AutoGPT",
       "opensearch-project/OpenSearch",
-      "ever-co/gauzy"
+      "ever-co/gauzy",
+      "haziqahmedqasmi/PeakCut"
     ]
   },
   "modes": {
@@ -7600,6 +7628,7 @@
       "star_rising",
       "star_rising",
       "rescue",
+      "star_rising",
       "star_rising"
     ]
   },

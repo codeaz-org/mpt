@@ -322,7 +322,8 @@
       "OpenSearch \u2013 self\u2011hosted search engine that replaces Elastic Cloud",
       "How do you show non-coders why their flow broke?",
       "The open-source ERP/CRM platform Gauzy that replaces paid business management suites",
-      "PeakCut: Self-hosted AI video clipping that replaces paid editing services"
+      "PeakCut: Self-hosted AI video clipping that replaces paid editing services",
+      "Your Supabase tables are readable by anyone because Row Level Security is off"
     ]
   },
   "uploads": [
@@ -7176,6 +7177,32 @@
       "linkedin_post_id": "6b1520a68f3fff7d72d4905f",
       "archetype": "mpt",
       "ts": "2026-12-06T08:45:01"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "Your Supabase tables are readable by anyone because Row Level Security is off",
+      "title": "Supabase Tables Exposed: Row Level Security Turned Off",
+      "question": "My app has this problem: Your Supabase tables are readable by anyone because Row Level Security is off. What is going on and how do I fix it?",
+      "question_id": null,
+      "question_url": null,
+      "rescue": "rls-off",
+      "rescue_format": "explainer",
+      "mode": "rescue",
+      "repo": null,
+      "repo_url": null,
+      "repo_stars": null,
+      "repo_replaces": null,
+      "youtube": "RQZTAtHkpp0",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b15a0d0b623788d98c3f023",
+      "tiktok_caption": "Supabase Tables Exposed: Row Level Security Turned Off\n\nYour Supabase tables are readable by anyone because Row Level Security is off. The public key ships inside every browser by design. Row Level Security is what stops it reading every row. With RLS off on a table, any visitor can query that whole table straight from the browser console.\n\nBuilt your app with Lovable, Bolt, v0 or Replit and it keeps breaking? Get it audited: https://rescue.codeaz.org\n\n#lovable #boltnew #supabase #vibecoding #nocode",
+      "instagram": true,
+      "instagram_post_id": "6b15a0db1c3199c0f2b93979",
+      "linkedin": true,
+      "linkedin_post_id": "6b15a0e6584d9bf481e38f26",
+      "archetype": "RescueSplit",
+      "ts": "2026-12-06T17:52:13"
     }
   ],
   "repos": {
@@ -7629,7 +7656,8 @@
       "star_rising",
       "rescue",
       "star_rising",
-      "star_rising"
+      "star_rising",
+      "rescue"
     ]
   },
   "rescue": {
@@ -7664,7 +7692,9 @@
         "service-role-in-frontend",
         "stripe-success-page",
         "auth-redirect-localhost",
-        "slow-no-index"
+        "slow-no-index",
+        "price-from-client",
+        "rls-off"
       ],
       "check": [
         "edge-function-no-auth",

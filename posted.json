@@ -326,7 +326,8 @@
       "Your Supabase tables are readable by anyone because Row Level Security is off",
       "SystemInformer: self-hosted performance monitor that replaces paid SaaS like Datadog",
       "DeepInfer \u2013 the self\u2011hosted inference engine that replaces paid cloud AI APIs",
-      "Your app works in the builder and shows a blank page once deployed"
+      "Your app works in the builder and shows a blank page once deployed",
+      "Ever Demand: Self-hosted eCommerce platform that replaces Shopify"
     ]
   },
   "uploads": [
@@ -7284,6 +7285,32 @@
       "linkedin_post_id": "6b173603ed2dd96a9063235f",
       "archetype": "RescueSplit",
       "ts": "2026-12-07T22:40:43"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "Ever Demand: Self-hosted eCommerce platform that replaces Shopify",
+      "title": "Ever Demand: The Open\u2011Source Alternative to Shopify",
+      "question": "What is ever-co/demand and should I run it?",
+      "question_id": null,
+      "question_url": null,
+      "rescue": null,
+      "rescue_format": null,
+      "mode": "star_rising",
+      "repo": "ever-co/demand",
+      "repo_url": "https://github.com/ever-co/demand",
+      "repo_stars": 1873,
+      "repo_replaces": "Shopify",
+      "youtube": "OObe9OYCAi4",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b179c08ee2d0d4882158028",
+      "tiktok_caption": "Ever Demand: The Open\u2011Source Alternative to Shopify\n\nDiscover how Ever Demand lets you run a full\u2011featured eCommerce store on your own servers. If you want to keep control and avoid platform lock\u2011in, hit follow for more insights.\n\never-co/demand: https://github.com/ever-co/demand\n\n#ecommerce #opensource #selfhosted #shopifyalternative #nocodefounder",
+      "instagram": true,
+      "instagram_post_id": "6b179c13e9a01f6c1ca36ff8",
+      "linkedin": true,
+      "linkedin_post_id": "6b179c1e7206e7ff620a21f6",
+      "archetype": "mpt",
+      "ts": "2026-12-08T05:56:19"
     }
   ],
   "repos": {
@@ -7482,7 +7509,8 @@
       "ever-co/gauzy",
       "haziqahmedqasmi/PeakCut",
       "winsiderss/systeminformer",
-      "deepseek-ai/DeepInfer"
+      "deepseek-ai/DeepInfer",
+      "ever-co/demand"
     ]
   },
   "modes": {
@@ -7743,7 +7771,8 @@
       "rescue",
       "star_rising",
       "star_rising",
-      "rescue"
+      "rescue",
+      "star_rising"
     ]
   },
   "rescue": {

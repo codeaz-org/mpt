@@ -328,7 +328,8 @@
       "DeepInfer \u2013 the self\u2011hosted inference engine that replaces paid cloud AI APIs",
       "Your app works in the builder and shows a blank page once deployed",
       "Ever Demand: Self-hosted eCommerce platform that replaces Shopify",
-      "How to Quickly Resolve a Mail-In Technical Issue for Your SaaS"
+      "How to Quickly Resolve a Mail-In Technical Issue for Your SaaS",
+      "Your app works in the builder and shows a blank page once deployed"
     ]
   },
   "uploads": [
@@ -7338,6 +7339,32 @@
       "linkedin_post_id": "6b17f0539ed02a6a600df2f0",
       "archetype": "mpt",
       "ts": "2026-12-08T11:55:37"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "Your app works in the builder and shows a blank page once deployed",
+      "title": "Blank Page After Deploying My AI Builder App",
+      "question": "Why hasn't prompting the AI fixed this: Your app works in the builder and shows a blank page once deployed?",
+      "question_id": null,
+      "question_url": null,
+      "rescue": "env-missing-on-deploy",
+      "rescue_format": "prompt_fix",
+      "mode": "rescue",
+      "repo": null,
+      "repo_url": null,
+      "repo_stars": null,
+      "repo_replaces": null,
+      "youtube": "SOrnI3IRgHw",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b187b1bd03b47c28315f785",
+      "tiktok_caption": "Blank Page After Deploying My AI Builder App\n\nYour app works in the builder and shows a blank page once deployed. The code is fine; the settings never reached your host. The AI cannot see your host's settings page.\n\nBuilt your app with Lovable, Bolt, v0 or Replit and it keeps breaking? Get it audited: https://rescue.codeaz.org\n\n#lovable #boltnew #supabase #vibecoding #nocode",
+      "instagram": true,
+      "instagram_post_id": "6b187b266176b6b864114673",
+      "linkedin": true,
+      "linkedin_post_id": "6b187b31696dd8524cf38c3b",
+      "archetype": "RescueSplit",
+      "ts": "2026-12-08T21:48:08"
     }
   ],
   "repos": {
@@ -7800,7 +7827,8 @@
       "star_rising",
       "rescue",
       "star_rising",
-      "question"
+      "question",
+      "rescue"
     ]
   },
   "rescue": {
@@ -7876,7 +7904,10 @@
         "fix-loop",
         "rls-off",
         "price-from-client",
-        "double-charge"
+        "double-charge",
+        "fix-or-rebuild",
+        "n-plus-one",
+        "env-missing-on-deploy"
       ],
       "question": [
         "rls-off",

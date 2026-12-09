@@ -329,7 +329,8 @@
       "Your app works in the builder and shows a blank page once deployed",
       "Ever Demand: Self-hosted eCommerce platform that replaces Shopify",
       "How to Quickly Resolve a Mail-In Technical Issue for Your SaaS",
-      "Your app works in the builder and shows a blank page once deployed"
+      "Your app works in the builder and shows a blank page once deployed",
+      "Goblinmine/homelab-diagram: Self-hosted network diagram editor that replaces Lucidchart"
     ]
   },
   "uploads": [
@@ -7365,6 +7366,32 @@
       "linkedin_post_id": "6b187b31696dd8524cf38c3b",
       "archetype": "RescueSplit",
       "ts": "2026-12-08T21:48:08"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "Goblinmine/homelab-diagram: Self-hosted network diagram editor that replaces Lucidchart",
+      "title": "Replace Lucidchart with this Free Open\u2011Source Diagram Tool",
+      "question": "What is Goblinmine/homelab-diagram and should I run it?",
+      "question_id": null,
+      "question_url": null,
+      "rescue": null,
+      "rescue_format": null,
+      "mode": "star_rising",
+      "repo": "Goblinmine/homelab-diagram",
+      "repo_url": "https://github.com/Goblinmine/homelab-diagram",
+      "repo_stars": 2310,
+      "repo_replaces": "Lucidchart",
+      "youtube": "Lq3qEdgAWG4",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b18c0de03621d50715cfff3",
+      "tiktok_caption": "Replace Lucidchart with this Free Open\u2011Source Diagram Tool\n\nDiscover Goblinmine/homelab-diagram, a self\u2011hosted editor that lets you build network diagrams without cost. Try it today and see why it\u2019s the go\u2011to alternative for devs and sysadmins!\n\nGoblinmine/homelab-diagram: https://github.com/Goblinmine/homelab-diagram\n\n#homelab #networking #opensource #devops #selfhosted",
+      "instagram": true,
+      "instagram_post_id": "6b18c0e96c8b830c75eeed1f",
+      "linkedin": true,
+      "linkedin_post_id": "6b18c0f4e1411cd0876b3e20",
+      "archetype": "StarRising",
+      "ts": "2026-12-09T02:45:46"
     }
   ],
   "repos": {
@@ -7564,7 +7591,8 @@
       "haziqahmedqasmi/PeakCut",
       "winsiderss/systeminformer",
       "deepseek-ai/DeepInfer",
-      "ever-co/demand"
+      "ever-co/demand",
+      "Goblinmine/homelab-diagram"
     ]
   },
   "modes": {
@@ -7828,7 +7856,8 @@
       "rescue",
       "star_rising",
       "question",
-      "rescue"
+      "rescue",
+      "star_rising"
     ]
   },
   "rescue": {

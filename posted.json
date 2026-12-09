@@ -331,7 +331,8 @@
       "How to Quickly Resolve a Mail-In Technical Issue for Your SaaS",
       "Your app works in the builder and shows a blank page once deployed",
       "Goblinmine/homelab-diagram: Self-hosted network diagram editor that replaces Lucidchart",
-      "AI Employees that replace hiring staff"
+      "AI Employees that replace hiring staff",
+      "Launch checklist #17: Errors are shown to users and logged for you"
     ]
   },
   "uploads": [
@@ -7419,6 +7420,32 @@
       "linkedin_post_id": "6b194a8d21653b800a0f4896",
       "archetype": "StarRising",
       "ts": "2026-12-09T12:32:51"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "Launch checklist #17: Errors are shown to users and logged for you",
+      "title": "Error Messages Appear to Users and Are Logged Automatically",
+      "question": "Before launch, how do I make sure that: Errors are shown to users and logged for you?",
+      "question_id": null,
+      "question_url": null,
+      "rescue": "errors-swallowed",
+      "rescue_format": "checklist",
+      "mode": "rescue",
+      "repo": null,
+      "repo_url": null,
+      "repo_stars": null,
+      "repo_replaces": null,
+      "youtube": "uM16uc4EqsM",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b19eac2ffb6fd582ec523af",
+      "tiktok_caption": "Error Messages Appear to Users and Are Logged Automatically\n\nLaunch checklist, number 17: Errors are shown to users and logged for you. If errors are caught and ignored, the user sees nothing and you get no record. You cannot fix what you cannot see.\n\nBuilt your app with Lovable, Bolt, v0 or Replit and it keeps breaking? Get it audited: https://rescue.codeaz.org\n\n#lovable #boltnew #supabase #vibecoding #nocode",
+      "instagram": true,
+      "instagram_post_id": "6b19eacce63d8e6a1bcccd54",
+      "linkedin": true,
+      "linkedin_post_id": "6b19ead7e63d8e6a1bcccd9e",
+      "archetype": "RescueSplit",
+      "ts": "2026-12-09T23:56:47"
     }
   ],
   "repos": {
@@ -7886,7 +7913,8 @@
       "question",
       "rescue",
       "star_rising",
-      "star_rising"
+      "star_rising",
+      "rescue"
     ]
   },
   "rescue": {
@@ -7907,7 +7935,8 @@
         "edge-function-no-auth",
         "no-rate-limit",
         "no-server-validation",
-        "double-charge"
+        "double-charge",
+        "errors-swallowed"
       ],
       "explainer": [
         "oauth-redirect-mismatch",

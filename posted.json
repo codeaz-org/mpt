@@ -330,7 +330,8 @@
       "Ever Demand: Self-hosted eCommerce platform that replaces Shopify",
       "How to Quickly Resolve a Mail-In Technical Issue for Your SaaS",
       "Your app works in the builder and shows a blank page once deployed",
-      "Goblinmine/homelab-diagram: Self-hosted network diagram editor that replaces Lucidchart"
+      "Goblinmine/homelab-diagram: Self-hosted network diagram editor that replaces Lucidchart",
+      "AI Employees that replace hiring staff"
     ]
   },
   "uploads": [
@@ -7392,6 +7393,32 @@
       "linkedin_post_id": "6b18c0f4e1411cd0876b3e20",
       "archetype": "StarRising",
       "ts": "2026-12-09T02:45:46"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "AI Employees that replace hiring staff",
+      "title": "AI Employees: The Hiring Revolution You Don\u2019t Want to Miss",
+      "question": "What is markfulton/ai-employees and should I run it?",
+      "question_id": null,
+      "question_url": null,
+      "rescue": null,
+      "rescue_format": null,
+      "mode": "star_rising",
+      "repo": "markfulton/ai-employees",
+      "repo_url": "https://github.com/markfulton/ai-employees",
+      "repo_stars": 960,
+      "repo_replaces": "Hiring employees",
+      "youtube": "RXUO1AMdO2o",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b194a7721653b800a0f3ca9",
+      "tiktok_caption": "AI Employees: The Hiring Revolution You Don\u2019t Want to Miss\n\nDiscover how the open-source project markfulton/ai-employees is redefining recruitment by automating hiring tasks. Watch the full breakdown and hit follow for more tech insights!\n\nmarkfulton/ai-employees: https://github.com/markfulton/ai-employees\n\n#airecruitment #opensource #automation #startuplife #techtrends",
+      "instagram": true,
+      "instagram_post_id": "6b194a8297ce14ed7cbdc695",
+      "linkedin": true,
+      "linkedin_post_id": "6b194a8d21653b800a0f4896",
+      "archetype": "StarRising",
+      "ts": "2026-12-09T12:32:51"
     }
   ],
   "repos": {
@@ -7592,7 +7619,8 @@
       "winsiderss/systeminformer",
       "deepseek-ai/DeepInfer",
       "ever-co/demand",
-      "Goblinmine/homelab-diagram"
+      "Goblinmine/homelab-diagram",
+      "markfulton/ai-employees"
     ]
   },
   "modes": {
@@ -7857,6 +7885,7 @@
       "star_rising",
       "question",
       "rescue",
+      "star_rising",
       "star_rising"
     ]
   },

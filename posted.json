@@ -332,7 +332,8 @@
       "Your app works in the builder and shows a blank page once deployed",
       "Goblinmine/homelab-diagram: Self-hosted network diagram editor that replaces Lucidchart",
       "AI Employees that replace hiring staff",
-      "Launch checklist #17: Errors are shown to users and logged for you"
+      "Launch checklist #17: Errors are shown to users and logged for you",
+      "The self-hosted CRM that replaces paid HubSpot"
     ]
   },
   "uploads": [
@@ -7446,6 +7447,32 @@
       "linkedin_post_id": "6b19ead7e63d8e6a1bcccd9e",
       "archetype": "RescueSplit",
       "ts": "2026-12-09T23:56:47"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "The self-hosted CRM that replaces paid HubSpot",
+      "title": "Self\u2011Hosted CRM That Outsmarts HubSpot \u2013 No More Paid Plans",
+      "question": "What is Django-CRM/Django-CRM and should I run it?",
+      "question_id": null,
+      "question_url": null,
+      "rescue": null,
+      "rescue_format": null,
+      "mode": "star_rising",
+      "repo": "Django-CRM/Django-CRM",
+      "repo_url": "https://github.com/Django-CRM/Django-CRM",
+      "repo_stars": 2480,
+      "repo_replaces": "HubSpot",
+      "youtube": "23wIMd54DHA",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b1a4e25c0e3979f17cecff3",
+      "tiktok_caption": "Self\u2011Hosted CRM That Outsmarts HubSpot \u2013 No More Paid Plans\n\nDiscover how this open\u2011source project can replace HubSpot without breaking the bank. Try it today and keep your data in your hands. Follow for more tech hacks!\n\nDjango-CRM/Django-CRM: https://github.com/Django-CRM/Django-CRM\n\n#opensource #crm #selfhosted #nocodefounder #smallbusiness",
+      "instagram": true,
+      "instagram_post_id": "6b1a4e30ea9a707d394c1305",
+      "linkedin": true,
+      "linkedin_post_id": "6b1a4e3b563a660e27a2e70a",
+      "archetype": "StarRising",
+      "ts": "2026-12-10T07:00:50"
     }
   ],
   "repos": {
@@ -7647,7 +7674,8 @@
       "deepseek-ai/DeepInfer",
       "ever-co/demand",
       "Goblinmine/homelab-diagram",
-      "markfulton/ai-employees"
+      "markfulton/ai-employees",
+      "Django-CRM/Django-CRM"
     ]
   },
   "modes": {
@@ -7914,7 +7942,8 @@
       "rescue",
       "star_rising",
       "star_rising",
-      "rescue"
+      "rescue",
+      "star_rising"
     ]
   },
   "rescue": {

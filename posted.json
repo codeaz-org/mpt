@@ -333,7 +333,8 @@
       "Goblinmine/homelab-diagram: Self-hosted network diagram editor that replaces Lucidchart",
       "AI Employees that replace hiring staff",
       "Launch checklist #17: Errors are shown to users and logged for you",
-      "The self-hosted CRM that replaces paid HubSpot"
+      "The self-hosted CRM that replaces paid HubSpot",
+      "OpenCLI: self-hosted CLI that automates any website, replacing Zapier"
     ]
   },
   "uploads": [
@@ -7473,6 +7474,32 @@
       "linkedin_post_id": "6b1a4e3b563a660e27a2e70a",
       "archetype": "StarRising",
       "ts": "2026-12-10T07:00:50"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "OpenCLI: self-hosted CLI that automates any website, replacing Zapier",
+      "title": "OpenCLI: Replace Zapier with a Self\u2011Hosted CLI!",
+      "question": "What is jackwener/OpenCLI and should I run it?",
+      "question_id": null,
+      "question_url": null,
+      "rescue": null,
+      "rescue_format": null,
+      "mode": "star_rising",
+      "repo": "jackwener/OpenCLI",
+      "repo_url": "https://github.com/jackwener/OpenCLI",
+      "repo_stars": 33076,
+      "repo_replaces": "Zapier",
+      "youtube": "iIxHuooWmRM",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b1ac360b7365a90c6c08229",
+      "tiktok_caption": "OpenCLI: Replace Zapier with a Self\u2011Hosted CLI!\n\nDiscover how OpenCLI lets you automate any website from the command line, eliminating the need for Zapier. Try it out and boost your workflow\u2014follow for more open\u2011source automation tips!\n\njackwener/OpenCLI: https://github.com/jackwener/OpenCLI\n\n#automation #opensource #cli #selfhosted #webautomation",
+      "instagram": true,
+      "instagram_post_id": "6b1ac36c0266f19b4f6d8e56",
+      "linkedin": true,
+      "linkedin_post_id": "6b1ac377a40cefe7b8d62aff",
+      "archetype": "mpt",
+      "ts": "2026-12-10T15:21:00"
     }
   ],
   "repos": {
@@ -7675,7 +7702,8 @@
       "ever-co/demand",
       "Goblinmine/homelab-diagram",
       "markfulton/ai-employees",
-      "Django-CRM/Django-CRM"
+      "Django-CRM/Django-CRM",
+      "jackwener/OpenCLI"
     ]
   },
   "modes": {
@@ -7943,6 +7971,7 @@
       "star_rising",
       "star_rising",
       "rescue",
+      "star_rising",
       "star_rising"
     ]
   },

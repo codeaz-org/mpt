@@ -336,7 +336,8 @@
       "The self-hosted CRM that replaces paid HubSpot",
       "OpenCLI: self-hosted CLI that automates any website, replacing Zapier",
       "How to tell if your AI-built app needs fixing or rebuilding",
-      "PrestaShop: Self-hosted e\u2011commerce platform that replaces Shopify"
+      "PrestaShop: Self-hosted e\u2011commerce platform that replaces Shopify",
+      "Self-hosted offline AI that replaces your paid ChatGPT subscription"
     ]
   },
   "uploads": [
@@ -7554,6 +7555,32 @@
       "linkedin_post_id": "6b1bb75c60700427ded0c6ae",
       "archetype": "StarRising",
       "ts": "2026-12-11T08:41:38"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "Self-hosted offline AI that replaces your paid ChatGPT subscription",
+      "title": "Go Offline & Cut Costs: Replace ChatGPT with a Self\u2011Hosted AI!",
+      "question": "What is 51bodila/all-uncensored-ai and should I run it?",
+      "question_id": null,
+      "question_url": null,
+      "rescue": null,
+      "rescue_format": null,
+      "mode": "star_rising",
+      "repo": "51bodila/all-uncensored-ai",
+      "repo_url": "https://github.com/51bodila/all-uncensored-ai",
+      "repo_stars": 4062,
+      "repo_replaces": "ChatGPT",
+      "youtube": "K_ttOgE4x_k",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b1c2644a005c256b6ff9b55",
+      "tiktok_caption": "Go Offline & Cut Costs: Replace ChatGPT with a Self\u2011Hosted AI!\n\nDiscover how the open\u2011source project 51bodila/all\u2011uncensored\u2011ai lets you host powerful AI locally, eliminating subscription fees and internet reliance. Try it today and reclaim your data\u2014follow for more AI hacks!\n\n51bodila/all-uncensored-ai: https://github.com/51bodila/all-uncensored-ai\n\n#opensource #ai #nocode #selfhosted #tech",
+      "instagram": true,
+      "instagram_post_id": "6b1c264fb64bd9c0f1d54dd5",
+      "linkedin": true,
+      "linkedin_post_id": "6b1c265ab64bd9c0f1d54f6b",
+      "archetype": "mpt",
+      "ts": "2026-12-11T16:35:13"
     }
   ],
   "repos": {
@@ -7758,7 +7785,8 @@
       "markfulton/ai-employees",
       "Django-CRM/Django-CRM",
       "jackwener/OpenCLI",
-      "PrestaShop/PrestaShop"
+      "PrestaShop/PrestaShop",
+      "51bodila/all-uncensored-ai"
     ]
   },
   "modes": {
@@ -8029,6 +8057,7 @@
       "star_rising",
       "star_rising",
       "rescue",
+      "star_rising",
       "star_rising"
     ]
   },

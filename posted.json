@@ -334,7 +334,8 @@
       "AI Employees that replace hiring staff",
       "Launch checklist #17: Errors are shown to users and logged for you",
       "The self-hosted CRM that replaces paid HubSpot",
-      "OpenCLI: self-hosted CLI that automates any website, replacing Zapier"
+      "OpenCLI: self-hosted CLI that automates any website, replacing Zapier",
+      "How to tell if your AI-built app needs fixing or rebuilding"
     ]
   },
   "uploads": [
@@ -7500,6 +7501,32 @@
       "linkedin_post_id": "6b1ac377a40cefe7b8d62aff",
       "archetype": "mpt",
       "ts": "2026-12-10T15:21:00"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "How to tell if your AI-built app needs fixing or rebuilding",
+      "title": "Is Your AI-Built App Broken? Spot the Signs",
+      "question": "My app has this problem: How to tell if your AI-built app needs fixing or rebuilding. What is going on and how do I fix it?",
+      "question_id": null,
+      "question_url": null,
+      "rescue": "fix-or-rebuild",
+      "rescue_format": "explainer",
+      "mode": "rescue",
+      "repo": null,
+      "repo_url": null,
+      "repo_stars": null,
+      "repo_replaces": null,
+      "youtube": "aSlanoLAaYM",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b1b645f898034b4522f45d8",
+      "tiktok_caption": "Is Your AI-Built App Broken? Spot the Signs\n\nHow to tell if your AI-built app needs fixing or rebuilding. Most AI-built apps are fixable: the problems cluster in a few places like auth, database rules and payments. A rebuild only makes sense when the structure itself fights every change. The way to know is to read the code, not to guess.\n\nBuilt your app with Lovable, Bolt, v0 or Replit and it keeps breaking? Get it audited: https://rescue.codeaz.org\n\n#lovable #boltnew #supabase #vibecoding #nocode",
+      "instagram": true,
+      "instagram_post_id": "6b1b64699b8eb9c2dd0d57de",
+      "linkedin": true,
+      "linkedin_post_id": "6b1b6474ac1d802c2bea2016",
+      "archetype": "RescueSplit",
+      "ts": "2026-12-11T02:47:56"
     }
   ],
   "repos": {
@@ -7972,7 +7999,8 @@
       "star_rising",
       "rescue",
       "star_rising",
-      "star_rising"
+      "star_rising",
+      "rescue"
     ]
   },
   "rescue": {
@@ -8010,7 +8038,8 @@
         "auth-redirect-localhost",
         "slow-no-index",
         "price-from-client",
-        "rls-off"
+        "rls-off",
+        "fix-or-rebuild"
       ],
       "check": [
         "edge-function-no-auth",
@@ -8060,7 +8089,8 @@
         "fix-or-rebuild",
         "openai-key-browser",
         "service-role-in-frontend",
-        "errors-swallowed"
+        "errors-swallowed",
+        "rls-on-no-policy"
       ]
     }
   }

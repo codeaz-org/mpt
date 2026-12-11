@@ -335,7 +335,8 @@
       "Launch checklist #17: Errors are shown to users and logged for you",
       "The self-hosted CRM that replaces paid HubSpot",
       "OpenCLI: self-hosted CLI that automates any website, replacing Zapier",
-      "How to tell if your AI-built app needs fixing or rebuilding"
+      "How to tell if your AI-built app needs fixing or rebuilding",
+      "PrestaShop: Self-hosted e\u2011commerce platform that replaces Shopify"
     ]
   },
   "uploads": [
@@ -7527,6 +7528,32 @@
       "linkedin_post_id": "6b1b6474ac1d802c2bea2016",
       "archetype": "RescueSplit",
       "ts": "2026-12-11T02:47:56"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "PrestaShop: Self-hosted e\u2011commerce platform that replaces Shopify",
+      "title": "PrestaShop vs Shopify: Why Self\u2011Host Wins for Your Store",
+      "question": "What is PrestaShop/PrestaShop and should I run it?",
+      "question_id": null,
+      "question_url": null,
+      "rescue": null,
+      "rescue_format": null,
+      "mode": "star_rising",
+      "repo": "PrestaShop/PrestaShop",
+      "repo_url": "https://github.com/PrestaShop/PrestaShop",
+      "repo_stars": 9282,
+      "repo_replaces": "Shopify",
+      "youtube": "6vVp1iNd7Dw",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b1bb7474e88544f85944d91",
+      "tiktok_caption": "PrestaShop vs Shopify: Why Self\u2011Host Wins for Your Store\n\nDiscover how PrestaShop, the open\u2011source e\u2011commerce platform, can replace Shopify and give you full control over your online business. Follow for more insights on self\u2011hosted solutions!\n\nPrestaShop/PrestaShop: https://github.com/PrestaShop/PrestaShop\n\n#ecommerce #opensource #shopifyalternative #selfhosted #smallbusiness",
+      "instagram": true,
+      "instagram_post_id": "6b1bb7512157cbf4de6f9e3c",
+      "linkedin": true,
+      "linkedin_post_id": "6b1bb75c60700427ded0c6ae",
+      "archetype": "StarRising",
+      "ts": "2026-12-11T08:41:38"
     }
   ],
   "repos": {
@@ -7730,7 +7757,8 @@
       "Goblinmine/homelab-diagram",
       "markfulton/ai-employees",
       "Django-CRM/Django-CRM",
-      "jackwener/OpenCLI"
+      "jackwener/OpenCLI",
+      "PrestaShop/PrestaShop"
     ]
   },
   "modes": {
@@ -8000,7 +8028,8 @@
       "rescue",
       "star_rising",
       "star_rising",
-      "rescue"
+      "rescue",
+      "star_rising"
     ]
   },
   "rescue": {

@@ -338,7 +338,8 @@
       "How to tell if your AI-built app needs fixing or rebuilding",
       "PrestaShop: Self-hosted e\u2011commerce platform that replaces Shopify",
       "Self-hosted offline AI that replaces your paid ChatGPT subscription",
-      "Your Supabase tables are readable by anyone because Row Level Security is off"
+      "Your Supabase tables are readable by anyone because Row Level Security is off",
+      "Open-source real\u2011time geopolitics dashboard that replaces paid market intelligence services"
     ]
   },
   "uploads": [
@@ -7608,6 +7609,32 @@
       "linkedin_post_id": "6b1d0c80f30f22d706b6c012",
       "archetype": "RescueSplit",
       "ts": "2026-12-12T08:57:12"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "Open-source real\u2011time geopolitics dashboard that replaces paid market intelligence services",
+      "title": "Free Real\u2011Time Geo\u2011Politics Dashboard\u2014No Paid Services Needed!",
+      "question": "What is koala73/worldmonitor and should I run it?",
+      "question_id": null,
+      "question_url": null,
+      "rescue": null,
+      "rescue_format": null,
+      "mode": "star_rising",
+      "repo": "koala73/worldmonitor",
+      "repo_url": "https://github.com/koala73/worldmonitor",
+      "repo_stars": 93300,
+      "repo_replaces": "Paid geopolitics dashboards",
+      "youtube": "WzWvEeC4GG0",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b1d6c8ef30f22d706d4ce1f",
+      "tiktok_caption": "Free Real\u2011Time Geo\u2011Politics Dashboard\u2014No Paid Services Needed!\n\nExplore this open\u2011source project that brings live geopolitics data to your screen, replacing costly market intelligence tools. Dive in, share your thoughts, and follow for more tech insights!\n\nkoala73/worldmonitor: https://github.com/koala73/worldmonitor\n\n#opensource #geopolitics #dashboard #nocodefounder #dataviz",
+      "instagram": true,
+      "instagram_post_id": "6b1d6c99bc9ba00e3274c317",
+      "linkedin": true,
+      "linkedin_post_id": "6b1d6ca4e4127730e16cfb14",
+      "archetype": "mpt",
+      "ts": "2026-12-12T15:47:23"
     }
   ],
   "repos": {
@@ -7813,7 +7840,9 @@
       "Django-CRM/Django-CRM",
       "jackwener/OpenCLI",
       "PrestaShop/PrestaShop",
-      "51bodila/all-uncensored-ai"
+      "51bodila/all-uncensored-ai",
+      "Paca-AI/paca",
+      "koala73/worldmonitor"
     ]
   },
   "modes": {
@@ -8086,7 +8115,8 @@
       "rescue",
       "star_rising",
       "star_rising",
-      "rescue"
+      "rescue",
+      "star_rising"
     ]
   },
   "rescue": {

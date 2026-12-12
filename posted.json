@@ -337,7 +337,8 @@
       "OpenCLI: self-hosted CLI that automates any website, replacing Zapier",
       "How to tell if your AI-built app needs fixing or rebuilding",
       "PrestaShop: Self-hosted e\u2011commerce platform that replaces Shopify",
-      "Self-hosted offline AI that replaces your paid ChatGPT subscription"
+      "Self-hosted offline AI that replaces your paid ChatGPT subscription",
+      "Your Supabase tables are readable by anyone because Row Level Security is off"
     ]
   },
   "uploads": [
@@ -7581,6 +7582,32 @@
       "linkedin_post_id": "6b1c265ab64bd9c0f1d54f6b",
       "archetype": "mpt",
       "ts": "2026-12-11T16:35:13"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "Your Supabase tables are readable by anyone because Row Level Security is off",
+      "title": "Supabase tables readable by anyone because Row Level Security is off",
+      "question": "How do I check whether my app has this problem: Your Supabase tables are readable by anyone because Row Level Security is off?",
+      "question_id": null,
+      "question_url": null,
+      "rescue": "rls-off",
+      "rescue_format": "check",
+      "mode": "rescue",
+      "repo": null,
+      "repo_url": null,
+      "repo_stars": null,
+      "repo_replaces": null,
+      "youtube": "gpLaINTKkq4",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b1d0c6bbc9ba00e3257476d",
+      "tiktok_caption": "Supabase tables readable by anyone because Row Level Security is off\n\nHow to check your own app for this: your Supabase tables are readable by anyone because Row Level Security is off. The public key ships inside every browser by design. Row Level Security is what stops it reading every row. With RLS off on a table, any visitor can query that whole table straight from the browser console.\n\nBuilt your app with Lovable, Bolt, v0 or Replit and it keeps breaking? Get it audited: https://rescue.codeaz.org\n\n#lovable #boltnew #supabase #vibecoding #nocode",
+      "instagram": true,
+      "instagram_post_id": "6b1d0c75eb81417f37fb629e",
+      "linkedin": true,
+      "linkedin_post_id": "6b1d0c80f30f22d706b6c012",
+      "archetype": "RescueSplit",
+      "ts": "2026-12-12T08:57:12"
     }
   ],
   "repos": {
@@ -8058,7 +8085,8 @@
       "star_rising",
       "rescue",
       "star_rising",
-      "star_rising"
+      "star_rising",
+      "rescue"
     ]
   },
   "rescue": {
@@ -8117,7 +8145,8 @@
         "double-charge",
         "no-rate-limit",
         "errors-swallowed",
-        "env-missing-on-deploy"
+        "env-missing-on-deploy",
+        "rls-off"
       ],
       "prompt_fix": [
         "vite-env-exposed",

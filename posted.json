@@ -341,7 +341,8 @@
       "Your Supabase tables are readable by anyone because Row Level Security is off",
       "Open-source real\u2011time geopolitics dashboard that replaces paid market intelligence services",
       "Is building a SaaS business still worth it? A concrete stack guide for founders",
-      "Your password reset and signup emails send people to localhost"
+      "Your password reset and signup emails send people to localhost",
+      "The iPhone control tool that replaces paid device testing services"
     ]
   },
   "uploads": [
@@ -7689,6 +7690,32 @@
       "linkedin_post_id": "6b1e45b52efac0defc00bc57",
       "archetype": "mpt",
       "ts": "2026-12-13T07:13:32"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "The iPhone control tool that replaces paid device testing services",
+      "title": "Replace Paid Device Testing with This Open\u2011Source iPhone Control Tool",
+      "question": "What is Derrors/iphone-control and should I run it?",
+      "question_id": null,
+      "question_url": null,
+      "rescue": null,
+      "rescue_format": null,
+      "mode": "star_rising",
+      "repo": "Derrors/iphone-control",
+      "repo_url": "https://github.com/Derrors/iphone-control",
+      "repo_stars": 591,
+      "repo_replaces": "Paid device testing services",
+      "youtube": "NXJZucU6nls",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b1eab435764005428832c19",
+      "tiktok_caption": "Replace Paid Device Testing with This Open\u2011Source iPhone Control Tool\n\nExplore how the Derrors/iphone-control project can cut costs and streamline your iOS testing workflow. Try it today and see the difference\u2014follow for more tech hacks!\n\nDerrors/iphone-control: https://github.com/Derrors/iphone-control\n\n#opensource #iosdev #testingtool #devhacks #nocodefound",
+      "instagram": true,
+      "instagram_post_id": "6b1eab4d74fb133409593057",
+      "linkedin": true,
+      "linkedin_post_id": "6b1eab58cc218f1d97adcb9d",
+      "archetype": "StarRising",
+      "ts": "2026-12-13T14:27:10"
     }
   ],
   "repos": {
@@ -7896,7 +7923,8 @@
       "PrestaShop/PrestaShop",
       "51bodila/all-uncensored-ai",
       "Paca-AI/paca",
-      "koala73/worldmonitor"
+      "koala73/worldmonitor",
+      "Derrors/iphone-control"
     ]
   },
   "modes": {
@@ -8172,7 +8200,8 @@
       "rescue",
       "star_rising",
       "question",
-      "rescue"
+      "rescue",
+      "star_rising"
     ]
   },
   "rescue": {

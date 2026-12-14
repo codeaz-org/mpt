@@ -344,7 +344,8 @@
       "Your password reset and signup emails send people to localhost",
       "The iPhone control tool that replaces paid device testing services",
       "LoopForge: Self-hosted workflows that replace your GitHub Copilot subscription",
-      "Launch checklist #18: The project is in GitHub with a working history"
+      "Launch checklist #18: The project is in GitHub with a working history",
+      "Bottom: the self-hosted system monitor that replaces paid dashboards"
     ]
   },
   "uploads": [
@@ -7770,6 +7771,32 @@
       "linkedin_post_id": "6b1f96a74e5641fbcc0ddca4",
       "archetype": "RescueSplit",
       "ts": "2026-12-14T07:11:11"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "Bottom: the self-hosted system monitor that replaces paid dashboards",
+      "title": "Bottom: Replace Paid Dashboards with a Free Self\u2011Hosted Monitor",
+      "question": "What is ClementTsang/bottom and should I run it?",
+      "question_id": null,
+      "question_url": null,
+      "rescue": null,
+      "rescue_format": null,
+      "mode": "star_rising",
+      "repo": "ClementTsang/bottom",
+      "repo_url": "https://github.com/ClementTsang/bottom",
+      "repo_stars": 14484,
+      "repo_replaces": "paid system monitoring tools",
+      "youtube": "Hz1CP4tfczY",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b2009a91bacbf95aed4b3de",
+      "tiktok_caption": "Bottom: Replace Paid Dashboards with a Free Self\u2011Hosted Monitor\n\nDiscover how Bottom turns your terminal into a powerful system monitor, cutting out expensive dashboards. Try it now and see the difference\u2014follow for more open\u2011source insights!\n\nClementTsang/bottom: https://github.com/ClementTsang/bottom\n\n#opensource #devops #sysadmin #linux #selfhosted",
+      "instagram": true,
+      "instagram_post_id": "6b2009b57183951da0d5ced9",
+      "linkedin": true,
+      "linkedin_post_id": "6b2009c07183951da0d5d8a1",
+      "archetype": "mpt",
+      "ts": "2026-12-14T15:22:13"
     }
   ],
   "repos": {
@@ -7980,7 +8007,8 @@
       "koala73/worldmonitor",
       "Derrors/iphone-control",
       "LewisOrton/tailremote",
-      "Tencent/LoopForge"
+      "Tencent/LoopForge",
+      "ClementTsang/bottom"
     ]
   },
   "modes": {
@@ -8259,7 +8287,8 @@
       "rescue",
       "star_rising",
       "star_rising",
-      "rescue"
+      "rescue",
+      "star_rising"
     ]
   },
   "rescue": {

@@ -342,7 +342,8 @@
       "Open-source real\u2011time geopolitics dashboard that replaces paid market intelligence services",
       "Is building a SaaS business still worth it? A concrete stack guide for founders",
       "Your password reset and signup emails send people to localhost",
-      "The iPhone control tool that replaces paid device testing services"
+      "The iPhone control tool that replaces paid device testing services",
+      "LoopForge: Self-hosted workflows that replace your GitHub Copilot subscription"
     ]
   },
   "uploads": [
@@ -7716,6 +7717,32 @@
       "linkedin_post_id": "6b1eab58cc218f1d97adcb9d",
       "archetype": "StarRising",
       "ts": "2026-12-13T14:27:10"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "LoopForge: Self-hosted workflows that replace your GitHub Copilot subscription",
+      "title": "LoopForge: Free, Self\u2011Hosted Workflow for Your Code Projects",
+      "question": "What is Tencent/LoopForge and should I run it?",
+      "question_id": null,
+      "question_url": null,
+      "rescue": null,
+      "rescue_format": null,
+      "mode": "star_rising",
+      "repo": "Tencent/LoopForge",
+      "repo_url": "https://github.com/Tencent/LoopForge",
+      "repo_stars": 6683,
+      "repo_replaces": "GitHub Copilot",
+      "youtube": "8fy0vdKI0pE",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b1f3d29cc218f1d97d9e86f",
+      "tiktok_caption": "LoopForge: Free, Self\u2011Hosted Workflow for Your Code Projects\n\nDiscover how LoopForge can replace your GitHub Copilot subscription with powerful, self\u2011hosted workflows. Dive into the open\u2011source project and see why it\u2019s a game\u2011changer for developers. Follow for more tech insights!\n\nTencent/LoopForge: https://github.com/Tencent/LoopForge\n\n#nocodefounder #opensource #devtools #workflowautomation #selfhosted",
+      "instagram": true,
+      "instagram_post_id": "6b1f3d34409ff95798a199a6",
+      "linkedin": true,
+      "linkedin_post_id": "6b1f3d3fbee0e9daae12620f",
+      "archetype": "mpt",
+      "ts": "2026-12-14T00:49:41"
     }
   ],
   "repos": {
@@ -7924,7 +7951,9 @@
       "51bodila/all-uncensored-ai",
       "Paca-AI/paca",
       "koala73/worldmonitor",
-      "Derrors/iphone-control"
+      "Derrors/iphone-control",
+      "LewisOrton/tailremote",
+      "Tencent/LoopForge"
     ]
   },
   "modes": {
@@ -8201,6 +8230,7 @@
       "star_rising",
       "question",
       "rescue",
+      "star_rising",
       "star_rising"
     ]
   },

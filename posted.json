@@ -346,7 +346,8 @@
       "LoopForge: Self-hosted workflows that replace your GitHub Copilot subscription",
       "Launch checklist #18: The project is in GitHub with a working history",
       "Bottom: the self-hosted system monitor that replaces paid dashboards",
-      "The free AI key that replaces your UniFi Protect paid subscription"
+      "The free AI key that replaces your UniFi Protect paid subscription",
+      "You have no way to undo the change that broke your app"
     ]
   },
   "uploads": [
@@ -7824,6 +7825,32 @@
       "linkedin_post_id": "6b20da4ea5cb3e7f6108f57b",
       "archetype": "StarRising",
       "ts": "2026-12-15T06:12:04"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "You have no way to undo the change that broke your app",
+      "title": "No Undo Button: App Breaks and You Can\u2019t Revert",
+      "question": "My app has this problem: You have no way to undo the change that broke your app. What is going on and how do I fix it?",
+      "question_id": null,
+      "question_url": null,
+      "rescue": "no-version-control",
+      "rescue_format": "explainer",
+      "mode": "rescue",
+      "repo": null,
+      "repo_url": null,
+      "repo_stars": null,
+      "repo_replaces": null,
+      "youtube": "uZqM3B5MTJQ",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b21422bfa4786e107198efc",
+      "tiktok_caption": "No Undo Button: App Breaks and You Can\u2019t Revert\n\nYou have no way to undo the change that broke your app. Without version control there is no record of what changed or a clean way back. Connecting the project to GitHub keeps every change and lets you roll back to the last working state.\n\nBuilt your app with Lovable, Bolt, v0 or Replit and it keeps breaking? Get it audited: https://rescue.codeaz.org\n\n#lovable #boltnew #supabase #vibecoding #nocode",
+      "instagram": true,
+      "instagram_post_id": "6b214236aaef01a4c4a7ad60",
+      "linkedin": true,
+      "linkedin_post_id": "6b214241e6154822459d47a4",
+      "archetype": "mpt",
+      "ts": "2026-12-15T13:35:35"
     }
   ],
   "repos": {
@@ -8317,7 +8344,8 @@
       "star_rising",
       "rescue",
       "star_rising",
-      "star_rising"
+      "star_rising",
+      "rescue"
     ]
   },
   "rescue": {
@@ -8357,7 +8385,8 @@
         "slow-no-index",
         "price-from-client",
         "rls-off",
-        "fix-or-rebuild"
+        "fix-or-rebuild",
+        "no-version-control"
       ],
       "check": [
         "edge-function-no-auth",

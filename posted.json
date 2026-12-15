@@ -347,7 +347,8 @@
       "Launch checklist #18: The project is in GitHub with a working history",
       "Bottom: the self-hosted system monitor that replaces paid dashboards",
       "The free AI key that replaces your UniFi Protect paid subscription",
-      "You have no way to undo the change that broke your app"
+      "You have no way to undo the change that broke your app",
+      "Instatic: Self-hosted CMS that replaces paid Webflow and WordPress"
     ]
   },
   "uploads": [
@@ -7851,6 +7852,32 @@
       "linkedin_post_id": "6b214241e6154822459d47a4",
       "archetype": "mpt",
       "ts": "2026-12-15T13:35:35"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "Instatic: Self-hosted CMS that replaces paid Webflow and WordPress",
+      "title": "Instatic: The Free Self\u2011Hosted CMS That Outsmarts Webflow & WordPress",
+      "question": "What is CoreBunch/Instatic and should I run it?",
+      "question_id": null,
+      "question_url": null,
+      "rescue": null,
+      "rescue_format": null,
+      "mode": "star_rising",
+      "repo": "CoreBunch/Instatic",
+      "repo_url": "https://github.com/CoreBunch/Instatic",
+      "repo_stars": 9198,
+      "repo_replaces": "Webflow, WordPress",
+      "youtube": "Xz9vJjo4qzs",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b21a1195356aafa37212d13",
+      "tiktok_caption": "Instatic: The Free Self\u2011Hosted CMS That Outsmarts Webflow & WordPress\n\nDiscover how Instatic can replace paid Webflow and WordPress with a simple, open\u2011source solution. Try it today and level up your site without breaking the bank\u2014follow for more tech insights!\n\nCoreBunch/Instatic: https://github.com/CoreBunch/Instatic\n\n#nocodefounder #opensource #cms #webdesign #selfhosted",
+      "instagram": true,
+      "instagram_post_id": "6b21a12462f2d14a9bff8596",
+      "linkedin": true,
+      "linkedin_post_id": "6b21a12f4a64895771edfa57",
+      "archetype": "mpt",
+      "ts": "2026-12-15T20:20:37"
     }
   ],
   "repos": {
@@ -8063,7 +8090,8 @@
       "LewisOrton/tailremote",
       "Tencent/LoopForge",
       "ClementTsang/bottom",
-      "seeARMS/keystone"
+      "seeARMS/keystone",
+      "CoreBunch/Instatic"
     ]
   },
   "modes": {
@@ -8345,7 +8373,8 @@
       "rescue",
       "star_rising",
       "star_rising",
-      "rescue"
+      "rescue",
+      "star_rising"
     ]
   },
   "rescue": {

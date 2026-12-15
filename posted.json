@@ -345,7 +345,8 @@
       "The iPhone control tool that replaces paid device testing services",
       "LoopForge: Self-hosted workflows that replace your GitHub Copilot subscription",
       "Launch checklist #18: The project is in GitHub with a working history",
-      "Bottom: the self-hosted system monitor that replaces paid dashboards"
+      "Bottom: the self-hosted system monitor that replaces paid dashboards",
+      "The free AI key that replaces your UniFi Protect paid subscription"
     ]
   },
   "uploads": [
@@ -7797,6 +7798,32 @@
       "linkedin_post_id": "6b2009c07183951da0d5d8a1",
       "archetype": "mpt",
       "ts": "2026-12-14T15:22:13"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "The free AI key that replaces your UniFi Protect paid subscription",
+      "title": "Unlock UniFi Protect for Free with This Open-Source Key",
+      "question": "What is seeARMS/keystone and should I run it?",
+      "question_id": null,
+      "question_url": null,
+      "rescue": null,
+      "rescue_format": null,
+      "mode": "star_rising",
+      "repo": "seeARMS/keystone",
+      "repo_url": "https://github.com/seeARMS/keystone",
+      "repo_stars": 1550,
+      "repo_replaces": "UniFi Protect paid subscription",
+      "youtube": "e1FZm9PT-mA",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b20da3880293ebbbd3b6e15",
+      "tiktok_caption": "Unlock UniFi Protect for Free with This Open-Source Key\n\nDiscover how the open-source project seeARMS/keystone can replace your paid UniFi Protect subscription. Try it now and see the difference\u2014follow for more AI and tech hacks!\n\nseeARMS/keystone: https://github.com/seeARMS/keystone\n\n#opensource #ai #security #unifi #techhacks",
+      "instagram": true,
+      "instagram_post_id": "6b20da4380293ebbbd3b6f51",
+      "linkedin": true,
+      "linkedin_post_id": "6b20da4ea5cb3e7f6108f57b",
+      "archetype": "StarRising",
+      "ts": "2026-12-15T06:12:04"
     }
   ],
   "repos": {
@@ -8008,7 +8035,8 @@
       "Derrors/iphone-control",
       "LewisOrton/tailremote",
       "Tencent/LoopForge",
-      "ClementTsang/bottom"
+      "ClementTsang/bottom",
+      "seeARMS/keystone"
     ]
   },
   "modes": {
@@ -8288,6 +8316,7 @@
       "star_rising",
       "star_rising",
       "rescue",
+      "star_rising",
       "star_rising"
     ]
   },

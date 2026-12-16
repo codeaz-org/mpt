@@ -349,7 +349,8 @@
       "The free AI key that replaces your UniFi Protect paid subscription",
       "You have no way to undo the change that broke your app",
       "Instatic: Self-hosted CMS that replaces paid Webflow and WordPress",
-      "Stream GTA 6 to a Samsung TV without buying an Xbox"
+      "Stream GTA 6 to a Samsung TV without buying an Xbox",
+      "Your Stripe webhook accepts any request without checking the signature"
     ]
   },
   "uploads": [
@@ -7905,6 +7906,32 @@
       "linkedin_post_id": "6b2211f23bd148c2c9aa0514",
       "archetype": "WorkflowDemo",
       "ts": "2026-12-16T04:21:45"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "Your Stripe webhook accepts any request without checking the signature",
+      "title": "Stripe webhook accepts any request without signature check",
+      "question": "How do I check whether my app has this problem: Your Stripe webhook accepts any request without checking the signature?",
+      "question_id": null,
+      "question_url": null,
+      "rescue": "stripe-webhook-unverified",
+      "rescue_format": "check",
+      "mode": "rescue",
+      "repo": null,
+      "repo_url": null,
+      "repo_stars": null,
+      "repo_replaces": null,
+      "youtube": "yj-B9kFDD50",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b2247d8552a60f6c3cf4f3a",
+      "tiktok_caption": "Stripe webhook accepts any request without signature check\n\nHow to check your own app for this: your Stripe webhook accepts any request without checking the signature. Stripe signs every webhook with a secret. If your endpoint does not verify that signature, anyone who finds the URL can send a fake payment event and get access for free.\n\nBuilt your app with Lovable, Bolt, v0 or Replit and it keeps breaking? Get it audited: https://rescue.codeaz.org\n\n#lovable #boltnew #supabase #vibecoding #nocode",
+      "instagram": true,
+      "instagram_post_id": "6b2247e4753677121ad62253",
+      "linkedin": true,
+      "linkedin_post_id": "6b2247ef49b92825691349b0",
+      "archetype": "RescueSplit",
+      "ts": "2026-12-16T08:12:06"
     }
   ],
   "repos": {
@@ -8402,7 +8429,8 @@
       "star_rising",
       "rescue",
       "star_rising",
-      "question"
+      "question",
+      "rescue"
     ]
   },
   "rescue": {
@@ -8464,7 +8492,8 @@
         "no-rate-limit",
         "errors-swallowed",
         "env-missing-on-deploy",
-        "rls-off"
+        "rls-off",
+        "stripe-webhook-unverified"
       ],
       "prompt_fix": [
         "vite-env-exposed",

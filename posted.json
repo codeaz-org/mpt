@@ -348,7 +348,8 @@
       "Bottom: the self-hosted system monitor that replaces paid dashboards",
       "The free AI key that replaces your UniFi Protect paid subscription",
       "You have no way to undo the change that broke your app",
-      "Instatic: Self-hosted CMS that replaces paid Webflow and WordPress"
+      "Instatic: Self-hosted CMS that replaces paid Webflow and WordPress",
+      "Stream GTA 6 to a Samsung TV without buying an Xbox"
     ]
   },
   "uploads": [
@@ -7878,6 +7879,32 @@
       "linkedin_post_id": "6b21a12f4a64895771edfa57",
       "archetype": "mpt",
       "ts": "2026-12-15T20:20:37"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "Stream GTA 6 to a Samsung TV without buying an Xbox",
+      "title": "Stream GTA 6 to Samsung TV\u2014No Xbox Needed! \ud83c\udfae",
+      "question": "How to play GTA 6 on a Samsung TV without an Xbox #tech #xbox #samsung",
+      "question_id": "yt:QlanRtkMuRw",
+      "question_url": "https://youtube.com/watch?v=QlanRtkMuRw",
+      "rescue": null,
+      "rescue_format": null,
+      "mode": "question",
+      "repo": null,
+      "repo_url": null,
+      "repo_stars": null,
+      "repo_replaces": null,
+      "youtube": "5xlPiEBmh3M",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b2211dc15fab30c3c55dbdd",
+      "tiktok_caption": "Stream GTA 6 to Samsung TV\u2014No Xbox Needed! \ud83c\udfae\n\nLearn the simple trick to stream GTA 6 directly to your Samsung TV using your PC and a free app. Watch the full guide and start gaming today\u2014follow for more hacks!\n\n#tech #xbox #samsung #gaming #streaming",
+      "instagram": true,
+      "instagram_post_id": "6b2211e715fab30c3c55e159",
+      "linkedin": true,
+      "linkedin_post_id": "6b2211f23bd148c2c9aa0514",
+      "archetype": "WorkflowDemo",
+      "ts": "2026-12-16T04:21:45"
     }
   ],
   "repos": {
@@ -8374,7 +8401,8 @@
       "star_rising",
       "star_rising",
       "rescue",
-      "star_rising"
+      "star_rising",
+      "question"
     ]
   },
   "rescue": {

@@ -351,7 +351,8 @@
       "Instatic: Self-hosted CMS that replaces paid Webflow and WordPress",
       "Stream GTA 6 to a Samsung TV without buying an Xbox",
       "Your Stripe webhook accepts any request without checking the signature",
-      "Self-hosted diagram, notes & file stack that beats paid SaaS"
+      "Self-hosted diagram, notes & file stack that beats paid SaaS",
+      "RuView: Self-hosted WiFi presence detection that replaces paid video security cameras"
     ]
   },
   "uploads": [
@@ -7959,6 +7960,32 @@
       "linkedin_post_id": "6b228a7ae07f82e05c4837f8",
       "archetype": "BuyOrBuild",
       "ts": "2026-12-16T12:56:01"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "RuView: Self-hosted WiFi presence detection that replaces paid video security cameras",
+      "title": "RuView: Free WiFi\u2011Based Security for Your Home",
+      "question": "What is ruvnet/RuView and should I run it?",
+      "question_id": null,
+      "question_url": null,
+      "rescue": null,
+      "rescue_format": null,
+      "mode": "star_rising",
+      "repo": "ruvnet/RuView",
+      "repo_url": "https://github.com/ruvnet/RuView",
+      "repo_stars": 107563,
+      "repo_replaces": "video security cameras",
+      "youtube": "__D760trVrg",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b22e8923fa8ea8f4f44f85c",
+      "tiktok_caption": "RuView: Free WiFi\u2011Based Security for Your Home\n\nThis open\u2011source project uses your WiFi to detect people and replace pricey cameras. Give it a try and keep your space safe!\n\nruvnet/RuView: https://github.com/ruvnet/RuView\n\n#security #opensource #wifi #selfhosted #iot",
+      "instagram": true,
+      "instagram_post_id": "6b22e89f73b7df8d0895aeed",
+      "linkedin": true,
+      "linkedin_post_id": "6b22e8aa6cc3958aef06ade9",
+      "archetype": "mpt",
+      "ts": "2026-12-16T19:37:48"
     }
   ],
   "repos": {
@@ -8172,7 +8199,8 @@
       "Tencent/LoopForge",
       "ClementTsang/bottom",
       "seeARMS/keystone",
-      "CoreBunch/Instatic"
+      "CoreBunch/Instatic",
+      "ruvnet/RuView"
     ]
   },
   "modes": {
@@ -8458,7 +8486,8 @@
       "star_rising",
       "question",
       "rescue",
-      "question"
+      "question",
+      "star_rising"
     ]
   },
   "rescue": {

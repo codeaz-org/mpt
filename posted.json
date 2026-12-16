@@ -352,7 +352,8 @@
       "Stream GTA 6 to a Samsung TV without buying an Xbox",
       "Your Stripe webhook accepts any request without checking the signature",
       "Self-hosted diagram, notes & file stack that beats paid SaaS",
-      "RuView: Self-hosted WiFi presence detection that replaces paid video security cameras"
+      "RuView: Self-hosted WiFi presence detection that replaces paid video security cameras",
+      "Your app fails silently, so you only hear about bugs from angry users"
     ]
   },
   "uploads": [
@@ -7986,6 +7987,32 @@
       "linkedin_post_id": "6b22e8aa6cc3958aef06ade9",
       "archetype": "mpt",
       "ts": "2026-12-16T19:37:48"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "Your app fails silently, so you only hear about bugs from angry users",
+      "title": "Silent failures in AI app builders",
+      "question": "Why hasn't prompting the AI fixed this: Your app fails silently, so you only hear about bugs from angry users?",
+      "question_id": null,
+      "question_url": null,
+      "rescue": "errors-swallowed",
+      "rescue_format": "prompt_fix",
+      "mode": "rescue",
+      "repo": null,
+      "repo_url": null,
+      "repo_stars": null,
+      "repo_replaces": null,
+      "youtube": "ugC_O5ytves",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b23209455ab2eb5f02a479d",
+      "tiktok_caption": "Silent failures in AI app builders\n\nYour app fails silently, so you only hear about bugs from angry users. 'Make the error go away' is often solved by hiding it. The failure still happens; now nobody sees it.\n\nBuilt your app with Lovable, Bolt, v0 or Replit and it keeps breaking? Get it audited: https://rescue.codeaz.org\n\n#lovable #boltnew #supabase #vibecoding #nocode",
+      "instagram": true,
+      "instagram_post_id": "6b23209eb6be098f593f6995",
+      "linkedin": true,
+      "linkedin_post_id": "6b2320a99d055cc19dabca64",
+      "archetype": "RescueSplit",
+      "ts": "2026-12-16T23:36:49"
     }
   ],
   "repos": {
@@ -8487,7 +8514,8 @@
       "question",
       "rescue",
       "question",
-      "star_rising"
+      "star_rising",
+      "rescue"
     ]
   },
   "rescue": {
@@ -8574,7 +8602,8 @@
         "n-plus-one",
         "env-missing-on-deploy",
         "openai-key-browser",
-        "auth-redirect-localhost"
+        "auth-redirect-localhost",
+        "errors-swallowed"
       ],
       "question": [
         "rls-off",

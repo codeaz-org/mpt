@@ -353,7 +353,8 @@
       "Your Stripe webhook accepts any request without checking the signature",
       "Self-hosted diagram, notes & file stack that beats paid SaaS",
       "RuView: Self-hosted WiFi presence detection that replaces paid video security cameras",
-      "Your app fails silently, so you only hear about bugs from angry users"
+      "Your app fails silently, so you only hear about bugs from angry users",
+      "TaskView \u2013 self-hosted task management replacing your paid SaaS"
     ]
   },
   "uploads": [
@@ -8013,6 +8014,32 @@
       "linkedin_post_id": "6b2320a99d055cc19dabca64",
       "archetype": "RescueSplit",
       "ts": "2026-12-16T23:36:49"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "TaskView \u2013 self-hosted task management replacing your paid SaaS",
+      "title": "Ditch Paid SaaS: Try TaskView for Self\u2011Hosted Task Management",
+      "question": "What is Gimanh/taskview-community and should I run it?",
+      "question_id": null,
+      "question_url": null,
+      "rescue": null,
+      "rescue_format": null,
+      "mode": "star_rising",
+      "repo": "Gimanh/taskview-community",
+      "repo_url": "https://github.com/Gimanh/taskview-community",
+      "repo_stars": 1864,
+      "repo_replaces": "Paid task management SaaS",
+      "youtube": "Bn0ByjtXDrI",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b238c7db22d0a9fb25493a3",
+      "tiktok_caption": "Ditch Paid SaaS: Try TaskView for Self\u2011Hosted Task Management\n\nDiscover how TaskView, an open\u2011source project, can replace your expensive task\u2011management tools. Try it today and take control of your workflow!\n\nGimanh/taskview-community: https://github.com/Gimanh/taskview-community\n\n#taskview #opensource #selfhosted #productivity #nocode",
+      "instagram": true,
+      "instagram_post_id": "6b238c88df101201b0debc5c",
+      "linkedin": true,
+      "linkedin_post_id": "6b238c929e2b71323a21bda1",
+      "archetype": "StarRising",
+      "ts": "2026-12-17T07:17:09"
     }
   ],
   "repos": {
@@ -8227,7 +8254,8 @@
       "ClementTsang/bottom",
       "seeARMS/keystone",
       "CoreBunch/Instatic",
-      "ruvnet/RuView"
+      "ruvnet/RuView",
+      "Gimanh/taskview-community"
     ]
   },
   "modes": {
@@ -8515,7 +8543,8 @@
       "rescue",
       "question",
       "star_rising",
-      "rescue"
+      "rescue",
+      "star_rising"
     ]
   },
   "rescue": {

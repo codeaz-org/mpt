@@ -354,7 +354,8 @@
       "Self-hosted diagram, notes & file stack that beats paid SaaS",
       "RuView: Self-hosted WiFi presence detection that replaces paid video security cameras",
       "Your app fails silently, so you only hear about bugs from angry users",
-      "TaskView \u2013 self-hosted task management replacing your paid SaaS"
+      "TaskView \u2013 self-hosted task management replacing your paid SaaS",
+      "Recover Shredded Documents with OCR \u2013 No AI Subscription Needed"
     ]
   },
   "uploads": [
@@ -8040,6 +8041,32 @@
       "linkedin_post_id": "6b238c929e2b71323a21bda1",
       "archetype": "StarRising",
       "ts": "2026-12-17T07:17:09"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "Recover Shredded Documents with OCR \u2013 No AI Subscription Needed",
+      "title": "Erase the Shred\u2014OCR Recovers Your Docs! No AI Fees Needed",
+      "question": "ChatGPT can put shredded documents back together??",
+      "question_id": "yt:1LE4Se3nt_Q",
+      "question_url": "https://youtube.com/watch?v=1LE4Se3nt_Q",
+      "rescue": null,
+      "rescue_format": null,
+      "mode": "question",
+      "repo": null,
+      "repo_url": null,
+      "repo_stars": null,
+      "repo_replaces": null,
+      "youtube": "_jSBh5emQ3U",
+      "tiktok": false,
+      "tiktok_via": "inbox",
+      "tiktok_post_id": null,
+      "tiktok_caption": "Erase the Shred\u2014OCR Recovers Your Docs! No AI Fees Needed\n\nLearn how to retrieve shredded documents using OCR technology without paying for AI subscriptions. Hit follow for more quick tech hacks!\n\n#carterpcs #tech #gaming #ocr #datarecovery",
+      "instagram": false,
+      "instagram_post_id": null,
+      "linkedin": false,
+      "linkedin_post_id": null,
+      "archetype": "mpt",
+      "ts": "2026-12-17T16:00:43"
     }
   ],
   "repos": {
@@ -8544,7 +8571,8 @@
       "question",
       "star_rising",
       "rescue",
-      "star_rising"
+      "star_rising",
+      "question"
     ]
   },
   "rescue": {

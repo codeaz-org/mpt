@@ -355,7 +355,8 @@
       "RuView: Self-hosted WiFi presence detection that replaces paid video security cameras",
       "Your app fails silently, so you only hear about bugs from angry users",
       "TaskView \u2013 self-hosted task management replacing your paid SaaS",
-      "Recover Shredded Documents with OCR \u2013 No AI Subscription Needed"
+      "Recover Shredded Documents with OCR \u2013 No AI Subscription Needed",
+      "Launch checklist #19: Production has backups, and you have restored one"
     ]
   },
   "uploads": [
@@ -8067,6 +8068,32 @@
       "linkedin_post_id": null,
       "archetype": "mpt",
       "ts": "2026-12-17T16:00:43"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "Launch checklist #19: Production has backups, and you have restored one",
+      "title": "Production has backups, and you have restored one",
+      "question": "Before launch, how do I make sure that: Production has backups, and you have restored one?",
+      "question_id": null,
+      "question_url": null,
+      "rescue": "no-backups",
+      "rescue_format": "checklist",
+      "mode": "rescue",
+      "repo": null,
+      "repo_url": null,
+      "repo_stars": null,
+      "repo_replaces": null,
+      "youtube": "D_24yS7n1eM",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b2450f04487d8c969fec8d2",
+      "tiktok_caption": "Production has backups, and you have restored one\n\nLaunch checklist, number 19: Production has backups, and you have restored one. If development changes run against the same database real users depend on, one wrong migration can delete real data. A backup you have never restored is a hope, not a plan.\n\nBuilt your app with Lovable, Bolt, v0 or Replit and it keeps breaking? Get it audited: https://rescue.codeaz.org\n\n#lovable #boltnew #supabase #vibecoding #nocode",
+      "instagram": true,
+      "instagram_post_id": "6b2450fb1944729d8889cfd4",
+      "linkedin": true,
+      "linkedin_post_id": "6b24510651188606e6f25594",
+      "archetype": "RescueSplit",
+      "ts": "2026-12-17T21:15:26"
     }
   ],
   "repos": {
@@ -8572,7 +8599,8 @@
       "star_rising",
       "rescue",
       "star_rising",
-      "question"
+      "question",
+      "rescue"
     ]
   },
   "rescue": {
@@ -8595,7 +8623,8 @@
         "no-server-validation",
         "double-charge",
         "errors-swallowed",
-        "no-version-control"
+        "no-version-control",
+        "no-backups"
       ],
       "explainer": [
         "oauth-redirect-mismatch",

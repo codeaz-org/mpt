@@ -8309,7 +8309,8 @@
       "seeARMS/keystone",
       "CoreBunch/Instatic",
       "ruvnet/RuView",
-      "Gimanh/taskview-community"
+      "Gimanh/taskview-community",
+      "henrygd/beszel"
     ]
   },
   "modes": {

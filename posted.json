@@ -356,7 +356,8 @@
       "Your app fails silently, so you only hear about bugs from angry users",
       "TaskView \u2013 self-hosted task management replacing your paid SaaS",
       "Recover Shredded Documents with OCR \u2013 No AI Subscription Needed",
-      "Launch checklist #19: Production has backups, and you have restored one"
+      "Launch checklist #19: Production has backups, and you have restored one",
+      "ScreenConnect vs Alternatives: Best Remote Access Tool for Small Businesses"
     ]
   },
   "uploads": [
@@ -8094,6 +8095,32 @@
       "linkedin_post_id": "6b24510651188606e6f25594",
       "archetype": "RescueSplit",
       "ts": "2026-12-17T21:15:26"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "ScreenConnect vs Alternatives: Best Remote Access Tool for Small Businesses",
+      "title": "ScreenConnect Showdown: Best Remote Tool for Small Biz?",
+      "question": "Remote access tool recommendations for a small business \u2013 ScreenConnect or alternatives?",
+      "question_id": "reddit:1ymonpx",
+      "question_url": "https://reddit.com/r/sysadmin/comments/1ymonpx/remote_access_tool_recommendations_for_a_small/",
+      "rescue": null,
+      "rescue_format": null,
+      "mode": "question",
+      "repo": null,
+      "repo_url": null,
+      "repo_stars": null,
+      "repo_replaces": null,
+      "youtube": "csS_nlF6YYE",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b26225c26775268ff2f82b9",
+      "tiktok_caption": "ScreenConnect Showdown: Best Remote Tool for Small Biz?\n\nFind out why ScreenConnect outshines the competition for remote support. Hit follow for more small\u2011business tech hacks!\n\n#screenconnect #remotesupport #smallbiztech #techtools #remoteaccess",
+      "instagram": true,
+      "instagram_post_id": "6b26226626775268ff2f83ed",
+      "linkedin": true,
+      "linkedin_post_id": "6b262271d0c4ec9f2a3f61d8",
+      "archetype": "CostTeardown",
+      "ts": "2026-12-19T06:21:13"
     }
   ],
   "repos": {
@@ -8601,7 +8628,8 @@
       "rescue",
       "star_rising",
       "question",
-      "rescue"
+      "rescue",
+      "question"
     ]
   },
   "rescue": {

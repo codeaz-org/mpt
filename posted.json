@@ -357,7 +357,8 @@
       "TaskView \u2013 self-hosted task management replacing your paid SaaS",
       "Recover Shredded Documents with OCR \u2013 No AI Subscription Needed",
       "Launch checklist #19: Production has backups, and you have restored one",
-      "ScreenConnect vs Alternatives: Best Remote Access Tool for Small Businesses"
+      "ScreenConnect vs Alternatives: Best Remote Access Tool for Small Businesses",
+      "Open-Source GitHub Repos to Replace Paid SaaS Tools"
     ]
   },
   "uploads": [
@@ -8121,6 +8122,32 @@
       "linkedin_post_id": "6b262271d0c4ec9f2a3f61d8",
       "archetype": "CostTeardown",
       "ts": "2026-12-19T06:21:13"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "Open-Source GitHub Repos to Replace Paid SaaS Tools",
+      "title": "Free GitHub Gems: Replace Paid SaaS for Zero Cost!",
+      "question": "9 Free Open-Source GitHub Repos That Can Replace Hundreds in Paid Apps",
+      "question_id": "yts:DIgWYhNBXfs",
+      "question_url": "https://youtube.com/watch?v=DIgWYhNBXfs",
+      "rescue": null,
+      "rescue_format": null,
+      "mode": "question",
+      "repo": null,
+      "repo_url": null,
+      "repo_stars": null,
+      "repo_replaces": null,
+      "youtube": "bv90R_NS4fg",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b26ea50cdca2b4c2a38db80",
+      "tiktok_caption": "Free GitHub Gems: Replace Paid SaaS for Zero Cost!\n\nDiscover top open\u2011source repos that outshine pricey SaaS tools\u2014boost your workflow without breaking the bank. Hit follow for more budget\u2011friendly tech hacks!\n\n#opensource #freetech #devtools #nocodefounder #budgetdev",
+      "instagram": true,
+      "instagram_post_id": "6b26ea5b544619e160bd9a85",
+      "linkedin": true,
+      "linkedin_post_id": "6b26ea66c7a6e541bdea7aa7",
+      "archetype": "mpt",
+      "ts": "2026-12-19T20:34:20"
     }
   ],
   "repos": {
@@ -8629,6 +8656,7 @@
       "star_rising",
       "question",
       "rescue",
+      "question",
       "question"
     ]
   },

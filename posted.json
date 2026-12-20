@@ -359,7 +359,8 @@
       "Launch checklist #19: Production has backups, and you have restored one",
       "ScreenConnect vs Alternatives: Best Remote Access Tool for Small Businesses",
       "Open-Source GitHub Repos to Replace Paid SaaS Tools",
-      "Every fix the AI makes breaks something else"
+      "Every fix the AI makes breaks something else",
+      "Dokploy vs Coolify: Pick the Best Self\u2011Hosted Platform for Rapid Deployment"
     ]
   },
   "uploads": [
@@ -8175,6 +8176,32 @@
       "linkedin_post_id": "6b27701dba690c34a123ab72",
       "archetype": "RescueSplit",
       "ts": "2026-12-20T06:04:51"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "Dokploy vs Coolify: Pick the Best Self\u2011Hosted Platform for Rapid Deployment",
+      "title": "Dokploy vs Coolify: Which Self\u2011Hosted Platform Wins the Rapid\u2011Deploy Battle?",
+      "question": "Dokploy vs Coolify: which self-hosted platform should you pick? #Shorts",
+      "question_id": "yts:DAelJhpUR5E",
+      "question_url": "https://youtube.com/watch?v=DAelJhpUR5E",
+      "rescue": null,
+      "rescue_format": null,
+      "mode": "question",
+      "repo": null,
+      "repo_url": null,
+      "repo_stars": null,
+      "repo_replaces": null,
+      "youtube": "EHku-hN2pQM",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b27f22d0a2e7b2b42786a2e",
+      "tiktok_caption": "Dokploy vs Coolify: Which Self\u2011Hosted Platform Wins the Rapid\u2011Deploy Battle?\n\nDiscover the strengths and weaknesses of Dokploy and Coolify to decide which platform best fits your deployment needs. Hit follow for more quick tech reviews and stay ahead of the curve!\n\n#shorts #nocodefounder #selfhosted #devops #deployment",
+      "instagram": true,
+      "instagram_post_id": "6b27f238ba690c34a1556548",
+      "linkedin": true,
+      "linkedin_post_id": "6b27f243c7a6e541bd4518c8",
+      "archetype": "QuestionAnswer",
+      "ts": "2026-12-20T15:20:09"
     }
   ],
   "repos": {
@@ -8685,7 +8712,8 @@
       "rescue",
       "question",
       "question",
-      "rescue"
+      "rescue",
+      "question"
     ]
   },
   "rescue": {

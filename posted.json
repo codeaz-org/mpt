@@ -358,7 +358,8 @@
       "Recover Shredded Documents with OCR \u2013 No AI Subscription Needed",
       "Launch checklist #19: Production has backups, and you have restored one",
       "ScreenConnect vs Alternatives: Best Remote Access Tool for Small Businesses",
-      "Open-Source GitHub Repos to Replace Paid SaaS Tools"
+      "Open-Source GitHub Repos to Replace Paid SaaS Tools",
+      "Every fix the AI makes breaks something else"
     ]
   },
   "uploads": [
@@ -8148,6 +8149,32 @@
       "linkedin_post_id": "6b26ea66c7a6e541bdea7aa7",
       "archetype": "mpt",
       "ts": "2026-12-19T20:34:20"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "Every fix the AI makes breaks something else",
+      "title": "AI Fixes Break Other Features",
+      "question": "My app has this problem: Every fix the AI makes breaks something else. What is going on and how do I fix it?",
+      "question_id": null,
+      "question_url": null,
+      "rescue": "fix-loop",
+      "rescue_format": "explainer",
+      "mode": "rescue",
+      "repo": null,
+      "repo_url": null,
+      "repo_stars": null,
+      "repo_replaces": null,
+      "youtube": "-0g5nWvlBwE",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b277008c7a6e541bd13d8ba",
+      "tiktok_caption": "AI Fixes Break Other Features\n\nEvery fix the AI makes breaks something else. The AI edits the files it is shown, not the whole system. When one root cause shows up in several places, patching each symptom creates new conflicts instead of removing the cause.\n\nBuilt your app with Lovable, Bolt, v0 or Replit and it keeps breaking? Get it audited: https://rescue.codeaz.org\n\n#lovable #boltnew #supabase #vibecoding #nocode",
+      "instagram": true,
+      "instagram_post_id": "6b277012ba690c34a123a408",
+      "linkedin": true,
+      "linkedin_post_id": "6b27701dba690c34a123ab72",
+      "archetype": "RescueSplit",
+      "ts": "2026-12-20T06:04:51"
     }
   ],
   "repos": {
@@ -8657,7 +8684,8 @@
       "question",
       "rescue",
       "question",
-      "question"
+      "question",
+      "rescue"
     ]
   },
   "rescue": {
@@ -8699,7 +8727,8 @@
         "price-from-client",
         "rls-off",
         "fix-or-rebuild",
-        "no-version-control"
+        "no-version-control",
+        "fix-loop"
       ],
       "check": [
         "edge-function-no-auth",

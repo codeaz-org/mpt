@@ -362,7 +362,8 @@
       "Every fix the AI makes breaks something else",
       "Dokploy vs Coolify: Pick the Best Self\u2011Hosted Platform for Rapid Deployment",
       "Airtable vs Baserow: Which No-Code Database Wins for 2026?",
-      "Your users' uploaded files are public to anyone with the link"
+      "Your users' uploaded files are public to anyone with the link",
+      "Freefall \u2013 the self\u2011hosted voice & screen agent that replaces your paid Skydive subscription"
     ]
   },
   "uploads": [
@@ -8256,6 +8257,32 @@
       "linkedin_post_id": "6b28d24c69ca630ae27f577d",
       "archetype": "mpt",
       "ts": "2026-12-21T07:16:01"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "Freefall \u2013 the self\u2011hosted voice & screen agent that replaces your paid Skydive subscription",
+      "title": "Freefall: The Free Open\u2011Source Agent That Replaces Skydive",
+      "question": "What is walidboulanouar/freefall and should I run it?",
+      "question_id": null,
+      "question_url": null,
+      "rescue": null,
+      "rescue_format": null,
+      "mode": "star_rising",
+      "repo": "walidboulanouar/freefall",
+      "repo_url": "https://github.com/walidboulanouar/freefall",
+      "repo_stars": 38480,
+      "repo_replaces": "OpenAI Skydive",
+      "youtube": "mZoQGKNU8F0",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b29bbad57f52dcb11e34d28",
+      "tiktok_caption": "Freefall: The Free Open\u2011Source Agent That Replaces Skydive\n\nDiscover how Freefall, a self\u2011hosted open\u2011source voice & screen agent, can replace your paid Skydive subscription in minutes. Dive into the setup and start saving today \u2013 follow for more open\u2011source insights!\n\nwalidboulanouar/freefall: https://github.com/walidboulanouar/freefall\n\n#opensource #voiceagent #selfhosted #devtools #skydive",
+      "instagram": true,
+      "instagram_post_id": "6b29bbb8b3fbd43a639aee85",
+      "linkedin": true,
+      "linkedin_post_id": "6b29bbc3b3b57be55d036e5d",
+      "archetype": "mpt",
+      "ts": "2026-12-21T23:52:10"
     }
   ],
   "repos": {
@@ -8472,7 +8499,8 @@
       "CoreBunch/Instatic",
       "ruvnet/RuView",
       "Gimanh/taskview-community",
-      "henrygd/beszel"
+      "henrygd/beszel",
+      "walidboulanouar/freefall"
     ]
   },
   "modes": {
@@ -8769,7 +8797,8 @@
       "rescue",
       "question",
       "question",
-      "rescue"
+      "rescue",
+      "star_rising"
     ]
   },
   "rescue": {

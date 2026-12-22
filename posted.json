@@ -364,7 +364,8 @@
       "Airtable vs Baserow: Which No-Code Database Wins for 2026?",
       "Your users' uploaded files are public to anyone with the link",
       "Freefall \u2013 the self\u2011hosted voice & screen agent that replaces your paid Skydive subscription",
-      "Schedule Facebook Posts Without Paying for Social Media Tools"
+      "Schedule Facebook Posts Without Paying for Social Media Tools",
+      "Launch checklist #20: Columns you filter and sort by are indexed"
     ]
   },
   "uploads": [
@@ -8310,6 +8311,32 @@
       "linkedin_post_id": "6b2a2a3e8ce2727aa12f574c",
       "archetype": "mpt",
       "ts": "2026-12-22T07:43:29"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "Launch checklist #20: Columns you filter and sort by are indexed",
+      "title": "Missing Indexes on Filtered or Sorted Columns",
+      "question": "Before launch, how do I make sure that: Columns you filter and sort by are indexed?",
+      "question_id": null,
+      "question_url": null,
+      "rescue": "slow-no-index",
+      "rescue_format": "checklist",
+      "mode": "rescue",
+      "repo": null,
+      "repo_url": null,
+      "repo_stars": null,
+      "repo_replaces": null,
+      "youtube": "-B5u0x32swk",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b2aaa5f9df8fab1552154e6",
+      "tiktok_caption": "Missing Indexes on Filtered or Sorted Columns\n\nLaunch checklist, number 20: Columns you filter and sort by are indexed. Without indexes on the columns you filter and sort by, the database reads every row on every request. It is invisible with test data and painful with real data.\n\nBuilt your app with Lovable, Bolt, v0 or Replit and it keeps breaking? Get it audited: https://rescue.codeaz.org\n\n#lovable #boltnew #supabase #vibecoding #nocode",
+      "instagram": true,
+      "instagram_post_id": "6b2aaa6ace5e57795043f1c8",
+      "linkedin": true,
+      "linkedin_post_id": "6b2aaa759df8fab155215cbc",
+      "archetype": "mpt",
+      "ts": "2026-12-22T16:50:36"
     }
   ],
   "repos": {
@@ -8826,7 +8853,8 @@
       "question",
       "rescue",
       "star_rising",
-      "question"
+      "question",
+      "rescue"
     ]
   },
   "rescue": {
@@ -8850,7 +8878,8 @@
         "double-charge",
         "errors-swallowed",
         "no-version-control",
-        "no-backups"
+        "no-backups",
+        "slow-no-index"
       ],
       "explainer": [
         "oauth-redirect-mismatch",
@@ -8917,7 +8946,8 @@
         "env-missing-on-deploy",
         "openai-key-browser",
         "auth-redirect-localhost",
-        "errors-swallowed"
+        "errors-swallowed",
+        "oauth-redirect-mismatch"
       ],
       "question": [
         "rls-off",

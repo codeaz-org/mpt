@@ -366,7 +366,8 @@
       "Freefall \u2013 the self\u2011hosted voice & screen agent that replaces your paid Skydive subscription",
       "Schedule Facebook Posts Without Paying for Social Media Tools",
       "Launch checklist #20: Columns you filter and sort by are indexed",
-      "Legacy Code Cleanup: How to Pay a Developer to Refactor Without Breaking Your Product"
+      "Legacy Code Cleanup: How to Pay a Developer to Refactor Without Breaking Your Product",
+      "The self-hosted YouTube client that replaces YouTube Premium"
     ]
   },
   "uploads": [
@@ -8364,6 +8365,32 @@
       "linkedin_post_id": "6b2b7808c6a47845f39fff69",
       "archetype": "mpt",
       "ts": "2026-12-23T07:27:42"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "The self-hosted YouTube client that replaces YouTube Premium",
+      "title": "Why This Self\u2011Hosted YouTube Client is the New Premium Alternative",
+      "question": "What is biolend83/tubehaus and should I run it?",
+      "question_id": null,
+      "question_url": null,
+      "rescue": null,
+      "rescue_format": null,
+      "mode": "star_rising",
+      "repo": "biolend83/tubehaus",
+      "repo_url": "https://github.com/biolend83/tubehaus",
+      "repo_stars": 3604,
+      "repo_replaces": "YouTube Premium",
+      "youtube": "qyXD0esHM4o",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b2bf6acdd84ee16c207ff80",
+      "tiktok_caption": "Why This Self\u2011Hosted YouTube Client is the New Premium Alternative\n\nExplore how this open\u2011source project lets you enjoy YouTube without ads or limits, all on your own server. Dive in now and see how easy it is to set up\u2014follow for more tech hacks!\n\nbiolend83/tubehaus: https://github.com/biolend83/tubehaus\n\n#opensource #selfhosted #youtubeclient #nocodefounder #techhacks",
+      "instagram": true,
+      "instagram_post_id": "6b2bf6b7f32c7232f93795a4",
+      "linkedin": true,
+      "linkedin_post_id": "6b2bf6c2fed5c11568606072",
+      "archetype": "StarRising",
+      "ts": "2026-12-23T16:28:23"
     }
   ],
   "repos": {
@@ -8581,7 +8608,8 @@
       "ruvnet/RuView",
       "Gimanh/taskview-community",
       "henrygd/beszel",
-      "walidboulanouar/freefall"
+      "walidboulanouar/freefall",
+      "biolend83/tubehaus"
     ]
   },
   "modes": {
@@ -8882,7 +8910,8 @@
       "star_rising",
       "question",
       "rescue",
-      "question"
+      "question",
+      "star_rising"
     ]
   },
   "rescue": {

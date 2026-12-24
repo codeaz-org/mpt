@@ -368,7 +368,8 @@
       "Launch checklist #20: Columns you filter and sort by are indexed",
       "Legacy Code Cleanup: How to Pay a Developer to Refactor Without Breaking Your Product",
       "The self-hosted YouTube client that replaces YouTube Premium",
-      "Your form checks happen only in the browser"
+      "Your form checks happen only in the browser",
+      "Cost to Build a Raspberry Pi Gaming PC vs. Desktop"
     ]
   },
   "uploads": [
@@ -8418,6 +8419,32 @@
       "linkedin_post_id": "6b2c47bbf4651c6202ba3945",
       "archetype": "mpt",
       "ts": "2026-12-23T22:13:52"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "Cost to Build a Raspberry Pi Gaming PC vs. Desktop",
+      "title": "Raspberry Pi Gaming PC vs. Desktop: Which Saves You Money?",
+      "question": "Can a Raspberry Pi replace your PC Gaming Setup?",
+      "question_id": "yt:Pk9ZEXfwckM",
+      "question_url": "https://youtube.com/watch?v=Pk9ZEXfwckM",
+      "rescue": null,
+      "rescue_format": null,
+      "mode": "question",
+      "repo": null,
+      "repo_url": null,
+      "repo_stars": null,
+      "repo_replaces": null,
+      "youtube": "nbo6awzR1U0",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b2cccbaf4651c6202e148a7",
+      "tiktok_caption": "Raspberry Pi Gaming PC vs. Desktop: Which Saves You Money?\n\nSee how a DIY Raspberry Pi gaming rig stacks up against a full desktop in cost and performance. Hit follow for more budget tech hacks!\n\n#pc #pctips #pcbuilding #mryeester #raspberrypi",
+      "instagram": true,
+      "instagram_post_id": "6b2cccc5f3f624c49fc784cc",
+      "linkedin": true,
+      "linkedin_post_id": "6b2ccccff3f624c49fc78717",
+      "archetype": "BuyOrBuild",
+      "ts": "2026-12-24T07:41:42"
     }
   ],
   "repos": {
@@ -8939,7 +8966,8 @@
       "rescue",
       "question",
       "star_rising",
-      "rescue"
+      "rescue",
+      "question"
     ]
   },
   "rescue": {

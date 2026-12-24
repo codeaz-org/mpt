@@ -369,7 +369,8 @@
       "Legacy Code Cleanup: How to Pay a Developer to Refactor Without Breaking Your Product",
       "The self-hosted YouTube client that replaces YouTube Premium",
       "Your form checks happen only in the browser",
-      "Cost to Build a Raspberry Pi Gaming PC vs. Desktop"
+      "Cost to Build a Raspberry Pi Gaming PC vs. Desktop",
+      "The all-in-one self-hosted SSH, SFTP, VNC, and AI assistant that replaces paid remote access tools"
     ]
   },
   "uploads": [
@@ -8445,6 +8446,32 @@
       "linkedin_post_id": "6b2ccccff3f624c49fc78717",
       "archetype": "BuyOrBuild",
       "ts": "2026-12-24T07:41:42"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "The all-in-one self-hosted SSH, SFTP, VNC, and AI assistant that replaces paid remote access tools",
+      "title": "All\u2011In\u2011One Remote Access & AI Assistant\u2014No Paid Tools Needed!",
+      "question": "What is Yeachan-Heo/oh-my-claudecode and should I run it?",
+      "question_id": null,
+      "question_url": null,
+      "rescue": null,
+      "rescue_format": null,
+      "mode": "star_rising",
+      "repo": "Yeachan-Heo/oh-my-claudecode",
+      "repo_url": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+      "repo_stars": 41418,
+      "repo_replaces": "Paid remote desktop services",
+      "youtube": "ktD_E9hdEjI",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b2d4701799bc4be8f242971",
+      "tiktok_caption": "All\u2011In\u2011One Remote Access & AI Assistant\u2014No Paid Tools Needed!\n\nDiscover this open\u2011source project that bundles SSH, SFTP, VNC, and an AI assistant into one self\u2011hosted solution. It\u2019s free, powerful, and ready to deploy\u2014give it a try today!\n\nYeachan-Heo/oh-my-claudecode: https://github.com/Yeachan-Heo/oh-my-claudecode\n\n#opensource #remotetools #selfhosted #aiassistant #nocodefounder",
+      "instagram": true,
+      "instagram_post_id": "6b2d470c17c09749fe06804f",
+      "linkedin": true,
+      "linkedin_post_id": "6b2d4716a2e9933895f1b5cc",
+      "archetype": "StarRising",
+      "ts": "2026-12-24T16:23:11"
     }
   ],
   "repos": {
@@ -8663,7 +8690,8 @@
       "Gimanh/taskview-community",
       "henrygd/beszel",
       "walidboulanouar/freefall",
-      "biolend83/tubehaus"
+      "biolend83/tubehaus",
+      "Yeachan-Heo/oh-my-claudecode"
     ]
   },
   "modes": {
@@ -8967,7 +8995,8 @@
       "question",
       "star_rising",
       "rescue",
-      "question"
+      "question",
+      "star_rising"
     ]
   },
   "rescue": {

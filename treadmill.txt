@@ -1,0 +1,6 @@
+He walks through Google Maps at his desk
+
+You can walk through any city on Earth, without leaving your desk. A Reddit user had a cheap desk treadmill, stuck with a clunky remote and the maker's own software. So he asked Claude Code to build a new one. It controls the treadmill over Bluetooth, from his own app. Then he connected Google Maps. Now he walks between real places, and watches the street go by. Same cheap treadmill. He only changed the software. What do you own that has a terrible app?
+
+Source: XDA Developers / Reddit user pdawes
+https://www.xda-developers.com/most-useful-things-people-built-with-claude-code/

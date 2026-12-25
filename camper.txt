@@ -1,0 +1,6 @@
+Two years with a terrible app, until Claude
+
+For two years, one terrible app controlled this whole camper. Lights. Air conditioning. The generator. All locked inside it. So the owner handed the app itself to Claude. Claude read it, and worked out how it talks to the camper over Bluetooth. Then came a new app. A website. Even smart home controls. It still has bugs. The owner says fewer than the original. And the old app? Claude fixed that too. Now it's the backup.
+
+Source: Hacker News, AshleyGrant
+https://agentsinthewildai.com/cases/120-replace-an-rv-s-terrible-control-app-by-reverse-engineering/

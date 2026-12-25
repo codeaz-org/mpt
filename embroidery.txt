@@ -1,0 +1,6 @@
+A $300 machine wanted a subscription
+
+Someone bought a three hundred dollar embroidery machine. Then it needed a subscription. So they started listening to it. Every design sent to the machine is just a message. They captured those messages, and worked out the language. Then ChatGPT helped build a whole new app around it. The owner says they'd never have started by hand. With AI, it was fairly easy. The code is on GitHub. You bought the machine. Why rent the button that starts it?
+
+Source: Hacker News, simpsoka
+https://news.ycombinator.com/item?id=50470488

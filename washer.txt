@@ -1,0 +1,6 @@
+A dumb washing machine that messages you
+
+This washing machine has no wifi. It still messages you when it's done. Before, there was only a beep. Miss it, and the clothes sit there wet. So a tech writer stuck a tiny motion sensor on the side. It feels the machine shake. But washers stop and start. A simple sensor would say finished again and again. Claude Code wrote the part that tells the difference. Filling. Spinning. Really done. Bump into the machine? It ignores you. Now the phone buzzes when it's over. And nobody had to open the machine.
+
+Source: XDA Developers
+https://www.xda-developers.com/gave-claude-code-esp32-dumb-appliance-made-appliance-work-home-assistant/

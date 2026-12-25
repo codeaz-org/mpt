@@ -372,7 +372,8 @@
       "Cost to Build a Raspberry Pi Gaming PC vs. Desktop",
       "The all-in-one self-hosted SSH, SFTP, VNC, and AI assistant that replaces paid remote access tools",
       "Your password reset and signup emails send people to localhost",
-      "The Python tool that replaces paid motion\u2011design SaaS for promo videos"
+      "The Python tool that replaces paid motion\u2011design SaaS for promo videos",
+      "Homedroid: Self-hosted home server on an old Android phone that replaces multiple paid services"
     ]
   },
   "uploads": [
@@ -8526,6 +8527,32 @@
       "linkedin_post_id": "6b2e1dd31190b2fe847ebf62",
       "archetype": "StarRising",
       "ts": "2026-12-25T07:39:36"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "Homedroid: Self-hosted home server on an old Android phone that replaces multiple paid services",
+      "title": "Turn an Old Android Phone Into a Free Home Server \ud83d\ude80",
+      "question": "What is sudiptacmd/homedroid and should I run it?",
+      "question_id": null,
+      "question_url": null,
+      "rescue": null,
+      "rescue_format": null,
+      "mode": "star_rising",
+      "repo": "sudiptacmd/homedroid",
+      "repo_url": "https://github.com/sudiptacmd/homedroid",
+      "repo_stars": 4970,
+      "repo_replaces": "Various paid home server and streaming services",
+      "youtube": "IguvIVos32g",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b2e9d042b0a871074e28da3",
+      "tiktok_caption": "Turn an Old Android Phone Into a Free Home Server \ud83d\ude80\n\nDiscover how the open-source project Homedroid lets you replace multiple paid services with a single, self\u2011hosted home server on an old Android device. Follow for more tech hacks that keep your data in your pocket!\n\nsudiptacmd/homedroid: https://github.com/sudiptacmd/homedroid\n\n#homelab #opensource #selfhosted #android #nocode",
+      "instagram": true,
+      "instagram_post_id": "6b2e9d0f20526577bb6a30b5",
+      "linkedin": true,
+      "linkedin_post_id": "6b2e9d1a3b7750b7ea9fb1cc",
+      "archetype": "mpt",
+      "ts": "2026-12-25T16:42:40"
     }
   ],
   "repos": {
@@ -8746,7 +8773,9 @@
       "walidboulanouar/freefall",
       "biolend83/tubehaus",
       "Yeachan-Heo/oh-my-claudecode",
-      "tugrawork-creator/saas-motion-kit"
+      "tugrawork-creator/saas-motion-kit",
+      "t8y2/motty",
+      "sudiptacmd/homedroid"
     ]
   },
   "modes": {
@@ -9053,6 +9082,7 @@
       "question",
       "star_rising",
       "rescue",
+      "star_rising",
       "star_rising"
     ]
   },

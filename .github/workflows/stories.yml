@@ -1,0 +1,29 @@
+name: AI stories (render only)
+# Renders the videos in stories.json and keeps them as a download. Publishes nothing.
+on:
+  push:
+    branches: [real-ai-stories]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-montserrat
+      - run: pip install requests edge-tts
+      - run: python -m unittest test_stories
+      - env:
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+        run: python stories.py
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ai-stories
+          path: out/
+          retention-days: 7

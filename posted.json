@@ -371,7 +371,8 @@
       "Your form checks happen only in the browser",
       "Cost to Build a Raspberry Pi Gaming PC vs. Desktop",
       "The all-in-one self-hosted SSH, SFTP, VNC, and AI assistant that replaces paid remote access tools",
-      "Your password reset and signup emails send people to localhost"
+      "Your password reset and signup emails send people to localhost",
+      "The Python tool that replaces paid motion\u2011design SaaS for promo videos"
     ]
   },
   "uploads": [
@@ -8499,6 +8500,32 @@
       "linkedin_post_id": "6b2d9ade17c09749fe247cd5",
       "archetype": "mpt",
       "ts": "2026-12-24T22:20:53"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "The Python tool that replaces paid motion\u2011design SaaS for promo videos",
+      "title": "Python Tool That Outsmarts Paid Motion\u2011Design SaaS",
+      "question": "What is tugrawork-creator/saas-motion-kit and should I run it?",
+      "question_id": null,
+      "question_url": null,
+      "rescue": null,
+      "rescue_format": null,
+      "mode": "star_rising",
+      "repo": "tugrawork-creator/saas-motion-kit",
+      "repo_url": "https://github.com/tugrawork-creator/saas-motion-kit",
+      "repo_stars": 361,
+      "repo_replaces": "paid motion\u2011design services",
+      "youtube": "qXavpbs43Cw",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b2e1dbe1444d0e1aa3319d4",
+      "tiktok_caption": "Python Tool That Outsmarts Paid Motion\u2011Design SaaS\n\nDiscover how the open\u2011source project tugrawork-creator/saas-motion-kit can replace expensive motion\u2011design software for promo videos. Want to learn more? Hit follow for deeper dives!\n\ntugrawork-creator/saas-motion-kit: https://github.com/tugrawork-creator/saas-motion-kit\n\n#nocodefounder #opensource #motiondesign #python #videopromo",
+      "instagram": true,
+      "instagram_post_id": "6b2e1dc82b0a871074b91624",
+      "linkedin": true,
+      "linkedin_post_id": "6b2e1dd31190b2fe847ebf62",
+      "archetype": "StarRising",
+      "ts": "2026-12-25T07:39:36"
     }
   ],
   "repos": {
@@ -8718,7 +8745,8 @@
       "henrygd/beszel",
       "walidboulanouar/freefall",
       "biolend83/tubehaus",
-      "Yeachan-Heo/oh-my-claudecode"
+      "Yeachan-Heo/oh-my-claudecode",
+      "tugrawork-creator/saas-motion-kit"
     ]
   },
   "modes": {
@@ -9024,7 +9052,8 @@
       "rescue",
       "question",
       "star_rising",
-      "rescue"
+      "rescue",
+      "star_rising"
     ]
   },
   "rescue": {

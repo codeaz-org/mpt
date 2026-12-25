@@ -3,6 +3,7 @@ name: AI stories (render only)
 on:
   push:
     branches: [real-ai-stories]
+    paths: [stories.py, stories.json]
   workflow_dispatch:
 permissions:
   contents: read

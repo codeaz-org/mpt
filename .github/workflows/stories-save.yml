@@ -1,0 +1,26 @@
+name: Save AI story videos to a branch
+# Copies the videos of one finished render to the ai-stories-output branch. Posts nothing.
+on:
+  push:
+    branches: [real-ai-stories]
+    paths: [stories-run.txt]
+permissions:
+  contents: write
+  actions: read
+jobs:
+  save:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          run_id=$(tr -cd 0-9 < stories-run.txt)
+          mkdir /tmp/out && cd /tmp/out
+          gh run download "$run_id" -R "$GITHUB_REPOSITORY" -n ai-stories
+          git init -q -b ai-stories-output .
+          git config user.name "autopilot-bot"
+          git config user.email "actions@github.com"
+          git add . && git commit -qm "AI story videos from run $run_id"
+          git push -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" ai-stories-output

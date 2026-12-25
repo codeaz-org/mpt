@@ -373,7 +373,8 @@
       "The all-in-one self-hosted SSH, SFTP, VNC, and AI assistant that replaces paid remote access tools",
       "Your password reset and signup emails send people to localhost",
       "The Python tool that replaces paid motion\u2011design SaaS for promo videos",
-      "Homedroid: Self-hosted home server on an old Android phone that replaces multiple paid services"
+      "Homedroid: Self-hosted home server on an old Android phone that replaces multiple paid services",
+      "Your app fails silently, so you only hear about bugs from angry users"
     ]
   },
   "uploads": [
@@ -8553,6 +8554,32 @@
       "linkedin_post_id": "6b2e9d1a3b7750b7ea9fb1cc",
       "archetype": "mpt",
       "ts": "2026-12-25T16:42:40"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "Your app fails silently, so you only hear about bugs from angry users",
+      "title": "Your app fails silently and only users report bugs",
+      "question": "My app has this problem: Your app fails silently, so you only hear about bugs from angry users. What is going on and how do I fix it?",
+      "question_id": null,
+      "question_url": null,
+      "rescue": "errors-swallowed",
+      "rescue_format": "explainer",
+      "mode": "rescue",
+      "repo": null,
+      "repo_url": null,
+      "repo_stars": null,
+      "repo_replaces": null,
+      "youtube": "AhPsrLPxkM8",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b2eea606a8dfd2bf7f4457b",
+      "tiktok_caption": "Your app fails silently and only users report bugs\n\nYour app fails silently, so you only hear about bugs from angry users. If errors are caught and ignored, the user sees nothing and you get no record. You cannot fix what you cannot see.\n\nBuilt your app with Lovable, Bolt, v0 or Replit and it keeps breaking? Get it audited: https://rescue.codeaz.org\n\n#lovable #boltnew #supabase #vibecoding #nocode",
+      "instagram": true,
+      "instagram_post_id": "6b2eea6c73b72b98a4daef25",
+      "linkedin": true,
+      "linkedin_post_id": "6b2eea761190b2fe84c408bb",
+      "archetype": "mpt",
+      "ts": "2026-12-25T22:12:44"
     }
   ],
   "repos": {
@@ -9083,7 +9110,8 @@
       "star_rising",
       "rescue",
       "star_rising",
-      "star_rising"
+      "star_rising",
+      "rescue"
     ]
   },
   "rescue": {
@@ -9128,7 +9156,8 @@
         "fix-or-rebuild",
         "no-version-control",
         "fix-loop",
-        "no-server-validation"
+        "no-server-validation",
+        "errors-swallowed"
       ],
       "check": [
         "edge-function-no-auth",

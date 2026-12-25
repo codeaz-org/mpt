@@ -1,5 +1,6 @@
 import subprocess, tempfile, unittest
 from pathlib import Path
+from unittest import mock
 import stories
 
 
@@ -44,6 +45,24 @@ class StoriesTest(unittest.TestCase):
         words = stories.timed_words("It worked. Then more came", [], 3)
         self.assertEqual([" ".join(w[0] for w in g) for g in stories.groups(words)],
                          ["It worked.", "Then more came"])
+
+    def test_the_clip_title_decides_between_results(self):
+        drone = {"url": "https://www.pexels.com/video/person-controlling-drone-with-remote-1/"}
+        tv = {"url": "https://www.pexels.com/video/hand-holding-a-remote-control-2/"}
+        self.assertGreater(stories.match("hand remote control", tv),
+                           stories.match("hand remote control", drone))
+
+    def test_a_dropped_voice_connection_is_retried(self):
+        calls = []
+        def flaky(coro):
+            coro.close(); calls.append(1)
+            if len(calls) < 3:
+                raise ConnectionError("dropped")
+            return [(0, 1)]
+        with mock.patch.object(stories.asyncio, "run", flaky), \
+             mock.patch.object(stories.time, "sleep"):
+            self.assertEqual(stories.speak("hi", "v", "+0%", "/dev/null"), [(0, 1)])
+        self.assertEqual(len(calls), 3)
 
     def test_a_story_renders_end_to_end(self):
         with tempfile.TemporaryDirectory() as d:

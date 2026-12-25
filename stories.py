@@ -9,7 +9,7 @@ Every script is final text in stories.json, so there is no model in this path.
 One line of narration is one beat; its `shots` cut evenly across it. Captions follow the
 voice word by word. Each video carries a small 'stock footage' label and names its source.
 """
-import asyncio, json, os, re, subprocess, sys, tempfile
+import asyncio, json, os, re, subprocess, sys, tempfile, time
 from pathlib import Path
 
 import requests
@@ -59,7 +59,14 @@ def speak(text, voice, rate, path):
                 elif c["type"] == "WordBoundary":
                     words.append((c["offset"] / 1e7, (c["offset"] + c["duration"]) / 1e7))
         return words
-    return asyncio.run(go())
+    for attempt in range(6):
+        try:
+            return asyncio.run(go())
+        except Exception as e:   # the free voice service drops connections under load
+            if attempt == 5:
+                raise
+            log(f"  voice dropped ({type(e).__name__}), trying again")
+            time.sleep(5 * (attempt + 1))
 
 
 def timed_words(say, stamps, length):
@@ -90,15 +97,22 @@ def best_file(video):
     return min(files, key=lambda f: abs(f["width"] - W), default=None)
 
 
+def match(term, video):
+    """How many of the search words the clip's own title contains. The search ranks loosely:
+    'remote control hand' led with a drone, 'annoyed person phone' with a woman crying."""
+    title = re.sub(r"[^a-z]+", " ", (video.get("url") or "").lower()).split()
+    return sum(any(t.startswith(w[:5]) for t in title) for w in term.lower().split())
+
+
 def fetch(term, used, path, need):
-    """The first unused portrait clip for a term that is long enough; shorter searches of
-    the same term if the exact one finds nothing."""
+    """The unused portrait clip whose title fits the term best, among those long enough;
+    shorter searches of the same term if the exact one finds nothing."""
     words = term.split()
     for q in dict.fromkeys([term, " ".join(words[:2]), words[0]]):
         r = requests.get(SEARCH, headers={"Authorization": os.environ["PEXELS_API_KEY"].strip()},
-                         params={"query": q, "orientation": "portrait", "per_page": 20}, timeout=30)
+                         params={"query": q, "orientation": "portrait", "per_page": 40}, timeout=30)
         r.raise_for_status()
-        for v in r.json().get("videos", []):
+        for v in sorted(r.json().get("videos", []), key=lambda v: -match(term, v)):
             f = best_file(v)
             if not f or v["id"] in used or v.get("duration", 0) < need + .3:
                 continue

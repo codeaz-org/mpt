@@ -374,7 +374,8 @@
       "Your password reset and signup emails send people to localhost",
       "The Python tool that replaces paid motion\u2011design SaaS for promo videos",
       "Homedroid: Self-hosted home server on an old Android phone that replaces multiple paid services",
-      "Your app fails silently, so you only hear about bugs from angry users"
+      "Your app fails silently, so you only hear about bugs from angry users",
+      "Self-hosted Pi\u2011hole + OpenDNS FamilyShield to monitor child internet usage"
     ]
   },
   "uploads": [
@@ -8580,6 +8581,32 @@
       "linkedin_post_id": "6b2eea761190b2fe84c408bb",
       "archetype": "mpt",
       "ts": "2026-12-25T22:12:44"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "Self-hosted Pi\u2011hole + OpenDNS FamilyShield to monitor child internet usage",
+      "title": "Guard Kids' Internet: Self\u2011Hosted Pi\u2011hole + OpenDNS FamilyShield \ud83d\udeab\ud83d\udcf1",
+      "question": "how do i monitor my child's internet activity",
+      "question_id": "gsuggest:how do i monitor my child's internet activity",
+      "question_url": "https://www.google.com/search?q=how%20do%20i%20monitor%20my%20child%27s%20internet%20activity",
+      "rescue": null,
+      "rescue_format": null,
+      "mode": "question",
+      "repo": null,
+      "repo_url": null,
+      "repo_stars": null,
+      "repo_replaces": null,
+      "youtube": "mMda3RgiT0I",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b2f70513b7750b7eae3938d",
+      "tiktok_caption": "Guard Kids' Internet: Self\u2011Hosted Pi\u2011hole + OpenDNS FamilyShield \ud83d\udeab\ud83d\udcf1\n\nLearn how to set up a self\u2011hosted Pi\u2011hole combined with OpenDNS FamilyShield to monitor and block unwanted content for your kids. Protect their online experience\u2014watch now and follow for more tech hacks!\n\n#pihole #opendns #familyshield #kidsafe #homenetwork",
+      "instagram": true,
+      "instagram_post_id": "6b2f705b1190b2fe84ed7592",
+      "linkedin": true,
+      "linkedin_post_id": "6b2f706673b72b98a403b884",
+      "archetype": "CostTeardown",
+      "ts": "2026-12-26T07:44:12"
     }
   ],
   "repos": {
@@ -8802,7 +8829,8 @@
       "Yeachan-Heo/oh-my-claudecode",
       "tugrawork-creator/saas-motion-kit",
       "t8y2/motty",
-      "sudiptacmd/homedroid"
+      "sudiptacmd/homedroid",
+      "mdiri-ai/SoduWork"
     ]
   },
   "modes": {
@@ -9111,7 +9139,8 @@
       "rescue",
       "star_rising",
       "star_rising",
-      "rescue"
+      "rescue",
+      "question"
     ]
   },
   "rescue": {

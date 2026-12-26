@@ -375,7 +375,8 @@
       "The Python tool that replaces paid motion\u2011design SaaS for promo videos",
       "Homedroid: Self-hosted home server on an old Android phone that replaces multiple paid services",
       "Your app fails silently, so you only hear about bugs from angry users",
-      "Self-hosted Pi\u2011hole + OpenDNS FamilyShield to monitor child internet usage"
+      "Self-hosted Pi\u2011hole + OpenDNS FamilyShield to monitor child internet usage",
+      "Muse4AI \u2013 the self-hosted AI employee platform that replaces paid AI workforce services"
     ]
   },
   "uploads": [
@@ -8607,6 +8608,32 @@
       "linkedin_post_id": "6b2f706673b72b98a403b884",
       "archetype": "CostTeardown",
       "ts": "2026-12-26T07:44:12"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "Muse4AI \u2013 the self-hosted AI employee platform that replaces paid AI workforce services",
+      "title": "Muse4AI: Replace Paid AI Staff with a Free, Self\u2011Hosted Platform",
+      "question": "What is andrew-babo/muse4ai and should I run it?",
+      "question_id": null,
+      "question_url": null,
+      "rescue": null,
+      "rescue_format": null,
+      "mode": "star_rising",
+      "repo": "andrew-babo/muse4ai",
+      "repo_url": "https://github.com/andrew-babo/muse4ai",
+      "repo_stars": 2860,
+      "repo_replaces": "Paid AI employee services",
+      "youtube": "g1NYrvmC6sw",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b2fe3f2b240e18b87012fda",
+      "tiktok_caption": "Muse4AI: Replace Paid AI Staff with a Free, Self\u2011Hosted Platform\n\nDiscover how Muse4AI turns your server into a full\u2011blown AI workforce, cutting costs and boosting control. Dive into the code, try it yourself, and stay tuned for more open\u2011source breakthroughs\u2014follow for updates!\n\nandrew-babo/muse4ai: https://github.com/andrew-babo/muse4ai\n\n#muse4ai #opensource #aiplatform #nocodefounder #selfhosted",
+      "instagram": true,
+      "instagram_post_id": "6b2fe3fd2b0a8710745300b2",
+      "linkedin": true,
+      "linkedin_post_id": "6b2fe40820526577bbd9f259",
+      "archetype": "StarRising",
+      "ts": "2026-12-26T15:57:32"
     }
   ],
   "repos": {
@@ -8830,7 +8857,10 @@
       "tugrawork-creator/saas-motion-kit",
       "t8y2/motty",
       "sudiptacmd/homedroid",
-      "mdiri-ai/SoduWork"
+      "mdiri-ai/SoduWork",
+      "ersinkoc/phonebox",
+      "dreamshiftdev/dreamshift",
+      "andrew-babo/muse4ai"
     ]
   },
   "modes": {
@@ -9140,7 +9170,8 @@
       "star_rising",
       "star_rising",
       "rescue",
-      "question"
+      "question",
+      "star_rising"
     ]
   },
   "rescue": {

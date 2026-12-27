@@ -50,7 +50,9 @@ def niche_voice(video):
     return re.sub(r"-(Male|Female)$", "", name)
 
 
-WAITS = (5, 15, 30, 60, 90)     # the service is free and now and then turns a request away
+# The service is free and some days drops half of all requests, so ask again quickly and often
+# before giving up. Never another voice: the channel has one.
+WAITS = (2, 2, 3, 3, 5, 5, 8, 10, 15, 20, 30)
 
 
 def speak(text, voice, patient=True):
@@ -95,6 +97,17 @@ def _plain(s): return re.sub(r"[^\w]", "", s.lower())
 
 
 def speak_lines(lines, voice, patient=True):
+    try:
+        return _speak_together(lines, voice, patient)
+    except NoVoice:
+        if not patient:
+            raise
+        # short requests get through more often, and each one that does is kept
+        log("reading line by line instead")
+        return [speak(line, voice, patient) for line in lines]
+
+
+def _speak_together(lines, voice, patient):
     """[(samples, marks), ...], one per line, read in a single request: it sounds like one
     person telling one story, and the service gets one call instead of eight."""
     audio, marks = speak(" ".join(lines), voice, patient)

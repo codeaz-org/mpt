@@ -136,8 +136,9 @@ def page(uploads=(), now=None, folder=None, workflow=None, watchable=lambda item
             links = [f"[watch]({file_url(path)})"] if watchable(path) else []
             if (path / "preview.jpg").exists():
                 links.append(f"[stills](queue/explainers/{path.name}/preview.jpg)")
+            shown = " · ".join(links)
             lines.append(f"| {i} | [{_cell(video['title'])}](queue/explainers/{path.name}) | "
-                         f"{when:%a} {when.day} {when:%b, %H:%M} | {" · ".join(links)} |")
+                         f"{when:%a} {when.day} {when:%b, %H:%M} | {shown} |")
     else:
         lines += ["**Nothing is waiting,** so the autopilot is making its own videos."]
     if stuck:

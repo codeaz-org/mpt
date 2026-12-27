@@ -2,12 +2,12 @@
 
 **4 videos waiting.** These go out first, one per run. The autopilot makes its own videos only when this list is empty.
 
-| # | Video | Goes out around (Romania) | Stills |
+| # | Video | Goes out around (Romania) | |
 |---|---|---|---|
-| 1 | [Why does ChatGPT always pick 17?](queue/explainers/01-pick-17) | Mon 28 Dec, 03:00 | [look](queue/explainers/01-pick-17/preview.jpg) |
-| 2 | [Two people tap Buy on the last ticket. Who gets it?](queue/explainers/02-last-ticket) | Mon 28 Dec, 11:00 | [look](queue/explainers/02-last-ticket/preview.jpg) |
-| 3 | [Why does ChatGPT always agree with you?](queue/explainers/03-always-agrees) | Mon 28 Dec, 19:00 | [look](queue/explainers/03-always-agrees/preview.jpg) |
-| 4 | [Why does Claude Code use so many tokens?](queue/explainers/04-claude-code-tokens) | Tue 29 Dec, 03:00 | [look](queue/explainers/04-claude-code-tokens/preview.jpg) |
+| 1 | [Why does ChatGPT always pick 17?](queue/explainers/01-pick-17) | Mon 28 Dec, 03:00 | [stills](queue/explainers/01-pick-17/preview.jpg) |
+| 2 | [Two people tap Buy on the last ticket. Who gets it?](queue/explainers/02-last-ticket) | Mon 28 Dec, 11:00 | [stills](queue/explainers/02-last-ticket/preview.jpg) |
+| 3 | [Why does ChatGPT always agree with you?](queue/explainers/03-always-agrees) | Mon 28 Dec, 19:00 | [stills](queue/explainers/03-always-agrees/preview.jpg) |
+| 4 | [Why does Claude Code use so many tokens?](queue/explainers/04-claude-code-tokens) | Tue 29 Dec, 03:00 | [stills](queue/explainers/04-claude-code-tokens/preview.jpg) |
 
 ## Published lately
 

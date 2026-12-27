@@ -1,0 +1,29 @@
+name: probe
+on: { pull_request: { paths: [".github/workflows/probe.yml"] } }
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: |
+          pip install -q edge-tts
+          pip show edge-tts | grep Version
+          cat > p.py <<'P'
+          import asyncio, edge_tts, time
+          T = "Ask ChatGPT for a random number from 1 to 30. There's a good chance it says 17."
+          async def go(v, **k):
+              n = m = 0
+              async for p in edge_tts.Communicate(T, v, **k).stream():
+                  if p["type"] == "audio": n += len(p["data"])
+                  else: m += 1
+              return n, m
+          A = "en-US-AndrewMultilingualNeural"
+          for _ in range(2):
+              for v, k in [(A, dict(rate="+8%")), (A, dict(rate="+8%", boundary="WordBoundary")), (A, dict(rate="+8%", boundary="SentenceBoundary")), ("en-US-AndrewNeural", dict(rate="+8%", boundary="WordBoundary")), ("en-US-ChristopherNeural", dict(rate="+8%", boundary="WordBoundary"))]:
+                  try: print(v, k, asyncio.run(go(v, **k)), flush=True)
+                  except Exception as e: print(v, k, "FAIL", type(e).__name__, flush=True)
+                  time.sleep(2)
+          P
+          python p.py

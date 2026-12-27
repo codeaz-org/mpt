@@ -376,7 +376,8 @@
       "Homedroid: Self-hosted home server on an old Android phone that replaces multiple paid services",
       "Your app fails silently, so you only hear about bugs from angry users",
       "Self-hosted Pi\u2011hole + OpenDNS FamilyShield to monitor child internet usage",
-      "Muse4AI \u2013 the self-hosted AI employee platform that replaces paid AI workforce services"
+      "Muse4AI \u2013 the self-hosted AI employee platform that replaces paid AI workforce services",
+      "Your Stripe webhook accepts any request without checking the signature"
     ]
   },
   "uploads": [
@@ -8634,6 +8635,32 @@
       "linkedin_post_id": "6b2fe40820526577bbd9f259",
       "archetype": "StarRising",
       "ts": "2026-12-26T15:57:32"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "Your Stripe webhook accepts any request without checking the signature",
+      "title": "Your Stripe webhook accepts any request without checking the signature",
+      "question": "My app has this problem: Your Stripe webhook accepts any request without checking the signature. What is going on and how do I fix it?",
+      "question_id": null,
+      "question_url": null,
+      "rescue": "stripe-webhook-unverified",
+      "rescue_format": "explainer",
+      "mode": "rescue",
+      "repo": null,
+      "repo_url": null,
+      "repo_stars": null,
+      "repo_replaces": null,
+      "youtube": "a2f9i5joBp0",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b30b8b837f76de5f0ceb132",
+      "tiktok_caption": "Your Stripe webhook accepts any request without checking the signature\n\nYour Stripe webhook accepts any request without checking the signature. Stripe signs every webhook with a secret. If your endpoint does not verify that signature, anyone who finds the URL can send a fake payment event and get access for free.\n\nBuilt your app with Lovable, Bolt, v0 or Replit and it keeps breaking? Get it audited: https://rescue.codeaz.org\n\n#lovable #boltnew #supabase #vibecoding #nocode",
+      "instagram": true,
+      "instagram_post_id": "6b30b8c337f76de5f0ceb4bf",
+      "linkedin": true,
+      "linkedin_post_id": "6b30b8cd37f76de5f0ceb99e",
+      "archetype": "mpt",
+      "ts": "2026-12-27T07:05:24"
     }
   ],
   "repos": {
@@ -9171,7 +9198,8 @@
       "star_rising",
       "rescue",
       "question",
-      "star_rising"
+      "star_rising",
+      "rescue"
     ]
   },
   "rescue": {
@@ -9217,7 +9245,8 @@
         "no-version-control",
         "fix-loop",
         "no-server-validation",
-        "errors-swallowed"
+        "errors-swallowed",
+        "stripe-webhook-unverified"
       ],
       "check": [
         "edge-function-no-auth",

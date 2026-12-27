@@ -4,10 +4,10 @@
 
 | # | Video | Goes out around (Romania) | |
 |---|---|---|---|
-| 1 | [Why does ChatGPT always pick 17?](queue/explainers/01-pick-17) | Mon 28 Dec, 03:00 | [stills](queue/explainers/01-pick-17/preview.jpg) |
-| 2 | [Two people tap Buy on the last ticket. Who gets it?](queue/explainers/02-last-ticket) | Mon 28 Dec, 11:00 | [stills](queue/explainers/02-last-ticket/preview.jpg) |
-| 3 | [Why does ChatGPT always agree with you?](queue/explainers/03-always-agrees) | Mon 28 Dec, 19:00 | [stills](queue/explainers/03-always-agrees/preview.jpg) |
-| 4 | [Why does Claude Code use so many tokens?](queue/explainers/04-claude-code-tokens) | Tue 29 Dec, 03:00 | [stills](queue/explainers/04-claude-code-tokens/preview.jpg) |
+| 1 | [Why does ChatGPT always pick 17?](queue/explainers/01-pick-17) | Mon 28 Dec, 03:00 | [watch](https://github.com/codeaz-org/mpt/releases/download/queue-videos/01-pick-17-ced0452d69.mp4) · [stills](queue/explainers/01-pick-17/preview.jpg) |
+| 2 | [Two people tap Buy on the last ticket. Who gets it?](queue/explainers/02-last-ticket) | Mon 28 Dec, 11:00 | [watch](https://github.com/codeaz-org/mpt/releases/download/queue-videos/02-last-ticket-b9c18a9c61.mp4) · [stills](queue/explainers/02-last-ticket/preview.jpg) |
+| 3 | [Why does ChatGPT always agree with you?](queue/explainers/03-always-agrees) | Mon 28 Dec, 19:00 | [watch](https://github.com/codeaz-org/mpt/releases/download/queue-videos/03-always-agrees-6ff6f5de28.mp4) · [stills](queue/explainers/03-always-agrees/preview.jpg) |
+| 4 | [Why does Claude Code use so many tokens?](queue/explainers/04-claude-code-tokens) | Tue 29 Dec, 03:00 | [watch](https://github.com/codeaz-org/mpt/releases/download/queue-videos/04-claude-code-tokens-56c2974aa9.mp4) · [stills](queue/explainers/04-claude-code-tokens/preview.jpg) |
 
 ## Published lately
 

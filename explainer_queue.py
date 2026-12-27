@@ -69,8 +69,9 @@ def file_url(item):
 
 def is_ready(item):
     try:
-        req = urllib.request.Request(file_url(item), method="HEAD")
-        return urllib.request.urlopen(req, timeout=30).status == 200
+        # not HEAD: the file host turns those away
+        with urllib.request.urlopen(file_url(item), timeout=30) as r:
+            return r.status == 200
     except (urllib.error.URLError, OSError):
         return False
 

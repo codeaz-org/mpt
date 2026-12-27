@@ -378,7 +378,8 @@
       "Self-hosted Pi\u2011hole + OpenDNS FamilyShield to monitor child internet usage",
       "Muse4AI \u2013 the self-hosted AI employee platform that replaces paid AI workforce services",
       "Your Stripe webhook accepts any request without checking the signature",
-      "Add a Mirror Filter in OBS Studio for Streamers"
+      "Add a Mirror Filter in OBS Studio for Streamers",
+      "Why does ChatGPT always pick 17?"
     ]
   },
   "uploads": [
@@ -8688,6 +8689,33 @@
       "linkedin_post_id": "6b31417cff2c8162da74399c",
       "archetype": "WorkflowDemo",
       "ts": "2026-12-27T16:48:34"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "Why does ChatGPT always pick 17?",
+      "title": "Why does ChatGPT always pick 17?",
+      "question": "why does chatgpt always pick 17",
+      "question_id": null,
+      "question_url": null,
+      "rescue": null,
+      "rescue_format": null,
+      "mode": "explainer",
+      "item": "01-pick-17",
+      "repo": null,
+      "repo_url": null,
+      "repo_stars": null,
+      "repo_replaces": null,
+      "youtube": "LEvDjiTRdNA",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b318215becfa98201a42de7",
+      "tiktok_caption": "Why does ChatGPT always pick 17?\n\nAsk an AI for a random number from 1 to 30 and it says 17 far too often. It isn't rolling dice: it writes the most believable next words, and it learned from us. What did yours say?\n\n#chatgpt #ai #howitworks #claudeai #tech",
+      "instagram": true,
+      "instagram_post_id": "6b31821fbecfa98201a4330e",
+      "linkedin": true,
+      "linkedin_post_id": "6b31822a65381f754b60d4bc",
+      "archetype": "Explainer",
+      "ts": "2026-12-27T21:24:34"
     }
   ],
   "repos": {

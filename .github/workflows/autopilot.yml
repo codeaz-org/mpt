@@ -127,6 +127,10 @@ jobs:
             > /dev/null
           echo "ollama warmed"
 
+      # The setup above takes a while; pick up videos removed or moved in the meantime.
+      - name: Refresh the queue
+        run: git pull --ff-only origin ${{ github.ref_name }} || true
+
       - name: Run autopilot
         env:
           NICHES: ${{ github.event.inputs.niches }}

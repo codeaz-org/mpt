@@ -1931,6 +1931,26 @@ class ExplainerQueueTest(unittest.TestCase):
              mock.patch.object(explainer_queue, "render", lambda i, o: "fresh"):
             self.assertEqual(explainer_queue.fetch(item, out), "fresh")
 
+    def test_the_page_can_remove_reorder_and_restore(self):
+        for n in ("01-a", "02-b", "03-c"): self.item(n)
+        names = lambda: [i.name for i, _ in explainer_queue.waiting()]
+        with mock.patch.object(explainer_queue, "QUEUE_DIR", self.queue), \
+             mock.patch.object(explainer_queue, "REMOVED_DIR", self.root / "removed"):
+            before = explainer_queue.file_name(self.queue / "03-c")
+            self.assertIn("goes out next", explainer_queue.apply("queue: next 03-c"))
+            self.assertEqual(names(), ["03-c", "01-a", "02-b"])
+            self.assertEqual(explainer_queue.file_name(self.queue / "03-c"), before, "moving is not an edit")
+            explainer_queue.apply("queue: next 02-b")
+            self.assertEqual(names(), ["02-b", "03-c", "01-a"])
+            explainer_queue.apply("queue: remove 02-b")
+            self.assertEqual(names(), ["03-c", "01-a"])
+            explainer_queue.apply("queue: restore 02-b")
+            self.assertEqual(names(), ["03-c", "01-a", "02-b"])
+            for bad in ("queue: remove ../../etc", "queue: remove 09-none", "queue: publish 01-a",
+                        "queue: remove 01-a; rm -rf /", "hello"):
+                with self.assertRaises(ValueError): explainer_queue.apply(bad)
+            self.assertEqual(len(names()), 3)
+
     def test_words_get_their_times_from_the_voice(self):
         try:
             import numpy  # noqa: F401

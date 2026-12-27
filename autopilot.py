@@ -1361,7 +1361,7 @@ def publish_explainer(niche, state):
         out = OUT_DIR / f"{item.name}.mp4"
         try:
             # a retry after a failed upload reuses the file it already rendered
-            path = str(out if out.exists() else explainer_queue.render(item, out))
+            path = str(out if out.exists() else explainer_queue.fetch(item, out))
             check_rendered_video(path, " ".join(s.get("say", "") for s in video["scenes"]))
         except Exception as e:
             out.unlink(missing_ok=True)

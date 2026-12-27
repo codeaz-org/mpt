@@ -10,8 +10,9 @@ makes a video of its own when this folder is empty.
 
     python explainer_queue.py          rewrite QUEUE.md
     python explainer_queue.py count    how many are waiting
+    python explainer_queue.py files    <folder> <file name of its finished video>, per line
 """
-import json, os, re, subprocess, sys
+import hashlib, json, os, re, subprocess, sys, urllib.error, urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -19,6 +20,7 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parent
 QUEUE_DIR = ROOT / "queue" / "explainers"
 PAGE = ROOT / "QUEUE.md"
+RELEASE = "queue-videos"     # finished videos waiting to go out, one file each
 WORKFLOW = ROOT / ".github" / "workflows" / "autopilot.yml"
 HOME = ZoneInfo("Europe/Bucharest")
 
@@ -47,6 +49,42 @@ def note_problem(item, problem):
     if problem:
         video["problem"] = problem
     path.write_text(json.dumps(video, indent=2, ensure_ascii=False) + "\n")
+
+
+def file_name(item):
+    """The finished video's file name. It changes with anything that changes the picture or
+    the words, so a file found under it is exactly the version that was reviewed."""
+    video = json.loads((item / "video.json").read_text())
+    video.pop("problem", None)
+    h = hashlib.sha1(json.dumps(video, sort_keys=True).encode())
+    for path in (item / "scenes.js", ROOT / "explainer" / "stage.js", ROOT / "explainer" / "render.py"):
+        h.update(path.read_bytes())
+    return f"{item.name}-{h.hexdigest()[:10]}.mp4"
+
+
+def file_url(item):
+    repo = os.environ.get("GITHUB_REPOSITORY", "codeaz-org/mpt")
+    return f"https://github.com/{repo}/releases/download/{RELEASE}/{file_name(item)}"
+
+
+def is_ready(item):
+    try:
+        req = urllib.request.Request(file_url(item), method="HEAD")
+        return urllib.request.urlopen(req, timeout=30).status == 200
+    except (urllib.error.URLError, OSError):
+        return False
+
+
+def fetch(item, out):
+    """The file the reviewer watched, or a fresh render when there is none."""
+    try:
+        tmp = Path(out).with_suffix(".part")
+        urllib.request.urlretrieve(file_url(item), tmp)
+        tmp.rename(out)
+        return Path(out)
+    except (urllib.error.URLError, OSError) as e:
+        print(f"[queue] no finished file for {item.name} ({e}); rendering it", flush=True)
+        return render(item, out)
 
 
 def render(item, out):
@@ -83,7 +121,7 @@ def slots(n, now=None, workflow=None):
 def _cell(s): return str(s).replace("|", "\\|").replace("\n", " ")
 
 
-def page(uploads=(), now=None, folder=None, workflow=None):
+def page(uploads=(), now=None, folder=None, workflow=None, watchable=lambda item: False):
     items, repo = waiting(folder=folder), os.environ.get("GITHUB_REPOSITORY", "codeaz-org/mpt")
     ready = [i for i in items if not i[1].get("problem")]
     stuck = [i for i in items if i[1].get("problem")]
@@ -92,12 +130,14 @@ def page(uploads=(), now=None, folder=None, workflow=None):
         n = len(ready)
         lines += [f"**{n} video{'s' * (n != 1)} waiting.** These go out first, one per run. "
                   "The autopilot makes its own videos only when this list is empty.", "",
-                  "| # | Video | Goes out around (Romania) | Stills |", "|---|---|---|---|"]
+                  "| # | Video | Goes out around (Romania) | |", "|---|---|---|---|"]
         for i, ((path, video), t) in enumerate(zip(ready, slots(n, now, workflow)), 1):
             when = t.astimezone(HOME)
-            stills = f"[look](queue/explainers/{path.name}/preview.jpg)" if (path / "preview.jpg").exists() else "-"
+            links = [f"[watch]({file_url(path)})"] if watchable(path) else []
+            if (path / "preview.jpg").exists():
+                links.append(f"[stills](queue/explainers/{path.name}/preview.jpg)")
             lines.append(f"| {i} | [{_cell(video['title'])}](queue/explainers/{path.name}) | "
-                         f"{when:%a} {when.day} {when:%b, %H:%M} | {stills} |")
+                         f"{when:%a} {when.day} {when:%b, %H:%M} | {" · ".join(links)} |")
     else:
         lines += ["**Nothing is waiting,** so the autopilot is making its own videos."]
     if stuck:
@@ -121,11 +161,14 @@ def page(uploads=(), now=None, folder=None, workflow=None):
 def write_page():
     state = ROOT / "posted.json"
     uploads = json.loads(state.read_text()).get("uploads", []) if state.exists() else []
-    PAGE.write_text(page(uploads))
+    PAGE.write_text(page(uploads, watchable=is_ready))
 
 
 if __name__ == "__main__":
     if sys.argv[1:] == ["count"]:
         print(len(waiting()))
+    elif sys.argv[1:] == ["files"]:
+        for item, _ in waiting():
+            print(item.relative_to(ROOT), file_name(item))
     else:
         write_page()

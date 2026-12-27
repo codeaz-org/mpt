@@ -1847,7 +1847,7 @@ class ExplainerQueueTest(unittest.TestCase):
                     publish_instagram=send("instagram", "i1"), publish_linkedin=send("linkedin", "l1"))
         with mock.patch.multiple(autopilot, **{**base, **patches}), \
              mock.patch.object(explainer_queue, "QUEUE_DIR", self.queue), \
-             mock.patch.object(explainer_queue, "render", render or make), \
+             mock.patch.object(explainer_queue, "fetch", render or make), \
              mock.patch.object(buffer, "enabled", lambda: False):
             autopilot.run_niche(NICHE, state)
 
@@ -1915,6 +1915,21 @@ class ExplainerQueueTest(unittest.TestCase):
         self.assertRegex(text, r"\| 2 \| \[Title 03-c\].*Mon 28 Dec, 11:00")
         self.assertIn("## Needs fixing", text); self.assertIn("RuntimeError: bad", text)
         self.assertIn("| Queue |", text)
+
+    def test_the_reviewed_file_is_used_and_an_edit_makes_it_stale(self):
+        item, out = self.item("01-a"), self.out / "v.mp4"
+        name = explainer_queue.file_name(item)
+        explainer_queue.note_problem(item, "RuntimeError: x")
+        self.assertEqual(explainer_queue.file_name(item), name, "a noted problem is not an edit")
+        (item / "scenes.js").write_text("changed")
+        self.assertNotEqual(explainer_queue.file_name(item), name)
+        with mock.patch.object(explainer_queue.urllib.request, "urlretrieve", lambda u, p: Path(p).write_bytes(b"reviewed")), \
+             mock.patch.object(explainer_queue, "render", side_effect=AssertionError("must not render")):
+            explainer_queue.fetch(item, out)
+        self.assertEqual(out.read_bytes(), b"reviewed")
+        with mock.patch.object(explainer_queue.urllib.request, "urlretrieve", side_effect=OSError("404")), \
+             mock.patch.object(explainer_queue, "render", lambda i, o: "fresh"):
+            self.assertEqual(explainer_queue.fetch(item, out), "fresh")
 
     def test_words_get_their_times_from_the_voice(self):
         try:

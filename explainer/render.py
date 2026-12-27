@@ -204,9 +204,9 @@ CHORDS = {"calm": [[49, 61, 65, 68], [47, 59, 63, 66], [42, 58, 61, 66], [49, 61
           "bright": [[48, 60, 64, 67], [45, 60, 64, 69], [41, 60, 65, 69], [43, 59, 62, 67]]}
 
 
-def music(seconds, mood="calm", bpm=96):
-    """A quiet bed made from scratch: soft chords, a low root and a light beat."""
-    n, bar, rng = int(seconds * RATE), 240 / bpm, np.random.default_rng(4)
+def music(n, mood="calm", bpm=96):
+    """n samples of a quiet bed made from scratch: soft chords, a low root and a light beat."""
+    seconds, bar, rng = n / RATE, 240 / bpm, np.random.default_rng(4)
     out, chords = np.zeros(n + RATE * 4), CHORDS.get(mood, CHORDS["calm"])
     def add(at, wave):
         a = int(at * RATE); b = min(len(out), a + len(wave)); out[a:b] += wave[:b - a]
@@ -248,7 +248,7 @@ def soundtrack(voice, video, path):
     box = int(RATE * .35)
     talk = np.convolve(np.abs(voice), np.ones(box) / box, "same")
     level = .085 + .085 * np.clip(1 - talk / .02, 0, 1)
-    write_wav(path, voice + music(len(voice) / RATE, video.get("music", "calm")) * level)
+    write_wav(path, voice + music(len(voice), video.get("music", "calm")) * level)
 
 
 # ---------- pictures ----------

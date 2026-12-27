@@ -1926,6 +1926,13 @@ class ExplainerQueueTest(unittest.TestCase):
         marks = [[0.1, 'Edit'], [0.5, 'Button'], [0.9, 'tsx'], [1.4, '17']]
         self.assertEqual(render.word_times('Edit Button.tsx, 17.', 2, marks, lead=0),
                          [['Edit', 0.1], ['Button.tsx,', 0.5], ['17.', 1.4]])
+        import numpy as np
+        rate, tone = render.RATE, np.full(render.RATE * 4, .5, np.float32)
+        said = [[0.2, 'One'], [0.6, 'two'], [2.0, 'Three']]
+        with mock.patch.object(render, 'speak', lambda *a: (tone, said)):
+            (a, am), (b, bm) = render.speak_lines(['One two.', 'Three.'], 'v')
+        self.assertAlmostEqual(len(a) / rate, 1.8, places=2)
+        self.assertAlmostEqual(am[1][0], 0.45, places=3); self.assertAlmostEqual(bm[0][0], 0.05, places=3)
         guessed = render.word_times('One two.', 2, [], lead=0)
         self.assertEqual(guessed[0], ['One', 0.0]); self.assertGreater(guessed[1][1], 0.5)
 

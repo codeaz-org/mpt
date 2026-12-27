@@ -50,7 +50,10 @@ def niche_voice(video):
     return re.sub(r"-(Male|Female)$", "", name)
 
 
-def speak(text, voice, attempts=4):
+WAITS = (5, 15, 30, 60, 90)     # the service is free and now and then turns a request away
+
+
+def speak(text, voice, patient=True):
     """(samples at RATE, [[seconds, spoken text], ...]) from edge-tts, cached by content."""
     key = hashlib.sha1(f"{voice}|{SPEED}|{text}".encode()).hexdigest()
     path = CACHE / f"{key}.npz"
@@ -66,16 +69,18 @@ def speak(text, voice, attempts=4):
             elif part["type"] == "WordBoundary":
                 marks.append([part["offset"] / 1e7, part["text"]])
         return mp3, marks
-    for i in range(attempts):
+    waits = WAITS if patient else ()
+    for i in range(len(waits) + 1):
         try:
             mp3, marks = asyncio.run(go())
             if len(mp3) > 1000:
                 break
             raise RuntimeError("no audio came back")
         except Exception as e:
-            if i == attempts - 1:
+            if i == len(waits):
                 raise NoVoice(f"edge-tts: {type(e).__name__}: {str(e)[:120]}") from e
-            time.sleep(3 * (i + 1))
+            log(f"voice did not answer ({type(e).__name__}), trying again in {waits[i]}s")
+            time.sleep(waits[i])
     raw = subprocess.run(["ffmpeg", "-v", "error", "-i", "-", "-f", "f32le", "-ac", "1", "-ar", str(RATE), "-"],
                          input=mp3, stdout=subprocess.PIPE, check=True).stdout
     audio = np.frombuffer(raw, dtype=np.float32)
@@ -87,6 +92,33 @@ def speak(text, voice, attempts=4):
 
 
 def _plain(s): return re.sub(r"[^\w]", "", s.lower())
+
+
+def speak_lines(lines, voice, patient=True):
+    """[(samples, marks), ...], one per line, read in a single request: it sounds like one
+    person telling one story, and the service gets one call instead of eight."""
+    audio, marks = speak(" ".join(lines), voice, patient)
+    letters, starts = "", []
+    for at, said in marks:
+        letters += _plain(said)
+        starts += [at] * len(_plain(said))
+    if letters != "".join(map(_plain, lines)):
+        log("the voice's word marks do not match the text; reading line by line")
+        return [speak(line, voice, patient) for line in lines]
+    cuts, i = [], 0
+    for line in lines:
+        cuts.append(starts[i]); i += len(_plain(line))
+    cuts.append(len(audio) / RATE + 1)
+    out = []
+    for a, b in zip(cuts, cuts[1:]):
+        a, b = max(0, a - .05), b - .05
+        part = audio[int(a * RATE): int(b * RATE)]
+        loud = np.flatnonzero(np.abs(part) > 0.01)
+        part = part[: loud[-1] + 1200].copy() if len(loud) else part.copy()
+        k = min(len(part), 240)
+        part[:k] *= np.linspace(0, 1, k); part[len(part) - k:] *= np.linspace(1, 0, k)
+        out.append((part, [[at - a, said] for at, said in marks if a <= at < b]))
+    return out
 
 
 def word_times(text, seconds, marks, lead=LEAD):
@@ -128,18 +160,18 @@ def captions(words, end, most=4, chars=22):
 
 def plan(video, stills=False):
     """Voice every scene, then lay the scenes end to end. Returns (times, voice track)."""
-    times, parts, start, voice = {}, [], 0.0, niche_voice(video)
+    times, parts, start = {}, [], 0.0
+    lines = [s["say"].strip() for s in video["scenes"] if (s.get("say") or "").strip()]
+    try:
+        spoken_lines = iter(speak_lines(lines, niche_voice(video), patient=not stills))
+    except NoVoice as e:
+        if not stills:
+            raise
+        log(f"{e}; stills use guessed timing")
+        spoken_lines = iter([(np.zeros(int(RATE * (len(l.split()) / 2.7 + .3)), np.float32), []) for l in lines])
     for s in video["scenes"]:
         say = (s.get("say") or "").strip()
-        audio, marks = np.zeros(0, np.float32), []
-        if say:
-            try:
-                audio, marks = speak(say, voice, 1 if stills else 4)
-            except NoVoice as e:
-                if not stills:
-                    raise
-                log(f"{e}; stills use guessed timing")
-                audio = np.zeros(int(RATE * (len(say.split()) / 2.7 + .3)), np.float32)
+        audio, marks = next(spoken_lines) if say else (np.zeros(0, np.float32), [])
         spoken = len(audio) / RATE
         dur = max(float(s.get("dur", 0)), LEAD + spoken + float(s.get("tail", TAIL)) if say else 0)
         dur = round(dur * FPS) / FPS

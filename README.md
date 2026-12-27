@@ -31,7 +31,7 @@ Open `colab_autopilot.ipynb`. Free Colab cannot schedule itself; sessions die. F
 
 ## The video queue comes first
 
-**[QUEUE.md](./QUEUE.md) shows what goes out next and when.** Every run publishes the lowest-numbered video in `queue/explainers/`. Only when that folder is empty does the autopilot make a video of its own from the sources below.
+**The [queue page](https://codeaz-org.github.io/mpt/) shows what goes out next, plays it, and lets you remove or reorder videos** ([QUEUE.md](./QUEUE.md) is the plain version). A button there opens a GitHub issue titled `queue: ...`; the "Video queue" workflow makes the change, but only for people who can push here. Every run publishes the lowest-numbered video in `queue/explainers/`. Only when that folder is empty does the autopilot make a video of its own from the sources below.
 
 Each queued video is a folder: `video.json` (title, caption, spoken lines), `scenes.js` (the 3D pictures, drawn with `explainer/stage.js`) and `preview.jpg` (stills for the reviewer). `explainer/render.py` turns it into an MP4 with the same edge-tts voice as the channel's other videos, so it needs no key. See [explainer/README.md](./explainer/README.md) for how to write one.
 

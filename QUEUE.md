@@ -25,4 +25,4 @@
 
 ---
 
-To drop a video, delete its folder in `queue/explainers`. To change the order, rename the folders: the lowest number goes first. Times are the scheduled ones; GitHub often starts a little late. [Runs](https://github.com/codeaz-org/mpt/actions/workflows/autopilot.yml)
+**[Open the queue page](https://codeaz-org.github.io/mpt/)** to play, remove or reorder videos. Times are the scheduled ones; GitHub often starts late. [Runs](https://github.com/codeaz-org/mpt/actions/workflows/autopilot.yml)

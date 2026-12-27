@@ -11,14 +11,17 @@ makes a video of its own when this folder is empty.
     python explainer_queue.py          rewrite QUEUE.md
     python explainer_queue.py count    how many are waiting
     python explainer_queue.py files    <folder> <file name of its finished video>, per line
+    python explainer_queue.py do "queue: remove 02-name"    also: next, restore
+    python explainer_queue.py site <dir>    build the web page, videos included
 """
-import hashlib, json, os, re, subprocess, sys, urllib.error, urllib.request
+import hashlib, json, os, re, shutil, subprocess, sys, urllib.error, urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent
 QUEUE_DIR = ROOT / "queue" / "explainers"
+REMOVED_DIR = ROOT / "queue" / "removed"     # taken out by hand; can be put back
 PAGE = ROOT / "QUEUE.md"
 RELEASE = "queue-videos"     # finished videos waiting to go out, one file each
 WORKFLOW = ROOT / ".github" / "workflows" / "autopilot.yml"
@@ -36,7 +39,8 @@ def waiting(niche_id="codeaz", folder=None):
             continue
         if video.get("niche", "codeaz") == niche_id and (path.parent / "scenes.js").exists():
             out.append((path.parent, video))
-    return out
+    # "order" is set when somebody moves a video to the front; otherwise the number decides
+    return sorted(out, key=lambda i: (i[1].get("order", 0), i[0].name))
 
 
 def note_problem(item, problem):
@@ -55,7 +59,8 @@ def file_name(item):
     """The finished video's file name. It changes with anything that changes the picture or
     the words, so a file found under it is exactly the version that was reviewed."""
     video = json.loads((item / "video.json").read_text())
-    video.pop("problem", None)
+    for note in ("problem", "order"):     # where it stands in the queue is not what it shows
+        video.pop(note, None)
     h = hashlib.sha1(json.dumps(video, sort_keys=True).encode())
     for path in (item / "scenes.js", ROOT / "explainer" / "stage.js", ROOT / "explainer" / "render.py"):
         h.update(path.read_bytes())
@@ -106,6 +111,37 @@ def meta(video):
             "hashtags": video.get("hashtags") or []}
 
 
+# ---------- changes asked for on the web page ----------
+def _find(name, folder):
+    if not re.fullmatch(r"\d+-[a-z0-9-]+", name) or not (folder / name / "video.json").exists():
+        raise ValueError(f"there is no video called {name[:60]!r} there")
+    return folder / name
+
+
+def apply(command):
+    """Carry out "queue: remove|next|restore <name>" and say what was done."""
+    m = re.fullmatch(r"\s*queue:\s*(remove|next|restore)\s+(\S+)\s*", command)
+    if not m:
+        raise ValueError("expected: queue: remove, next or restore, then a video's name")
+    verb, name = m.groups()
+    item = _find(name, REMOVED_DIR if verb == "restore" else QUEUE_DIR)
+    path = item / "video.json"
+    video = json.loads(path.read_text())
+    if verb == "next":
+        video["order"] = min([v.get("order", 0) for _, v in waiting()] + [0]) - 1
+        path.write_text(json.dumps(video, indent=2, ensure_ascii=False) + "\n")
+        return f"**{video['title']}** goes out next."
+    target = (REMOVED_DIR if verb == "remove" else QUEUE_DIR) / name
+    if target.exists():
+        raise ValueError(f"{name} is already there")
+    video.pop("order", None)
+    path.write_text(json.dumps(video, indent=2, ensure_ascii=False) + "\n")
+    target.parent.mkdir(parents=True, exist_ok=True)
+    shutil.move(str(item), str(target))
+    return (f"**{video['title']}** is out of the queue. It can be put back from the same page."
+            if verb == "remove" else f"**{video['title']}** is back in the queue.")
+
+
 # ---------- the page ----------
 def slots(n, now=None, workflow=None):
     """The next n publishing times, read from the workflow's own schedule."""
@@ -154,10 +190,43 @@ def page(uploads=(), now=None, folder=None, workflow=None, watchable=lambda item
             also = ", ".join(n for k, n in (("tiktok", "TikTok"), ("instagram", "Instagram"), ("linkedin", "LinkedIn")) if u.get(k))
             lines.append(f"| {(u.get('ts') or '')[:16].replace('T', ' ')} | {link} | "
                          f"{'Queue' if u.get('mode') == 'explainer' else 'Autopilot'} | {also or 'YouTube only'} |")
-    lines += ["", "---", "", "To drop a video, delete its folder in `queue/explainers`. To change the order, rename the "
-              "folders: the lowest number goes first. Times are the scheduled ones; GitHub often starts a little late. "
+    owner, name = repo.split("/")
+    lines += ["", "---", "", f"**[Open the queue page](https://{owner}.github.io/{name}/)** to play, remove or reorder videos. "
+              "Times are the scheduled ones; GitHub often starts late. "
               f"[Runs](https://github.com/{repo}/actions/workflows/autopilot.yml)", ""]
     return "\n".join(lines)
+
+
+def site(out):
+    """The web page with its data and the finished videos, ready to be hosted."""
+    out = Path(out)
+    (out / "v").mkdir(parents=True, exist_ok=True)
+    shutil.copy(ROOT / "queue" / "page.html", out / "index.html")
+    shutil.copy(ROOT / "explainer" / "fonts" / "Sora.ttf", out / "Sora.ttf")
+    def card(item, video):
+        name = file_name(item)
+        try:
+            urllib.request.urlretrieve(file_url(item), out / "v" / name)
+        except (urllib.error.URLError, OSError):
+            name = None
+        return {"name": item.name, "title": video["title"], "about": video["description"],
+                "question": video.get("question"), "problem": video.get("problem"),
+                "video": f"v/{name}" if name else None}
+    removed = []
+    for path in sorted(REMOVED_DIR.glob("*/video.json"), reverse=True)[:12]:
+        removed.append({"name": path.parent.name, "title": json.loads(path.read_text())["title"]})
+    state = ROOT / "posted.json"
+    uploads = json.loads(state.read_text()).get("uploads", []) if state.exists() else []
+    recent = [{"title": u.get("title") or u.get("topic"), "youtube": u.get("youtube"), "ts": u.get("ts"),
+               "queued": u.get("mode") == "explainer",
+               "on": [n for k, n in (("tiktok", "TikTok"), ("instagram", "Instagram"), ("linkedin", "LinkedIn")) if u.get(k)]}
+              for u in uploads if u.get("niche") == "codeaz"][-8:][::-1]
+    day = datetime.now(timezone.utc).replace(hour=0, minute=0, second=0, microsecond=0) - timedelta(seconds=1)
+    data = {"repo": os.environ.get("GITHUB_REPOSITORY", "codeaz-org/mpt"),
+            "updated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+            "slots": [f"{t:%H:%M}" for t in slots(3, day)],
+            "waiting": [card(i, v) for i, v in waiting()], "removed": removed, "recent": recent}
+    (out / "queue.json").write_text(json.dumps(data, ensure_ascii=False))
 
 
 def write_page():
@@ -172,5 +241,12 @@ if __name__ == "__main__":
     elif sys.argv[1:] == ["files"]:
         for item, _ in waiting():
             print(item.relative_to(ROOT), file_name(item))
+    elif sys.argv[1:2] == ["do"] and len(sys.argv) == 3:
+        try:
+            print(apply(sys.argv[2]))
+        except ValueError as e:
+            sys.exit(f"Nothing changed: {e}.")
+    elif sys.argv[1:2] == ["site"] and len(sys.argv) == 3:
+        site(sys.argv[2])
     else:
         write_page()

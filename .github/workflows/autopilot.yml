@@ -75,6 +75,19 @@ jobs:
           pip install -r MoneyPrinterTurbo/requirements.txt
           pip install requests google-api-python-client google-auth google-auth-oauthlib edge-tts
 
+      # Videos waiting in queue/explainers go first (see QUEUE.md). They render with their
+      # own packages, kept apart from MoneyPrinterTurbo's pinned ones.
+      - name: Install explainer renderer
+        run: |
+          python -m venv .explainer
+          .explainer/bin/pip install -q -r explainer/requirements.txt
+          if command -v google-chrome >/dev/null; then
+            echo "CHROME_PATH=$(command -v google-chrome)" >> "$GITHUB_ENV"
+          else
+            .explainer/bin/playwright install --with-deps chromium
+          fi
+          echo "EXPLAINER_PYTHON=$PWD/.explainer/bin/python" >> "$GITHUB_ENV"
+
       # Ollama is the ONLY LLM path. Hosted providers (Groq, NIM, OpenRouter) were
       # removed after their free tiers went dark often enough to blow past the
       # 110-min job cap; local runs on the runner cost no free-tier quota and no
@@ -202,7 +215,8 @@ jobs:
           cp /tmp/CAPTIONS.md CAPTIONS.md 2>/dev/null || true
           xargs -r git rm -q --ignore-unmatch -- < /tmp/queue-published
           if [ -s /tmp/queue-edited ]; then tar -xf /tmp/queue-edited.tar && xargs -r git add -- < /tmp/queue-edited; fi
-          git add posted.json CAPTIONS.md
+          python explainer_queue.py
+          git add posted.json CAPTIONS.md QUEUE.md
           if git diff --cached --quiet; then
             echo "state unchanged, nothing to persist"
           else

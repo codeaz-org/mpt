@@ -19,6 +19,7 @@ import requests
 
 import buffer
 import critic
+import explainer_queue
 import questions
 import repos
 import rescue
@@ -1351,6 +1352,57 @@ def take_approved(niche):
     return None
 
 
+def publish_explainer(niche, state):
+    """Publish the next video from queue/explainers. True if this run is done.
+
+    One that cannot be rendered is marked and passed over, so it never blocks the ones
+    behind it; with none left the run makes a video of its own."""
+    for item, video in explainer_queue.waiting(niche["id"]):
+        out = OUT_DIR / f"{item.name}.mp4"
+        try:
+            # a retry after a failed upload reuses the file it already rendered
+            path = str(out if out.exists() else explainer_queue.fetch(item, out))
+            check_rendered_video(path, " ".join(s.get("say", "") for s in video["scenes"]))
+        except Exception as e:
+            out.unlink(missing_ok=True)
+            problem = f"{type(e).__name__}: {str(e)[:200]}"
+            log(f"[{niche['id']}] queued video {item.name} skipped: {problem}")
+            if not DRY_RUN:
+                explainer_queue.note_problem(item, problem)
+            continue
+        meta = explainer_queue.meta(video)
+        caption = tiktok_caption(meta, niche)
+        log(f"[{niche['id']}] queued video {item.name}: {meta['title']}")
+        if DRY_RUN:
+            log(f"[{niche['id']}] DRY_RUN: uploads skipped, video at {path}")
+            return True
+        yt_id = upload_youtube(path, meta, niche)
+        entry = {
+            "niche": niche["id"], "topic": meta["title"], "title": meta["title"],
+            "question": video.get("question"), "question_id": None, "question_url": None,
+            "rescue": None, "rescue_format": None, "mode": "explainer", "item": item.name,
+            "repo": None, "repo_url": None, "repo_stars": None, "repo_replaces": None,
+            "youtube": yt_id, "tiktok": False, "tiktok_via": None,
+            "tiktok_post_id": None, "tiktok_caption": caption,
+            "instagram": False, "instagram_post_id": None,
+            "linkedin": False, "linkedin_post_id": None,
+            "archetype": "Explainer", "ts": time.strftime("%Y-%m-%dT%H:%M:%S"),
+        }
+        # The file being posted is in ./out, so the item can leave the queue the moment
+        # the video is public: nothing after this can make a later run post it again.
+        # The mode is not recorded, which keeps the autopilot's own rotation where it was.
+        shutil.rmtree(item, ignore_errors=True)
+        state["topics"].setdefault(niche["id"], []).append(meta["title"])
+        state["uploads"].append(entry)
+        save_state(state)
+        publish_secondary(path, meta, niche, caption, entry)
+        save_state(state)
+        write_pending_captions(state)
+        out.unlink(missing_ok=True)
+        return True
+    return False
+
+
 def pick_rescue_episode(niche, state):
     return rescue.pick(
         niche, state.get("rescue", {}).get(niche["id"]),
@@ -1387,6 +1439,10 @@ def run_niche(niche, state):
             "once the channel exists")
         return
     finish_queued(niche, state)
+    # Videos waiting in the explainer queue always go first; everything below runs only
+    # when none is waiting.
+    if publish_explainer(niche, state):
+        return
     used = state["topics"].setdefault(niche["id"], [])
     for _ in range(niche.get("videos_per_run", 1)):
         repo = None

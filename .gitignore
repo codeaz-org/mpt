@@ -22,3 +22,6 @@ remotion/public/*.png
 # App Rescue previews awaiting review (approved ones move to queue/approved)
 queue/pending/
 queue/_sample*
+
+# The explainer renderer's own packages
+.explainer/

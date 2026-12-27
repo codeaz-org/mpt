@@ -29,6 +29,20 @@ docker compose up -d --build
 ### C. Colab — testing only
 Open `colab_autopilot.ipynb`. Free Colab cannot schedule itself; sessions die. Fine for verifying the pipeline, not for autopilot.
 
+## The video queue comes first
+
+**[QUEUE.md](./QUEUE.md) shows what goes out next and when.** Every run publishes the lowest-numbered video in `queue/explainers/`. Only when that folder is empty does the autopilot make a video of its own from the sources below.
+
+Each queued video is a folder: `video.json` (title, caption, spoken lines), `scenes.js` (the 3D pictures, drawn with `explainer/stage.js`) and `preview.jpg` (stills for the reviewer). `explainer/render.py` turns it into an MP4 with the same edge-tts voice as the channel's other videos, so it needs no key. See [explainer/README.md](./explainer/README.md) for how to write one.
+
+```bash
+pip install -r explainer/requirements.txt
+python explainer/render.py queue/explainers/01-pick-17 --preview   # stills
+python explainer/render.py queue/explainers/01-pick-17             # out/01-pick-17.mp4
+```
+
+A video that fails to render is skipped, listed under "Needs fixing" on the page, and tried again next run.
+
 ## Content sources
 
 Two paths feed the same render-and-publish pipeline, alternating run by run for any niche that enables the second one:

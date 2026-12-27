@@ -1,0 +1,72 @@
+name: Video queue
+# On a pull request: every new or changed video is rendered and put in the "queue-videos"
+# release, where it can be watched before merging. The poster later publishes that same file.
+# On main: QUEUE.md is rewritten so it always shows what is waiting.
+on:
+  pull_request:
+    paths: ["queue/explainers/**", "explainer/**", "explainer_queue.py", ".github/workflows/queue.yml"]
+  push:
+    branches: [main]
+    paths: ["queue/explainers/**", "explainer/**", ".github/workflows/autopilot.yml"]
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    # a fork's pull request has no right to upload, so it is not rendered
+    if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    permissions:
+      contents: write
+    concurrency: { group: "queue-render-${{ github.event.pull_request.number }}", cancel-in-progress: true }
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: "${{ github.event.pull_request.head.sha }}" }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - name: Install
+        run: |
+          command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+          pip install -q requests -r explainer/requirements.txt
+          playwright install --with-deps chromium
+      - name: Test
+        run: python -m unittest test_pipeline.ExplainerQueueTest
+      - name: Render what is new
+        run: |
+          gh release view queue-videos >/dev/null 2>&1 || gh release create queue-videos --prerelease \
+            --title "Queued videos" --notes "Finished videos waiting to be published. See QUEUE.md. Managed automatically."
+          have=$(gh release view queue-videos --json assets --jq '.assets[].name')
+          mkdir -p videos
+          echo "| Video | |" >> "$GITHUB_STEP_SUMMARY"; echo "|---|---|" >> "$GITHUB_STEP_SUMMARY"
+          python explainer_queue.py files > files.txt
+          while read -r item file; do
+            if ! grep -qxF "$file" <<< "$have"; then
+              python explainer/render.py "$item" --out "videos/$file" < /dev/null
+              gh release upload queue-videos "videos/$file" --clobber
+            fi
+            echo "| $(basename "$item") | [watch](https://github.com/$GH_REPO/releases/download/queue-videos/$file) |" >> "$GITHUB_STEP_SUMMARY"
+          done < files.txt
+
+  page:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency: { group: queue-page }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: |
+          python explainer_queue.py
+          git add QUEUE.md
+          git diff --cached --quiet && exit 0
+          git config user.name "autopilot-bot"
+          git config user.email "actions@github.com"
+          git commit -m "chore: refresh video queue page"
+          git pull --rebase origin main && git push origin HEAD:main

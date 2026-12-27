@@ -17,12 +17,16 @@ os.environ.pop("DRY_RUN", None)
 import autopilot  # noqa: E402
 import buffer  # noqa: E402
 import critic  # noqa: F401,E402
+import explainer_queue  # noqa: E402
 import questions  # noqa: E402
 import llm  # noqa: E402
 import repos  # noqa: E402
 import rescue  # noqa: E402
 import remotion_render  # noqa: E402
 import research  # noqa: E402
+
+# The repo's own waiting videos must not leak into the tests.
+explainer_queue.QUEUE_DIR = Path(tempfile.mkdtemp()) / "explainers"
 
 SCRIPT = ("Two waiters just sold the same table twice. Picture a Friday night restaurant "
           "with one table left and a paper reservation book. Each waiter is a thread. The "
@@ -1809,6 +1813,131 @@ class LinkedInTest(unittest.TestCase):
             buffer.publish_linkedin("v.mp4", "Body https://rescue.codeaz.org\n\n#a", "li-page")
         self.assertEqual(sent["metadata"], {"linkedin": {"firstComment": "https://rescue.codeaz.org"}})
         self.assertNotIn("http", sent["text"])
+
+
+class ExplainerQueueTest(unittest.TestCase):
+    """Videos in queue/explainers go first; the autopilot's own only when none waits."""
+
+    def setUp(self):
+        self.root = Path(tempfile.mkdtemp())
+        self.queue, self.out = self.root / "explainers", self.root / "out"
+        self.queue.mkdir(); self.out.mkdir()
+        self.own, self.sent = [], []
+
+    def item(self, name, **extra):
+        d = self.queue / name
+        d.mkdir()
+        (d / "scenes.js").write_text("")
+        (d / "video.json").write_text(json.dumps({
+            "title": f"Title {name}", "description": "Why? Because.", "hashtags": ["#ai"],
+            "question": "why", "scenes": [{"id": "a", "say": "Hello there."}], **extra}))
+        return d
+
+    def run_once(self, state, render=None, dry=False, **patches):
+        def make(item, out):
+            Path(out).write_bytes(item.name.encode()); return out
+        def own(*a, **k):
+            self.own.append(1); raise RuntimeError("own video")
+        def send(where, answer):
+            return lambda v, *a: self.sent.append((where, Path(v).read_bytes().decode())) or answer
+        base = dict(DRY_RUN=dry, OUT_DIR=self.out, STATE_FILE=self.root / "posted.json",
+                    niche_is_ready=lambda n: True, log=lambda m: None, pick_topic=own,
+                    check_rendered_video=lambda p, s: 40, write_pending_captions=lambda s: None,
+                    upload_youtube=send("youtube", "yt1"), upload_tiktok=send("tiktok", "t1"),
+                    publish_instagram=send("instagram", "i1"), publish_linkedin=send("linkedin", "l1"))
+        with mock.patch.multiple(autopilot, **{**base, **patches}), \
+             mock.patch.object(explainer_queue, "QUEUE_DIR", self.queue), \
+             mock.patch.object(explainer_queue, "render", render or make), \
+             mock.patch.object(buffer, "enabled", lambda: False):
+            autopilot.run_niche(NICHE, state)
+
+    def test_the_lowest_number_goes_out_everywhere_and_nothing_else_is_made(self):
+        first, second = self.item("01-a"), self.item("02-b")
+        state = {"topics": {}, "uploads": [], "modes": {"codeaz": ["rescue"]}}
+        self.run_once(state)
+        self.assertEqual(self.sent, [(p, "01-a") for p in ("youtube", "tiktok", "instagram", "linkedin")])
+        self.assertEqual(self.own, [], "a waiting video means the autopilot makes none")
+        self.assertFalse(first.exists()); self.assertTrue(second.exists())
+        entry = state["uploads"][-1]
+        self.assertEqual((entry["mode"], entry["youtube"], entry["linkedin"]), ("explainer", "yt1", True))
+        self.assertEqual(state["modes"], {"codeaz": ["rescue"]}, "the autopilot's rotation is untouched")
+        self.assertIn("Title 01-a", state["topics"]["codeaz"])
+
+    def test_an_empty_queue_lets_the_autopilot_make_its_own(self):
+        with self.assertRaisesRegex(RuntimeError, "own video"):
+            self.run_once({"topics": {}, "uploads": []})
+        self.assertEqual(self.own, [1])
+
+    def test_a_broken_video_is_marked_and_the_next_one_goes_out(self):
+        broken = self.item("01-a"); self.item("02-b")
+        def render(item, out):
+            if item.name == "01-a": raise RuntimeError("scenes.js: x is not defined")
+            Path(out).write_bytes(b"02-b"); return out
+        self.run_once({"topics": {}, "uploads": []}, render=render)
+        self.assertEqual(self.sent[0], ("youtube", "02-b"))
+        self.assertIn("x is not defined", json.loads((broken / "video.json").read_text())["problem"])
+
+    def test_a_failed_upload_keeps_the_video_and_does_not_render_twice(self):
+        item, renders = self.item("01-a"), []
+        def render(i, out):
+            renders.append(1); Path(out).write_bytes(b"01-a"); return out
+        def down(*a): raise RuntimeError("youtube down")
+        state = {"topics": {}, "uploads": []}
+        with self.assertRaisesRegex(RuntimeError, "youtube down"):
+            self.run_once(state, render=render, upload_youtube=down)
+        self.assertTrue(item.exists()); self.assertEqual(state["uploads"], [])
+        self.run_once(state, render=render)
+        self.assertEqual(renders, [1]); self.assertFalse(item.exists())
+
+    def test_one_platform_down_never_posts_the_video_twice(self):
+        item = self.item("01-a")
+        def down(*a): raise RuntimeError("down")
+        state = {"topics": {}, "uploads": []}
+        self.run_once(state, publish_instagram=down)
+        self.assertFalse(item.exists())
+        self.assertFalse(state["uploads"][0]["instagram"]); self.assertTrue(state["uploads"][0]["linkedin"])
+
+    def test_a_dry_run_publishes_nothing_and_leaves_the_queue_alone(self):
+        item, state = self.item("01-a"), {"topics": {}, "uploads": []}
+        self.run_once(state, dry=True)
+        self.assertEqual((self.sent, state["uploads"]), ([], []))
+        self.assertTrue(item.exists()); self.assertTrue((self.out / "01-a.mp4").exists())
+
+    def test_the_page_lists_what_is_next_and_what_is_stuck(self):
+        from datetime import datetime, timezone
+        self.item("01-a"); self.item("02-b", problem="RuntimeError: bad"); self.item("03-c")
+        flow = self.root / "flow.yml"; flow.write_text('- cron: "0 1 * * *"\n- cron: "0 9 * * *"\n')
+        now = datetime(2026, 12, 27, 20, 0, tzinfo=timezone.utc)
+        text = explainer_queue.page([{"niche": "codeaz", "title": "Old", "youtube": "x", "mode": "explainer", "ts": "2026-12-27T01:05:00"}],
+                                    now=now, folder=self.queue, workflow=flow)
+        self.assertIn("**2 videos waiting.**", text)
+        self.assertRegex(text, r"\| 1 \| \[Title 01-a\].*Mon 28 Dec, 03:00")
+        self.assertRegex(text, r"\| 2 \| \[Title 03-c\].*Mon 28 Dec, 11:00")
+        self.assertIn("## Needs fixing", text); self.assertIn("RuntimeError: bad", text)
+        self.assertIn("| Queue |", text)
+
+    def test_words_get_their_times_from_the_voice(self):
+        try:
+            import numpy  # noqa: F401
+        except ImportError:
+            self.skipTest('numpy lives in the explainer venv')
+        sys.path.insert(0, str(Path(__file__).parent / 'explainer'))
+        import render
+        marks = [[0.1, 'Edit'], [0.5, 'Button'], [0.9, 'tsx'], [1.4, '17']]
+        self.assertEqual(render.word_times('Edit Button.tsx, 17.', 2, marks, lead=0),
+                         [['Edit', 0.1], ['Button.tsx,', 0.5], ['17.', 1.4]])
+        guessed = render.word_times('One two.', 2, [], lead=0)
+        self.assertEqual(guessed[0], ['One', 0.0]); self.assertGreater(guessed[1][1], 0.5)
+
+    def test_every_waiting_video_in_the_repo_is_complete(self):
+        root = Path(explainer_queue.__file__).parent / "queue" / "explainers"
+        for item, video in explainer_queue.waiting(folder=root):
+            self.assertTrue(video["title"] and len(video["title"]) <= 100, item.name)
+            self.assertTrue(video["hashtags"] and video["sources"], item.name)
+            self.assertTrue((item / "preview.jpg").exists(), item.name)
+            drawn = (item / "scenes.js").read_text()
+            for s in video["scenes"]:
+                self.assertTrue(f"scene('{s['id']}'" in drawn or f"W.play('{s['id']}'" in drawn, f"{item.name}: {s['id']}")
 
 
 if __name__ == "__main__":

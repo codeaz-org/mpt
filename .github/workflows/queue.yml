@@ -1,0 +1,54 @@
+name: Video queue
+# On a pull request: every new or changed video must render. The finished MP4s are
+# attached to the run, so they can be watched before merging.
+# On main: QUEUE.md is rewritten so it always shows what is waiting.
+on:
+  pull_request:
+    paths: ["queue/explainers/**", "explainer/**"]
+  push:
+    branches: [main]
+    paths: ["queue/explainers/**", ".github/workflows/autopilot.yml"]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: |
+          command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+          pip install -q -r explainer/requirements.txt
+          playwright install --with-deps chromium
+          pip install -q requests && python -m unittest test_pipeline.ExplainerQueueTest
+          mkdir -p videos
+          for item in queue/explainers/*/; do
+            python explainer/render.py "$item" --out "videos/$(basename "$item").mp4"
+            python explainer/render.py "$item" --preview --out "videos/$(basename "$item").jpg"
+          done
+      - uses: actions/upload-artifact@v4
+        with: { name: videos, path: videos/, retention-days: 14 }
+
+  page:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency: { group: queue-page }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: |
+          python explainer_queue.py
+          git add QUEUE.md
+          git diff --cached --quiet && exit 0
+          git config user.name "autopilot-bot"
+          git config user.email "actions@github.com"
+          git commit -m "chore: refresh video queue page"
+          git pull --rebase origin main && git push origin HEAD:main

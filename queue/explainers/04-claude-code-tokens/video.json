@@ -1,0 +1,18 @@
+{
+  "title": "Why does Claude Code use so many tokens?",
+  "description": "You asked for one blue button. The AI re-read the whole conversation, every file and every command, at every step. Start a fresh chat per task and name the file. What's your biggest token bill?",
+  "hashtags": ["#claudecode", "#vibecoding", "#ai", "#howitworks", "#buildinpublic"],
+  "question": "why does claude code use so many tokens",
+  "sources": ["Google search suggestions, 27 Dec 2026", "https://code.claude.com/docs/en/costs", "https://platform.claude.com/docs/en/build-with-claude/prompt-caching"],
+  "music": "bright",
+  "scenes": [
+    {"id": "ask", "say": "You ask Claude Code to change one button, and it can use tens of thousands of tokens. Where do they all go?"},
+    {"id": "token", "say": "A token is a small piece of text. Often a short word, or just a part of a longer one."},
+    {"id": "again", "say": "Here's the catch. The model remembers nothing between steps. So at every step, it gets the whole conversation again."},
+    {"id": "pile", "say": "Your message. Its replies. Every file it opened. Every command it ran."},
+    {"id": "book", "say": "Step one is a page. Step thirty can be a whole book, sent again each time."},
+    {"id": "cache", "say": "Repeated parts can be cached, which makes them much cheaper. But in a long chat, it still adds up."},
+    {"id": "fix", "say": "So start a fresh chat for each task, and tell it exactly which file to open."},
+    {"id": "end", "dur": 2.8}
+  ]
+}

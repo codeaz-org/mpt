@@ -377,7 +377,8 @@
       "Your app fails silently, so you only hear about bugs from angry users",
       "Self-hosted Pi\u2011hole + OpenDNS FamilyShield to monitor child internet usage",
       "Muse4AI \u2013 the self-hosted AI employee platform that replaces paid AI workforce services",
-      "Your Stripe webhook accepts any request without checking the signature"
+      "Your Stripe webhook accepts any request without checking the signature",
+      "Add a Mirror Filter in OBS Studio for Streamers"
     ]
   },
   "uploads": [
@@ -8661,6 +8662,32 @@
       "linkedin_post_id": "6b30b8cd37f76de5f0ceb99e",
       "archetype": "mpt",
       "ts": "2026-12-27T07:05:24"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "Add a Mirror Filter in OBS Studio for Streamers",
+      "title": "Add a Mirror Filter in OBS Studio \u2013 Instantly Flip Your Stream!",
+      "question": "Why do streamers add mirror to cameras? \ud83e\udd33\ud83e\udd14 #shorts",
+      "question_id": "yt:6ESN6QmzVys",
+      "question_url": "https://youtube.com/watch?v=6ESN6QmzVys",
+      "rescue": null,
+      "rescue_format": null,
+      "mode": "question",
+      "repo": null,
+      "repo_url": null,
+      "repo_stars": null,
+      "repo_replaces": null,
+      "youtube": "5yDhCF4ImO8",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b3141663e18cd5004c45eec",
+      "tiktok_caption": "Add a Mirror Filter in OBS Studio \u2013 Instantly Flip Your Stream!\n\nLearn how to set up a mirror filter in OBS Studio to flip your webcam view in seconds. Perfect for streamers who want a quick visual tweak. Follow for more streaming hacks!\n\n#shorts #streaming #obs #videofilter #streamtips",
+      "instagram": true,
+      "instagram_post_id": "6b314171becfa98201897c60",
+      "linkedin": true,
+      "linkedin_post_id": "6b31417cff2c8162da74399c",
+      "archetype": "WorkflowDemo",
+      "ts": "2026-12-27T16:48:34"
     }
   ],
   "repos": {
@@ -9199,7 +9226,8 @@
       "rescue",
       "question",
       "star_rising",
-      "rescue"
+      "rescue",
+      "question"
     ]
   },
   "rescue": {

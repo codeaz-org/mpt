@@ -379,7 +379,8 @@
       "Muse4AI \u2013 the self-hosted AI employee platform that replaces paid AI workforce services",
       "Your Stripe webhook accepts any request without checking the signature",
       "Add a Mirror Filter in OBS Studio for Streamers",
-      "Why does ChatGPT always pick 17?"
+      "Why does ChatGPT always pick 17?",
+      "Two people tap Buy on the last ticket. Who gets it?"
     ]
   },
   "uploads": [
@@ -8716,6 +8717,33 @@
       "linkedin_post_id": "6b31822a65381f754b60d4bc",
       "archetype": "Explainer",
       "ts": "2026-12-27T21:24:34"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "Two people tap Buy on the last ticket. Who gets it?",
+      "title": "Two people tap Buy on the last ticket. Who gets it?",
+      "question": "what happens when two people buy the last ticket",
+      "question_id": null,
+      "question_url": null,
+      "rescue": null,
+      "rescue_format": null,
+      "mode": "explainer",
+      "item": "02-last-ticket",
+      "repo": null,
+      "repo_url": null,
+      "repo_stars": null,
+      "repo_replaces": null,
+      "youtube": "HFIQV4ZypLU",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b321380c62895d0de5599d7",
+      "tiktok_caption": "Two people tap Buy on the last ticket. Who gets it?\n\nOne ticket, two taps at the same moment. The winner isn't who tapped first, it's whose request reached the lock first. Did you ever lose a ticket at checkout?\n\n#howitworks #tickets #software #tech #webapp",
+      "instagram": true,
+      "instagram_post_id": "6b32138b71989f398802a093",
+      "linkedin": true,
+      "linkedin_post_id": "6b321396292e10551fc0bdf8",
+      "archetype": "Explainer",
+      "ts": "2026-12-28T07:44:47"
     }
   ],
   "repos": {

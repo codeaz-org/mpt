@@ -18,7 +18,7 @@
     {"id": "learn", "say": "AI learns from huge numbers of web pages. If you don't say what you want, it leans to what it saw most."},
     {"id": "stamp", "say": "Anthropic, which makes Claude, says it too. With no guidance, you almost always get the Inter font, and a purple gradient."},
     {"id": "fix", "say": "So don't just say, make it look nice. Give it a colour, a font, and a site you love."},
-    {"id": "no", "say": "And say what you don't want. Anthropic's own design guide for Claude does that. It says: no purple gradients."},
+    {"id": "no", "say": "And say what you don't want. Anthropic's own design guide for Claude does just that: no purple gradients."},
     {"id": "end", "dur": 2.8}
   ]
 }

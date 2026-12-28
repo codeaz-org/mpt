@@ -66,7 +66,7 @@ scene('learn', (t, c, f, at) => { const V = cam(t, { dist: 10.3, y: 2.35 }, { di
 
 scene('stamp', (t, c, f, at) => { const V = cam(t, { dist: 9.9 }, { dist: 9.4 }, 7), g = at('with no') - .1, a = at('inter font') - .1, b = at('a purple') + .15; shop(c, V, { tint: t > b ? IND : 'main' });
   W.box(c, V, 0, 0, 0, 7.4, .5, 1.5, 'steel', { fog: 0 }); for (let i = 0; i < 12; i++) { const x = ((i * .7 - Math.min(t, g) * 1.1) % 8.4 + 8.4) % 8.4 - 4.2; W.box(c, V, x, .5, 0, .1, .05, 1.45, '#33469E', { fog: 0 }); }
-  const x = lerp(-4.6, 0, W.ease('outCubic', seg(t, .1, 1.4))), done = seg(t, b, b + .1), ink = seg(t, a, a + .1); const down = Math.max(beat(t, a, .15), beat(t, b, .2));
+  const x = lerp(-4.6, 0, W.ease('outCubic', seg(t, .1, g))), done = seg(t, b, b + .1), ink = seg(t, a, a + .1); const down = Math.max(beat(t, a, .15), beat(t, b, .2));
   site(c, V, [x, .55, 0], 1.12, { blank: done < .5, shade: 0 }); if (ink > 0 && done < .5) { const p = V(x, 3.15, .12); W.label('Inter', p, 1, 1.35, 'ink'); }
   if (done > 0) { const p = V(0, 2.2, .3); W.light(c, p[0], p[1], p[3] * 2.4, PINK, .8 * (1 - seg(t, b, b + .7)) + .2); W.crumbs(c, V, [0, 3.4, .5], seg(t, b, b + .8), PINK); }
   // the stamp head comes from above

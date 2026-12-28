@@ -1,0 +1,25 @@
+{
+  "title": "How did an AI read the computer in a 1994 Jeep?",
+  "description": "Muhammad Zulali wired a $3 chip to his 1994 Jeep and let Claude Code and Codex talk to its engine computer. This is his account, redrawn by us. Watch his video: https://www.youtube.com/watch?v=WPj3aQ-xxpI Changing a car's emissions software can be illegal, so check your local rules. What old machine would you plug an AI into?",
+  "hashtags": ["#claudecode", "#ai", "#arduino", "#cars", "#howitworks"],
+  "question": "look what someone built with Claude Code: reading a 1994 Jeep's engine computer",
+  "sources": [
+    "The builder's own video, all facts checked against its transcript: https://www.youtube.com/watch?v=WPj3aQ-xxpI",
+    "His wiring, code and agent instructions: https://github.com/MZULALI/xj-scanner",
+    "The wrong fuel reading explained (+21.6% shown, -4.7% real), and the open questions about the added code: https://pasqualepillitteri.it/en/news/32499/claude-code-codex-1994-jeep-engine-computer",
+    "California on unapproved emissions software: https://www.bar.ca.gov/arsc/newsletters/newsletter/spring_2021/illegal_software_modifications_detected_during_smog_check_inspections"
+  ],
+  "music": "curious",
+  "scenes": [
+    {"id": "ask", "say": "How did an AI read the computer in a 1994 Jeep?"},
+    {"id": "fail", "say": "The car kept failing its smog test. And its owner, Muhammad Zulali, had no scan tool that worked on it."},
+    {"id": "signal", "say": "Claude Code worked out how the car talks. It's an old, slow signal, and it's upside down."},
+    {"id": "chip", "say": "So a three dollar chip became the translator. It flips every pulse, and hands it to the laptop."},
+    {"id": "silence", "say": "The first try got nothing. Claude said to pull out a resistor. And at half past one in the morning, the car answered."},
+    {"id": "clue", "say": "One clue was wrong. An online tool's math said the car was adding 22 percent more fuel. It was really taking fuel away."},
+    {"id": "pump", "say": "And Claude could do more than read. It offered to run the fuel pump. It ran for about ten seconds, until he freaked out and said stop."},
+    {"id": "pass", "say": "In the end, the agents added their own code, and he says the car passed. He doesn't say what that code changed."},
+    {"id": "lesson", "say": "So if you plug an AI into a real machine, keep your hand on the off switch."},
+    {"id": "end", "dur": 2.8}
+  ]
+}

@@ -380,7 +380,8 @@
       "Your Stripe webhook accepts any request without checking the signature",
       "Add a Mirror Filter in OBS Studio for Streamers",
       "Why does ChatGPT always pick 17?",
-      "Two people tap Buy on the last ticket. Who gets it?"
+      "Two people tap Buy on the last ticket. Who gets it?",
+      "Why does ChatGPT always agree with you?"
     ]
   },
   "uploads": [
@@ -8744,6 +8745,33 @@
       "linkedin_post_id": "6b321396292e10551fc0bdf8",
       "archetype": "Explainer",
       "ts": "2026-12-28T07:44:47"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "Why does ChatGPT always agree with you?",
+      "title": "Why does ChatGPT always agree with you?",
+      "question": "why does chatgpt always agree with me",
+      "question_id": null,
+      "question_url": null,
+      "rescue": null,
+      "rescue_format": null,
+      "mode": "explainer",
+      "item": "03-always-agrees",
+      "repo": null,
+      "repo_url": null,
+      "repo_stars": null,
+      "repo_replaces": null,
+      "youtube": "8jdwx_MZ34I",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b32bb1c26472f34b87c2ab4",
+      "tiktok_caption": "Why does ChatGPT always agree with you?\n\nSay your idea is great, it agrees. Say it's terrible, it may agree again. It learned that from people picking the answers they liked. Try asking: what's wrong with this plan?\n\n#chatgpt #ai #howitworks #aitips #founder",
+      "instagram": true,
+      "instagram_post_id": "6b32bb2826472f34b87c31d5",
+      "linkedin": true,
+      "linkedin_post_id": "6b32bb33bea3262700fe55d4",
+      "archetype": "Explainer",
+      "ts": "2026-12-28T19:40:07"
     }
   ],
   "repos": {

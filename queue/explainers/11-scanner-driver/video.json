@@ -1,0 +1,25 @@
+{
+  "title": "This scanner didn't work on Linux. An AI wrote the missing driver.",
+  "description": "Christian Schaller's film scanner had a new chip that Linux didn't support, so he and Claude Code made a driver. This is his account, redrawn by us. Read it here: https://blogs.gnome.org/uraeus/2026/10/15/aiandreverseengineerhardware/ What old gadget would you bring back to life?",
+  "hashtags": ["#claudecode", "#ai", "#linux", "#filmphotography", "#howitworks"],
+  "question": "look what someone built with Claude Code: a Linux driver for a film scanner that had none",
+  "sources": [
+    "The builder's own account, October 2026: https://blogs.gnome.org/uraeus/2026/10/15/aiandreverseengineerhardware/",
+    "His first, failed try with the camera and the microphone, March 2026: https://blogs.gnome.org/uraeus/?p=11281",
+    "The method he published, recording Windows and Linux with the same tool and comparing: https://github.com/cschalle/hw-harness",
+    "An independent report, which says the official support came from another developer: https://thenewstack.io/claude-code-linux-driver/"
+  ],
+  "music": "calm",
+  "scenes": [
+    {"id": "ask", "say": "This film scanner didn't work on Linux. So its owner got an AI to write the missing driver."},
+    {"id": "chip", "say": "Christian Schaller had a box of old negatives. The scanner was listed as supported. But the chip inside had changed."},
+    {"id": "senses", "say": "First, he gave Claude Code a camera to watch the lamp, and a microphone to hear the motor."},
+    {"id": "stuck", "say": "The lamp worked. The motor ran. But he got no scan at all, and basically gave up."},
+    {"id": "windows", "say": "Months later, he borrowed another developer's idea. Let the AI watch a driver that already works: the Windows one."},
+    {"id": "compare", "say": "While Windows scanned, the messages on the cable were recorded. So the AI could compare them with its own driver, and fix what was different."},
+    {"id": "result", "say": "Within a few hours, he says, the first scan came out. It was rough. Days later, it was nearly perfect."},
+    {"id": "limit", "say": "He still had to test it on the real scanner. And in the meantime, someone else had added official support."},
+    {"id": "lesson", "say": "So when your AI is stuck, show it something that works, and let it compare."},
+    {"id": "end", "dur": 2.8}
+  ]
+}

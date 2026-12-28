@@ -1,12 +1,15 @@
 # Video queue
 
-**3 videos waiting.** These go out first, one per run. The autopilot makes its own videos only when this list is empty.
+**6 videos waiting.** These go out first, one per run. The autopilot makes its own videos only when this list is empty.
 
 | # | Video | Goes out around (Romania) | |
 |---|---|---|---|
-| 1 | [Two people tap Buy on the last ticket. Who gets it?](queue/explainers/02-last-ticket) | Mon 28 Dec, 03:00 | [watch](https://github.com/codeaz-org/mpt/releases/download/queue-videos/02-last-ticket-b9c18a9c61.mp4) · [stills](queue/explainers/02-last-ticket/preview.jpg) |
-| 2 | [Why does ChatGPT always agree with you?](queue/explainers/03-always-agrees) | Mon 28 Dec, 11:00 | [watch](https://github.com/codeaz-org/mpt/releases/download/queue-videos/03-always-agrees-6ff6f5de28.mp4) · [stills](queue/explainers/03-always-agrees/preview.jpg) |
-| 3 | [Why does Claude Code use so many tokens?](queue/explainers/04-claude-code-tokens) | Mon 28 Dec, 19:00 | [watch](https://github.com/codeaz-org/mpt/releases/download/queue-videos/04-claude-code-tokens-56c2974aa9.mp4) · [stills](queue/explainers/04-claude-code-tokens/preview.jpg) |
+| 1 | [Two people tap Buy on the last ticket. Who gets it?](queue/explainers/02-last-ticket) | Mon 28 Dec, 11:00 | [watch](https://github.com/codeaz-org/mpt/releases/download/queue-videos/02-last-ticket-b9c18a9c61.mp4) · [stills](queue/explainers/02-last-ticket/preview.jpg) |
+| 2 | [Why does ChatGPT always agree with you?](queue/explainers/03-always-agrees) | Mon 28 Dec, 19:00 | [watch](https://github.com/codeaz-org/mpt/releases/download/queue-videos/03-always-agrees-6ff6f5de28.mp4) · [stills](queue/explainers/03-always-agrees/preview.jpg) |
+| 3 | [Why does Claude Code use so many tokens?](queue/explainers/04-claude-code-tokens) | Tue 29 Dec, 03:00 | [watch](https://github.com/codeaz-org/mpt/releases/download/queue-videos/04-claude-code-tokens-56c2974aa9.mp4) · [stills](queue/explainers/04-claude-code-tokens/preview.jpg) |
+| 4 | [Why do AI clocks always say 10:10?](queue/explainers/05-clock-ten-past-ten) | Tue 29 Dec, 11:00 | [watch](https://github.com/codeaz-org/mpt/releases/download/queue-videos/05-clock-ten-past-ten-7989f7882b.mp4) · [stills](queue/explainers/05-clock-ten-past-ten/preview.jpg) |
+| 5 | [Can you trust the packages AI tells you to install?](queue/explainers/06-made-up-packages) | Tue 29 Dec, 19:00 | [watch](https://github.com/codeaz-org/mpt/releases/download/queue-videos/06-made-up-packages-49330abac5.mp4) · [stills](queue/explainers/06-made-up-packages/preview.jpg) |
+| 6 | [Why does Claude Code forget what you told it?](queue/explainers/07-claude-code-forgets) | Wed 30 Dec, 03:00 | [watch](https://github.com/codeaz-org/mpt/releases/download/queue-videos/07-claude-code-forgets-a93e6572b2.mp4) · [stills](queue/explainers/07-claude-code-forgets/preview.jpg) |
 
 ## Published lately
 

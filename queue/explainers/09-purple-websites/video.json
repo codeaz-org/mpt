@@ -1,0 +1,24 @@
+{
+  "title": "Why do AI-built websites all look purple?",
+  "description": "Ask an AI for a website without details and you often get the same purple gradient, the same font and the same boxes. Part of the story may be one button. What colour did yours come out?",
+  "hashtags": ["#vibecoding", "#webdesign", "#ai", "#claudecode", "#howitworks"],
+  "question": "why do all ai generated websites look the same",
+  "sources": [
+    "The question, asked: https://www.reddit.com/r/vibecoding/comments/1o18bb4/why_do_all_ai_generated_websites_look_the_same/ and https://www.reddit.com/r/webdesign/comments/1m2om61/why_is_every_ai_website_designed_the_same/ (both listed at https://duply.ai/blog/why-ai-generated-apps-look-the-same-reddit)",
+    "Adam Wathan's joking apology for making every Tailwind UI button indigo, August 2025: https://x.com/adamwathan/status/1953510802159219096 (quoted at https://mattstromawn.com/writing/expansion-artifacts/)",
+    "How the colour spread through templates and tutorials: https://dev.to/alanwest/why-every-ai-built-website-looks-the-same-blame-tailwinds-indigo-500-3h2p",
+    "Anthropic: without guidance a model will almost always choose Inter fonts and purple gradients, why that happens, and the skill that tells it not to: https://claude.com/blog/improving-frontend-design-through-skills"
+  ],
+  "music": "bright",
+  "scenes": [
+    {"id": "ask", "say": "Why do so many AI-built websites look the same? Same purple. Same font. Same boxes."},
+    {"id": "button", "say": "Part of the answer may be one button. Years ago, a popular kit for building websites, called Tailwind UI, made every button indigo."},
+    {"id": "spread", "say": "People used it all over the web. So the colour spread, through templates, tutorials and real websites."},
+    {"id": "sorry", "say": "In 2025, its co-creator Adam Wathan jokingly said sorry, for turning every AI design on earth indigo."},
+    {"id": "learn", "say": "AI learns from huge numbers of web pages. If you don't say what you want, it leans to what it saw most."},
+    {"id": "stamp", "say": "Anthropic, which makes Claude, says it too. With no guidance, you almost always get the Inter font, and a purple gradient."},
+    {"id": "fix", "say": "So don't just say, make it look nice. Give it a colour, a font, and a site you love."},
+    {"id": "no", "say": "And say what you don't want. Anthropic's own design guide for Claude does that. It says: no purple gradients."},
+    {"id": "end", "dur": 2.8}
+  ]
+}

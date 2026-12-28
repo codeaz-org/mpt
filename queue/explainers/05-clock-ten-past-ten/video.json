@@ -1,0 +1,23 @@
+{
+  "title": "Why do AI clocks always say 10:10?",
+  "description": "Ask an AI for a picture of a clock and it often comes back at ten past ten, even when you asked for another time. The likely reason is watch adverts. What time did yours draw?",
+  "hashtags": ["#ai", "#chatgpt", "#aiart", "#howitworks", "#tech"],
+  "question": "why are ai generated images of clocks always set to 10 past 10",
+  "sources": [
+    "The question, asked: https://www.digitalcameraworld.com/tech/artificial-intelligence/why-are-ai-generated-images-of-clocks-always-set-to-10-past-10-i-think-i-know-the-answer",
+    "52 image models tested (72% of dials at 10:10 with no time given; 43% right from typed digits, 83% with a drawing), preprint, October 2026: https://arxiv.org/html/2610.11320",
+    "Why adverts use 10:10 (smile, symmetry, logo stays clear): https://www.frontiersin.org/articles/10.3389/fpsyg.2017.01410/full",
+    "The advert explanation for AI pictures: https://popsci.com/technology/ai-making-clocks"
+  ],
+  "music": "curious",
+  "scenes": [
+    {"id": "ask", "say": "Ask an AI to draw a clock. Why does it so often say ten past ten?"},
+    {"id": "wall", "say": "Researchers tested 52 image models. With no time given, 72 percent of the clocks said ten past ten."},
+    {"id": "ads", "say": "The likely reason is adverts. In watch adverts, the hands are usually set to ten past ten."},
+    {"id": "smile", "say": "The hands look a bit like a smile. And they leave the brand name clear."},
+    {"id": "learn", "say": "Image models learn from huge piles of pictures. So they learn how a clock usually looks. That's not the same as telling the time."},
+    {"id": "stuck", "say": "So you can ask for two thirty five, and some models still give you ten past ten."},
+    {"id": "fix", "say": "Some of the newest ones get it right. For the others, don't just type the time. Show them a simple drawing of the hands."},
+    {"id": "end", "dur": 2.8}
+  ]
+}

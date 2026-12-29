@@ -381,7 +381,8 @@
       "Add a Mirror Filter in OBS Studio for Streamers",
       "Why does ChatGPT always pick 17?",
       "Two people tap Buy on the last ticket. Who gets it?",
-      "Why does ChatGPT always agree with you?"
+      "Why does ChatGPT always agree with you?",
+      "Why does Claude Code use so many tokens?"
     ]
   },
   "uploads": [
@@ -8772,6 +8773,33 @@
       "linkedin_post_id": "6b32bb33bea3262700fe55d4",
       "archetype": "Explainer",
       "ts": "2026-12-28T19:40:07"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "Why does Claude Code use so many tokens?",
+      "title": "Why does Claude Code use so many tokens?",
+      "question": "why does claude code use so many tokens",
+      "question_id": null,
+      "question_url": null,
+      "rescue": null,
+      "rescue_format": null,
+      "mode": "explainer",
+      "item": "04-claude-code-tokens",
+      "repo": null,
+      "repo_url": null,
+      "repo_stars": null,
+      "repo_replaces": null,
+      "youtube": "0pZai_TYglI",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b3306471d477da4c7578d69",
+      "tiktok_caption": "Why does Claude Code use so many tokens?\n\nYou asked for one blue button. The AI re-read the whole conversation, every file and every command, at every step. Start a fresh chat per task and name the file. What's your biggest token bill?\n\n#claudecode #vibecoding #ai #howitworks #buildinpublic",
+      "instagram": true,
+      "instagram_post_id": "6b33065387798c4a5e6a3ed9",
+      "linkedin": true,
+      "linkedin_post_id": "6b33065e87798c4a5e6a431e",
+      "archetype": "Explainer",
+      "ts": "2026-12-29T01:00:51"
     }
   ],
   "repos": {

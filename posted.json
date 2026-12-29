@@ -382,7 +382,8 @@
       "Why does ChatGPT always pick 17?",
       "Two people tap Buy on the last ticket. Who gets it?",
       "Why does ChatGPT always agree with you?",
-      "Why does Claude Code use so many tokens?"
+      "Why does Claude Code use so many tokens?",
+      "Why do AI clocks always say 10:10?"
     ]
   },
   "uploads": [
@@ -8800,6 +8801,33 @@
       "linkedin_post_id": "6b33065e87798c4a5e6a431e",
       "archetype": "Explainer",
       "ts": "2026-12-29T01:00:51"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "Why do AI clocks always say 10:10?",
+      "title": "Why do AI clocks always say 10:10?",
+      "question": "why are ai generated images of clocks always set to 10 past 10",
+      "question_id": null,
+      "question_url": null,
+      "rescue": null,
+      "rescue_format": null,
+      "mode": "explainer",
+      "item": "05-clock-ten-past-ten",
+      "repo": null,
+      "repo_url": null,
+      "repo_stars": null,
+      "repo_replaces": null,
+      "youtube": "lcQUv6UL0dY",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b33686a2e0f5d2fa064c141",
+      "tiktok_caption": "Why do AI clocks always say 10:10?\n\nAsk an AI for a picture of a clock and it often comes back at ten past ten, even when you asked for another time. The likely reason is watch adverts. What time did yours draw?\n\n#ai #chatgpt #aiart #howitworks #tech",
+      "instagram": true,
+      "instagram_post_id": "6b3368757cf40506c88712c6",
+      "linkedin": true,
+      "linkedin_post_id": "6b33688128d8733306f35a5f",
+      "archetype": "Explainer",
+      "ts": "2026-12-29T07:59:35"
     }
   ],
   "repos": {

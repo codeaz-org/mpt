@@ -384,7 +384,8 @@
       "Why does ChatGPT always agree with you?",
       "Why does Claude Code use so many tokens?",
       "Why do AI clocks always say 10:10?",
-      "Can you trust the packages AI tells you to install?"
+      "Can you trust the packages AI tells you to install?",
+      "Why does Claude Code forget what you told it?"
     ]
   },
   "uploads": [
@@ -8856,6 +8857,33 @@
       "linkedin_post_id": "6b33e6df2a68e87cc66b9dec",
       "archetype": "Explainer",
       "ts": "2026-12-29T16:58:46"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "Why does Claude Code forget what you told it?",
+      "title": "Why does Claude Code forget what you told it?",
+      "question": "why does claude code forget what I told it",
+      "question_id": null,
+      "question_url": null,
+      "rescue": null,
+      "rescue_format": null,
+      "mode": "explainer",
+      "item": "07-claude-code-forgets",
+      "repo": null,
+      "repo_url": null,
+      "repo_stars": null,
+      "repo_replaces": null,
+      "youtube": "6ZN1sdr8b80",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b3437c7816c717eb758a5ef",
+      "tiktok_caption": "Why does Claude Code forget what you told it?\n\nWhen a long session fills up, the conversation is squeezed into a short summary, and early instructions can get lost. A rule in CLAUDE.md is loaded again. What did yours forget?\n\n#claudecode #vibecoding #ai #howitworks #buildinpublic",
+      "instagram": true,
+      "instagram_post_id": "6b3437d2f825697b22793399",
+      "linkedin": true,
+      "linkedin_post_id": "6b3437ddf825697b227935b3",
+      "archetype": "Explainer",
+      "ts": "2026-12-29T22:44:20"
     }
   ],
   "repos": {

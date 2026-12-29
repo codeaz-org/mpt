@@ -383,7 +383,8 @@
       "Two people tap Buy on the last ticket. Who gets it?",
       "Why does ChatGPT always agree with you?",
       "Why does Claude Code use so many tokens?",
-      "Why do AI clocks always say 10:10?"
+      "Why do AI clocks always say 10:10?",
+      "Can you trust the packages AI tells you to install?"
     ]
   },
   "uploads": [
@@ -8828,6 +8829,33 @@
       "linkedin_post_id": "6b33688128d8733306f35a5f",
       "archetype": "Explainer",
       "ts": "2026-12-29T07:59:35"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "Can you trust the packages AI tells you to install?",
+      "title": "Can you trust the packages AI tells you to install?",
+      "question": "can you trust chatgpt's package recommendations",
+      "question_id": null,
+      "question_url": null,
+      "rescue": null,
+      "rescue_format": null,
+      "mode": "explainer",
+      "item": "06-made-up-packages",
+      "repo": null,
+      "repo_url": null,
+      "repo_stars": null,
+      "repo_replaces": null,
+      "youtube": "HnfZT-KsD1Q",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b33e6c92a68e87cc66b90aa",
+      "tiktok_caption": "Can you trust the packages AI tells you to install?\n\nAI coding tools sometimes suggest packages that don't exist, and someone can register that name before you type it. Look the name up first. Has an AI ever sent you to a package that wasn't there?\n\n#vibecoding #ai #cybersecurity #claudecode #howitworks",
+      "instagram": true,
+      "instagram_post_id": "6b33e6d4131484acae10059f",
+      "linkedin": true,
+      "linkedin_post_id": "6b33e6df2a68e87cc66b9dec",
+      "archetype": "Explainer",
+      "ts": "2026-12-29T16:58:46"
     }
   ],
   "repos": {

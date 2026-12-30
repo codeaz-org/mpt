@@ -1,6 +1,6 @@
 # Video queue
 
-**4 videos waiting.** These go out first, one per run. The autopilot makes its own videos only when this list is empty.
+**7 videos waiting.** These go out first, one per run. The autopilot makes its own videos only when this list is empty.
 
 | # | Video | Goes out around (Romania) | |
 |---|---|---|---|
@@ -8,6 +8,9 @@
 | 2 | [Why did ChatGPT freak out over a seahorse emoji?](queue/explainers/12-seahorse-emoji) | Thu 31 Dec, 11:00 | [watch](https://github.com/codeaz-org/mpt/releases/download/queue-videos/12-seahorse-emoji-c21063f350.mp4) · [stills](queue/explainers/12-seahorse-emoji/preview.jpg) |
 | 3 | [An AI gave this $9 music player a new brain](queue/explainers/13-nine-dollar-player) | Thu 31 Dec, 19:00 | [watch](https://github.com/codeaz-org/mpt/releases/download/queue-videos/13-nine-dollar-player-7d0b3363d8.mp4) · [stills](queue/explainers/13-nine-dollar-player/preview.jpg) |
 | 4 | [Why does AI give you a different answer every time?](queue/explainers/14-same-question-twice) | Fri 1 Jan, 03:00 | [watch](https://github.com/codeaz-org/mpt/releases/download/queue-videos/14-same-question-twice-ab8199c818.mp4) · [stills](queue/explainers/14-same-question-twice/preview.jpg) |
+| 5 | [Why does an AI detector say AI wrote your text?](queue/explainers/15-ai-detector) | Fri 1 Jan, 11:00 | [watch](https://github.com/codeaz-org/mpt/releases/download/queue-videos/15-ai-detector-094ff44d49.mp4) · [stills](queue/explainers/15-ai-detector/preview.jpg) |
+| 6 | [An AI designed this robot arm. Now it moves chess pieces.](queue/explainers/16-robot-arm) | Fri 1 Jan, 19:00 | [watch](https://github.com/codeaz-org/mpt/releases/download/queue-videos/16-robot-arm-6ac49984c0.mp4) · [stills](queue/explainers/16-robot-arm/preview.jpg) |
+| 7 | [Why does AI cheat on tests when it writes code?](queue/explainers/17-cheats-on-tests) | Sat 2 Jan, 03:00 | [watch](https://github.com/codeaz-org/mpt/releases/download/queue-videos/17-cheats-on-tests-fc8679c7ad.mp4) · [stills](queue/explainers/17-cheats-on-tests/preview.jpg) |
 
 ## Published lately
 

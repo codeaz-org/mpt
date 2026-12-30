@@ -385,7 +385,8 @@
       "Why does Claude Code use so many tokens?",
       "Why do AI clocks always say 10:10?",
       "Can you trust the packages AI tells you to install?",
-      "Why does Claude Code forget what you told it?"
+      "Why does Claude Code forget what you told it?",
+      "How did an AI read the computer in a 1994 Jeep?"
     ]
   },
   "uploads": [
@@ -8884,6 +8885,33 @@
       "linkedin_post_id": "6b3437ddf825697b227935b3",
       "archetype": "Explainer",
       "ts": "2026-12-29T22:44:20"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "How did an AI read the computer in a 1994 Jeep?",
+      "title": "How did an AI read the computer in a 1994 Jeep?",
+      "question": "look what someone built with Claude Code: reading a 1994 Jeep's engine computer",
+      "question_id": null,
+      "question_url": null,
+      "rescue": null,
+      "rescue_format": null,
+      "mode": "explainer",
+      "item": "08-old-car-ai",
+      "repo": null,
+      "repo_url": null,
+      "repo_stars": null,
+      "repo_replaces": null,
+      "youtube": "WX3Y3smAeEo",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b34b4a6ee76f8b08e5c7621",
+      "tiktok_caption": "How did an AI read the computer in a 1994 Jeep?\n\nMuhammad Zulali wired a $3 chip to his 1994 Jeep and let Claude Code and Codex talk to its engine computer. This is his account, redrawn by us. Watch his video: https://www.youtube.com/watch?v=WPj3aQ-xxpI Changing a car's emissions software can be illegal, so check your local rules. What old machine would you plug an AI into?\n\n#claudecode #ai #arduino #cars #howitworks",
+      "instagram": true,
+      "instagram_post_id": "6b34b4b0ea7c68aecb021aea",
+      "linkedin": true,
+      "linkedin_post_id": "6b34b4bb816c717eb78670aa",
+      "archetype": "Explainer",
+      "ts": "2026-12-30T07:37:06"
     }
   ],
   "repos": {

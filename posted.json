@@ -387,7 +387,8 @@
       "Can you trust the packages AI tells you to install?",
       "Why does Claude Code forget what you told it?",
       "How did an AI read the computer in a 1994 Jeep?",
-      "Why do AI-built websites all look purple?"
+      "Why do AI-built websites all look purple?",
+      "Is it safe to let an AI read your email?"
     ]
   },
   "uploads": [
@@ -8940,6 +8941,33 @@
       "linkedin_post_id": "6b3535c71ce30ac4b7ff16e0",
       "archetype": "Explainer",
       "ts": "2026-12-30T16:47:42"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "Is it safe to let an AI read your email?",
+      "title": "Is it safe to let an AI read your email?",
+      "question": "is it safe to connect chatgpt to gmail",
+      "question_id": null,
+      "question_url": null,
+      "rescue": null,
+      "rescue_format": null,
+      "mode": "explainer",
+      "item": "10-ai-reads-email",
+      "repo": null,
+      "repo_url": null,
+      "repo_stars": null,
+      "repo_replaces": null,
+      "youtube": "Ze6kJFZeqxo",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b358a746fcef7f14c387d2f",
+      "tiktok_caption": "Is it safe to let an AI read your email?\n\nIn OpenAI's own test, an email with hidden orders made its AI agent send a resignation letter instead of an out-of-office reply. It's called prompt injection. Would you let an AI press send for you?\n\n#ai #chatgpt #cybersecurity #vibecoding #howitworks",
+      "instagram": true,
+      "instagram_post_id": "6b358a7f0ddb17bb3e1d1e1a",
+      "linkedin": true,
+      "linkedin_post_id": "6b358a8abb0f54f22d8d15bd",
+      "archetype": "Explainer",
+      "ts": "2026-12-30T22:49:03"
     }
   ],
   "repos": {

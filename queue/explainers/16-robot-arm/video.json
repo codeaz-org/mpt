@@ -10,15 +10,15 @@
   ],
   "music": "bright",
   "scenes": [
-    {"id": "ask", "say": "An AI designed this robot arm. And now it moves chess pieces."},
-    {"id": "who", "say": "Duann Scott says he has no real experience in robotics. So he told Claude Code what he wanted, in plain words."},
-    {"id": "carve", "say": "Claude didn't draw the parts. It worked out the forces, and the space each part could use. Then design software cut away the rest."},
-    {"id": "box", "say": "The first big print took 22 hours. And not one joint fit. Claude had planned around a plain box, not the real motor."},
+    {"id": "ask", "say": "An AI designed this robot arm. Now it moves chess pieces."},
+    {"id": "who", "say": "Duann Scott says he has no real robotics experience. He just told Claude Code what he wanted."},
+    {"id": "carve", "say": "Claude didn't draw the parts. It worked out the forces, and the space allowed. Then software cut away the rest."},
+    {"id": "box", "say": "The first big print took 22 hours. Not one joint fit. Claude had planned around a box, not the real motor.", "tail": 0.65},
     {"id": "brutal", "say": "Version eight passed its checks. But he threw it out, for looking square and brutal."},
     {"id": "tip", "say": "Version nine tipped under its own weight. So version ten turns on ball bearings."},
-    {"id": "see", "say": "A camera above the board finds the pieces. But at first, the arm thought it held one, when it held nothing."},
-    {"id": "game", "say": "After more fixes, he says, it played a game, moving both sides. It even castled.", "tail": 1.5},
-    {"id": "lesson", "say": "He blames most mistakes on two things. His unclear instructions. And guesses Claude never checked. So give it real measurements."},
+    {"id": "see", "say": "A camera above the board finds the pieces. But at first, it thought it held one, when it held nothing."},
+    {"id": "game", "say": "After more fixes, he says, it played a game, moving both sides. It even castled.", "tail": 1.1},
+    {"id": "lesson", "say": "He blames most mistakes on his unclear instructions, and guesses Claude never checked. So give it real measurements."},
     {"id": "end", "dur": 2.8}
   ]
 }

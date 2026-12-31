@@ -1,0 +1,24 @@
+{
+  "title": "Why does AI say it's fixed when it isn't?",
+  "description": "Your AI coding tool says \"fixed\". You try the app, and nothing changed. Often it only looked at the code, never at the running app. Anthropic's own guide for Claude Code says that with nothing to check, \"looks done\" is all it has to go on. How many times has your AI told you \"fixed\" today?",
+  "hashtags": ["#ai", "#vibecoding", "#lovable", "#claudecode", "#howitworks"],
+  "question": "why does Lovable say it fixed the bug when it didn't",
+  "sources": [
+    "The question, asked: https://www.hirelovableexperts.com/ai/lovable-says-fixed-but-its-not and people who report it: https://github.com/anthropics/claude-code/issues/89736 and https://github.com/anthropics/claude-code/issues/66054",
+    "Anthropic's guide for Claude Code, 'Give Claude a check to run': it stops when the work looks done; with nothing to run, 'looks done' is all it has to go on; a screenshot can be the check; ask for evidence: https://code.claude.com/docs/en/best-practices.md",
+    "Lovable's guide to browser testing: it can open the preview, click, fill in forms and take screenshots, mostly when you ask, because it is 'conservative by default': https://docs.lovable.dev/features/browser-testing.md"
+  ],
+  "music": "curious",
+  "scenes": [
+    {"id": "ask", "say": "Why does AI say the bug is fixed, when it clearly isn't?"},
+    {"id": "house", "say": "Think of a broken lamp upstairs, and an electrician in the basement. Your app is the lamp. The code is the wiring."},
+    {"id": "wire", "say": "Often, the AI only sees the wiring. It finds a loose wire, and connects it. That looks right. So it shouts, fixed!"},
+    {"id": "dark", "say": "But upstairs, it's still dark. The bulb was broken too. And nobody looked."},
+    {"id": "looks", "say": "Anthropic's own guide says it. With nothing to check, \"looks done\" is all Claude has to go on."},
+    {"id": "loop", "say": "So if you only say, still broken, it may just guess again. Another wire. Another fixed."},
+    {"id": "eyes", "say": "Give it eyes upstairs. Ask it to open the app, click the button, and take a screenshot."},
+    {"id": "light", "say": "Now it can see that the lamp is still dark. So it keeps going, until the light comes on."},
+    {"id": "proof", "say": "And when it tells you it's fixed, ask to see the picture."},
+    {"id": "end", "dur": 2.8}
+  ]
+}

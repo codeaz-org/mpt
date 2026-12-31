@@ -389,7 +389,8 @@
       "How did an AI read the computer in a 1994 Jeep?",
       "Why do AI-built websites all look purple?",
       "Is it safe to let an AI read your email?",
-      "This scanner didn't work on Linux. An AI wrote the missing driver."
+      "This scanner didn't work on Linux. An AI wrote the missing driver.",
+      "Why did ChatGPT freak out over a seahorse emoji?"
     ]
   },
   "uploads": [
@@ -8996,6 +8997,33 @@
       "linkedin_post_id": "6b3607620ddb17bb3e4c0fe3",
       "archetype": "Explainer",
       "ts": "2026-12-31T07:42:00"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "Why did ChatGPT freak out over a seahorse emoji?",
+      "title": "Why did ChatGPT freak out over a seahorse emoji?",
+      "question": "why do llms freak out over the seahorse emoji",
+      "question_id": null,
+      "question_url": null,
+      "rescue": null,
+      "rescue_format": null,
+      "mode": "explainer",
+      "item": "12-seahorse-emoji",
+      "repo": null,
+      "repo_url": null,
+      "repo_stars": null,
+      "repo_replaces": null,
+      "youtube": "jZskPnix5Vc",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b36898a5871fb99d5f6e362",
+      "tiktok_caption": "Why did ChatGPT freak out over a seahorse emoji?\n\nThere is no seahorse emoji. But ask for one, and AI chatbots sent fish, unicorns and dragons instead. The idea was right, there was just nothing to pick. Do you remember a seahorse emoji?\n\n#chatgpt #ai #emoji #howitworks #mandelaeffect",
+      "instagram": true,
+      "instagram_post_id": "6b3689941ce30ac4b793314e",
+      "linkedin": true,
+      "linkedin_post_id": "6b36899f897ea290662b9726",
+      "archetype": "Explainer",
+      "ts": "2026-12-31T16:57:35"
     }
   ],
   "repos": {

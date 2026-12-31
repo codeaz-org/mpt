@@ -390,7 +390,8 @@
       "Why do AI-built websites all look purple?",
       "Is it safe to let an AI read your email?",
       "This scanner didn't work on Linux. An AI wrote the missing driver.",
-      "Why did ChatGPT freak out over a seahorse emoji?"
+      "Why did ChatGPT freak out over a seahorse emoji?",
+      "An AI gave this $9 music player a new brain"
     ]
   },
   "uploads": [
@@ -9024,6 +9025,33 @@
       "linkedin_post_id": "6b36899f897ea290662b9726",
       "archetype": "Explainer",
       "ts": "2026-12-31T16:57:35"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "An AI gave this $9 music player a new brain",
+      "title": "An AI gave this $9 music player a new brain",
+      "question": "look what someone built with Claude Code: new software for a $9 music player with an undocumented chip",
+      "question_id": null,
+      "question_url": null,
+      "rescue": null,
+      "rescue_format": null,
+      "mode": "explainer",
+      "item": "13-nine-dollar-player",
+      "repo": null,
+      "repo_url": null,
+      "repo_stars": null,
+      "repo_replaces": null,
+      "youtube": "c2Q7NQhZPlA",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b36d9f17dc5efb273ea1291",
+      "tiktok_caption": "An AI gave this $9 music player a new brain\n\nJayden Milne had AI agents, first Codex and then Claude Code, move the free Rockbox system onto a $9 player whose chip he couldn't find online. This is his account, redrawn by us. Read it here: https://jayd.ml/2026/11/14/rockbox-on-yp3.html New software can break a device, so only try it on one you can lose. What old gadget would you give a new brain?\n\n#claudecode #ai #rockbox #gadgets #howitworks",
+      "instagram": true,
+      "instagram_post_id": "6b36d9fc7dc5efb273ea17f1",
+      "linkedin": true,
+      "linkedin_post_id": "6b36da07392b2fb2d3631e89",
+      "archetype": "Explainer",
+      "ts": "2026-12-31T22:40:29"
     }
   ],
   "repos": {

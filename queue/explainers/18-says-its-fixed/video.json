@@ -17,7 +17,7 @@
     {"id": "looks", "say": "Anthropic's own guide says it. With nothing to check, \"looks done\" is all Claude has to go on."},
     {"id": "loop", "say": "So if you only say, still broken, it may just guess again. Another wire. Another fixed."},
     {"id": "eyes", "say": "Give it eyes upstairs. Ask it to open the app, click the button, and take a screenshot."},
-    {"id": "light", "say": "Now it can see that the lamp is still dark. So it keeps going, until the light comes on."},
+    {"id": "light", "say": "Now it can see that the lamp is still dark. So it keeps going, until the light comes on.", "tail": 1.1},
     {"id": "proof", "say": "And when it tells you it's fixed, ask to see the picture."},
     {"id": "end", "dur": 2.8}
   ]

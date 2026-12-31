@@ -12,13 +12,13 @@
   "scenes": [
     {"id": "ask", "say": "This 3D game runs on a computer from 1982. And an AI helped write it."},
     {"id": "want", "say": "Jonathan Field wanted smooth 3D on a Commodore 64. Older tries, he says, tended to be slow and blocky."},
-    {"id": "tiles", "say": "First trick. Don't draw 32,000 dots. Fill the screen with a thousand small tiles."},
+    {"id": "tiles", "say": "First trick. Don't draw 32,000 dots. Use a thousand small tiles."},
     {"id": "pick", "say": "But which tiles? He says they sampled millions of views from a perfect copy of the maze, and kept about 240."},
     {"id": "mirror", "say": "Second trick, a mirror. It only works out the top half, then flips it. So the floor has to match the ceiling."},
     {"id": "hint", "say": "Third, it doesn't start from zero. The last picture is a hint, so it only hunts for the corners."},
     {"id": "who", "say": "So who did what? Field takes no credit for the code, tiny steps for the chip. The design was his."},
     {"id": "time", "say": "And 90 percent of his time, he says, went into building levels, and playing them."},
-    {"id": "fun", "say": "So an AI can do the typing. But is it fun? You still have to play it."},
+    {"id": "fun", "say": "So an AI can do the typing. But is it fun? You have to play it."},
     {"id": "end", "dur": 2.8}
   ]
 }

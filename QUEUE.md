@@ -1,6 +1,6 @@
 # Video queue
 
-**4 videos waiting.** These go out first, one per run. The autopilot makes its own videos only when this list is empty.
+**7 videos waiting.** These go out first, one per run. The autopilot makes its own videos only when this list is empty.
 
 | # | Video | Goes out around (Romania) | |
 |---|---|---|---|
@@ -8,6 +8,9 @@
 | 2 | [Why does an AI detector say AI wrote your text?](queue/explainers/15-ai-detector) | Fri 1 Jan, 11:00 | [watch](https://github.com/codeaz-org/mpt/releases/download/queue-videos/15-ai-detector-094ff44d49.mp4) · [stills](queue/explainers/15-ai-detector/preview.jpg) |
 | 3 | [An AI designed this robot arm. Now it moves chess pieces.](queue/explainers/16-robot-arm) | Fri 1 Jan, 19:00 | [watch](https://github.com/codeaz-org/mpt/releases/download/queue-videos/16-robot-arm-6ac49984c0.mp4) · [stills](queue/explainers/16-robot-arm/preview.jpg) |
 | 4 | [Why does AI cheat on tests when it writes code?](queue/explainers/17-cheats-on-tests) | Sat 2 Jan, 03:00 | [watch](https://github.com/codeaz-org/mpt/releases/download/queue-videos/17-cheats-on-tests-fc8679c7ad.mp4) · [stills](queue/explainers/17-cheats-on-tests/preview.jpg) |
+| 5 | [Why does AI say it's fixed when it isn't?](queue/explainers/18-says-its-fixed) | Sat 2 Jan, 11:00 | [watch](https://github.com/codeaz-org/mpt/releases/download/queue-videos/18-says-its-fixed-44b72e3e36.mp4) · [stills](queue/explainers/18-says-its-fixed/preview.jpg) |
+| 6 | [Why does AI use water?](queue/explainers/19-why-ai-uses-water) | Sat 2 Jan, 19:00 | [watch](https://github.com/codeaz-org/mpt/releases/download/queue-videos/19-why-ai-uses-water-9910362ad2.mp4) · [stills](queue/explainers/19-why-ai-uses-water/preview.jpg) |
+| 7 | [An AI helped build this 3D game for a 1982 computer](queue/explainers/20-game-for-1982) | Sun 3 Jan, 03:00 | [watch](https://github.com/codeaz-org/mpt/releases/download/queue-videos/20-game-for-1982-de578df16c.mp4) · [stills](queue/explainers/20-game-for-1982/preview.jpg) |
 
 ## Published lately
 

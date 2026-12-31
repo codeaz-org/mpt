@@ -1,0 +1,24 @@
+{
+  "title": "An AI helped build this 3D game for a 1982 computer",
+  "description": "Jonathan Field made LEST, a first-person 3D game for an unmodified Commodore 64, written with Claude in Claude Code. This is his account, redrawn by us with our own maze. His project: https://github.com/needlestack/lest-c64 What old machine would you bring back to life?",
+  "hashtags": ["#claudecode", "#ai", "#retrogaming", "#gamedev", "#howitworks"],
+  "question": "look what someone built with Claude Code: a smooth 3D game for an unmodified Commodore 64",
+  "sources": [
+    "The builder's own page: a 40 by 25 grid of characters making 160 by 200 dots, a character set built by sampling millions of frames, the mirrored scene, the hint from the previous frame, the search for corners, 'written with Claude (Anthropic) in Claude Code', and older 3D games tending to be under 10 frames a second and blocky: https://github.com/needlestack/lest-c64",
+    "The builder answering on Hacker News as jchamp: millions of views from a 'perfect' JavaScript version of the maze cut to about 240, no credit expected for the assembly code while the architecture and game design were his, and 90% of his time on level design and playtesting: https://news.ycombinator.com/item?id=50765708",
+    "Hackaday on the same techniques, 6 December 2026: https://hackaday.com/2026/12/06/3d-puzzle-game-for-c64-uses-every-optimization-there-is/"
+  ],
+  "music": "bright",
+  "scenes": [
+    {"id": "ask", "say": "This 3D game runs on a computer from 1982. And an AI helped write it."},
+    {"id": "want", "say": "Jonathan Field wanted smooth 3D on a Commodore 64. Older tries, he says, tended to be slow and blocky."},
+    {"id": "tiles", "say": "First trick. Don't draw 32,000 dots. Use a thousand small tiles."},
+    {"id": "pick", "say": "But which tiles? He says they sampled millions of views from a perfect copy of the maze, and kept about 240."},
+    {"id": "mirror", "say": "Second trick, a mirror. It only works out the top half, then flips it. So the floor has to match the ceiling."},
+    {"id": "hint", "say": "Third, it doesn't start from zero. The last picture is a hint, so it only hunts for the corners."},
+    {"id": "who", "say": "So who did what? Field takes no credit for the code, tiny steps for the chip. The design was his."},
+    {"id": "time", "say": "And 90 percent of his time, he says, went into building levels, and playing them."},
+    {"id": "fun", "say": "So an AI can do the typing. But is it fun? You have to play it."},
+    {"id": "end", "dur": 2.8}
+  ]
+}

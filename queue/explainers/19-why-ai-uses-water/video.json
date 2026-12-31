@@ -1,0 +1,26 @@
+{
+  "title": "Why does AI use water?",
+  "description": "AI runs on hot chips, and water often carries the heat away. But how much? One study said a small bottle for 10 to 50 answers. Google says five drops for a typical prompt. They tested different AI, in different years, and they did not count the same water. Which number had you heard?",
+  "hashtags": ["#ai", "#chatgpt", "#water", "#datacenter", "#howitworks"],
+  "question": "why does AI use water",
+  "sources": [
+    "The question, asked: https://easyaiguides.io/why-does-ai-use-water/ and https://www.yahoo.com/news/chatgpt-under-attack-water-does-182819703.html",
+    "Li, Yang, Islam and Ren, 'Making AI Less Thirsty': cooling by evaporation, a 500 ml bottle for roughly 10 to 50 medium answers of GPT-3, and in its US average 14.7 of 16.9 ml per request used off-site, for electricity: https://arxiv.org/html/2304.03271v5",
+    "Google, August 2025: 0.26 ml, or five drops, for the median Gemini Apps text prompt in May 2025 (500 / 0.26 is about 1,900). Training is left out: https://arxiv.org/pdf/2508.15734",
+    "Experts on what Google's figure leaves out, the water used to make the electricity: https://www.pcgamer.com/software/ai/theyre-just-hiding-the-critical-information-google-says-its-gemini-ai-sips-a-mere-five-drops-of-water-per-text-prompt-but-experts-disagree-with-its-findings/",
+    "Microsoft on sealed cooling loops, and the extra power they take: https://microsoft.com/en-us/microsoft-cloud/blog/2024/12/09/sustainable-by-design-next-generation-datacenters-consume-zero-water-for-cooling"
+  ],
+  "music": "calm",
+  "scenes": [
+    {"id": "ask", "say": "Why does AI use water? It's a computer, not a plant."},
+    {"id": "hot", "say": "Because every answer is worked out on chips, in a huge building. And those chips get very hot."},
+    {"id": "cool", "say": "In many of them, water carries the heat outside. There, some of it evaporates, the way sweat cools you down."},
+    {"id": "power", "say": "But there's a second tap. Many power stations need water too. In one study, that was most of it."},
+    {"id": "bottle", "say": "So how much is it? That study looked at an older AI, and said one small bottle, for ten to fifty answers."},
+    {"id": "drops", "say": "Google says five drops, for a typical prompt. So one bottle is enough for about 1,900."},
+    {"id": "gap", "say": "Why so far apart? Different AI, different year. And Google didn't count the power station."},
+    {"id": "loop", "say": "Some new data centers seal the water in a loop, and use it again and again. But that can take more power."},
+    {"id": "tap", "say": "So when you see a number, ask which tap they counted."},
+    {"id": "end", "dur": 2.8}
+  ]
+}

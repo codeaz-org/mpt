@@ -393,7 +393,8 @@
       "Why did ChatGPT freak out over a seahorse emoji?",
       "An AI gave this $9 music player a new brain",
       "Why does AI give you a different answer every time?",
-      "Why does an AI detector say AI wrote your text?"
+      "Why does an AI detector say AI wrote your text?",
+      "An AI designed this robot arm. Now it moves chess pieces."
     ]
   },
   "uploads": [
@@ -9108,6 +9109,33 @@
       "linkedin_post_id": "6b37dd10392b2fb2d3cc91c8",
       "archetype": "Explainer",
       "ts": "2027-01-01T17:05:42"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "An AI designed this robot arm. Now it moves chess pieces.",
+      "title": "An AI designed this robot arm. Now it moves chess pieces.",
+      "question": "look what someone built with Claude Code: a 3D printed robot arm that moves chess pieces",
+      "question_id": null,
+      "question_url": null,
+      "rescue": null,
+      "rescue_format": null,
+      "mode": "explainer",
+      "item": "16-robot-arm",
+      "repo": null,
+      "repo_url": null,
+      "repo_stars": null,
+      "repo_replaces": null,
+      "youtube": "LfYQl-gJyws",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b382c1e5871fb99d5aac864",
+      "tiktok_caption": "An AI designed this robot arm. Now it moves chess pieces.\n\nDuann Scott, who says he has no real experience in robotics, told Claude Code what he wanted in plain words. It took ten versions in 19 days. This is his account, redrawn by us. Read it here: https://cdfam.com/case-studies/claudebot/ and here: https://www.designforam.com/p/claudebot-an-ai-agent-designed-optimised What would you ask an AI to design?\n\n#claudecode #ai #robotics #3dprinting #howitworks",
+      "instagram": true,
+      "instagram_post_id": "6b382c2985d68a419c7473b7",
+      "linkedin": true,
+      "linkedin_post_id": "6b382c3485d68a419c74756d",
+      "archetype": "Explainer",
+      "ts": "2027-01-01T22:43:39"
     }
   ],
   "repos": {

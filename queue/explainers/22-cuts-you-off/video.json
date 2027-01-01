@@ -1,0 +1,26 @@
+{
+  "title": "Why does AI cut you off when you stop to think?",
+  "description": "You pause for a second, and the voice assistant starts answering. It has to guess when you are done, and many voice apps do it by timing the silence. Newer ones listen for how the sentence ends. OpenAI's own tip: tell it at the start to wait until you ask. Does it interrupt you too?",
+  "hashtags": ["#chatgpt", "#ai", "#voiceai", "#aiagents", "#howitworks"],
+  "question": "why does ChatGPT voice mode interrupt me when I pause",
+  "sources": [
+    "People asking: https://community.openai.com/t/feature-request-advanced-voice-mode-keeps-interrupting-me/962909 and, in July 2026, https://community.openai.com/t/chatgpt-live-voice-still-interupts-too-much-what-happened-to-hold-to-talk/1386172",
+    "OpenAI's guide for voice apps: the default splits speech by silence, for a length the developer sets; the semantic mode scores whether you are done, and waits longer when a sentence trails off: https://developers.openai.com/api/docs/guides/realtime-vad",
+    "OpenAI on the trade-off: guess too soon and the user gets cut off, too late and it feels sluggish; its newer voice has no separate turn detector: https://openai.com/index/continuous-voice-interaction-with-gpt-live",
+    "OpenAI's help page: long pauses and background sounds can still make it respond; you can say 'Wait until I ask you to respond': https://help.openai.com/en/articles/20001274-gpt-live-faq",
+    "Levinson and Torreira, 2015: gaps between people's turns average around 200 milliseconds, and listeners predict the end of a turn: https://pmc.ncbi.nlm.nih.gov/articles/PMC4464110"
+  ],
+  "music": "bright",
+  "scenes": [
+    {"id": "ask", "say": "Why does AI cut you off when you stop to think?"},
+    {"id": "train", "say": "Picture your words as little wagons, rolling past a crossing. The AI waits behind the gate."},
+    {"id": "quiet", "say": "But when are you done? Many voice apps just time the silence."},
+    {"id": "go", "say": "Say, half a second of quiet. It thinks you've finished. And off it goes."},
+    {"id": "crash", "say": "But you were only thinking. And here comes the rest of your sentence."},
+    {"id": "slow", "say": "So why not wait longer? Because then every answer feels slow. People leave about a fifth of a second."},
+    {"id": "human", "say": "We can do that because we don't wait for silence. We hear the end coming."},
+    {"id": "newer", "say": "Newer voices try this too. If you trail off, they wait. If you sound finished, they go."},
+    {"id": "tell", "say": "Long pauses and noise can still fool them. So say it first: wait until I ask you to respond."},
+    {"id": "end", "dur": 2.8}
+  ]
+}

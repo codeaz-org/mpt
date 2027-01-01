@@ -1,0 +1,25 @@
+{
+  "title": "An AI helped find this little world beyond Pluto",
+  "description": "Joshua Wolk, who calls himself an amateur, found a dwarf planet candidate in public telescope data with Claude, Will DePue and Luke Farritor. Astronomer Mario Juric checked the find. This is Wolk's account, redrawn by us; the paths and star fields are examples. His story: https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate Where would you look?",
+  "hashtags": ["#claude", "#ai", "#space", "#astronomy", "#howitworks"],
+  "question": "look what someone did with Claude: a new world twice as far out as Pluto, found in public telescope photos",
+  "sources": [
+    "Wolk's own account, 11 November 2026, updated 11 December: traces in Rubin's 2025 data in a crowded strip of the Milky Way, a week without more evidence, a newer Claude model that spotted a bug in the orbit code, about 50 billion orbits tested and one hit, 13 archive images from 2013 to 2019, about 590 km wide if it reflects as much light as similar bodies, shape unknown, verified by Mario Juric, now designated 2017 HT119: https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+    "Wolk on Hacker News: he calls himself an amateur, suggested looking where the surveys had not, and Claude checked the literature and found that this was the noisy galactic plane: https://news.ycombinator.com/item?id=50693649",
+    "The Minor Planet Center's circular for 2017 HT119: https://www.minorplanetcenter.net/mpec/K26/K26X26.html",
+    "How finding an object in older images works, and why a few weeks of sightings leave the orbit open: https://arxiv.org/html/2611.38833v1"
+  ],
+  "music": "calm",
+  "scenes": [
+    {"id": "ask", "say": "This little world is twice as far away as Pluto. A small team found it, with help from an AI."},
+    {"id": "idea", "say": "Joshua Wolk calls himself an amateur. His idea: look where the big searches didn't. Claude read up, he says, and found the place. The crowded Milky Way."},
+    {"id": "dots", "say": "There, in photos from a giant telescope in Chile, one dot moved. Stars stay put."},
+    {"id": "paths", "say": "But a few dots can fit billions of different paths. Older photos tell you which."},
+    {"id": "back", "say": "So you run the paths back in time, and check old photos there. For a week, he says, nothing."},
+    {"id": "bug", "say": "Then a newer Claude model spotted a bug in the orbit code. He doesn't say what it was."},
+    {"id": "hit", "say": "They fixed it, and tested about 50 billion paths. One fit. It was in 13 old photos."},
+    {"id": "size", "say": "It's maybe 590 kilometers wide. Is it round, like a dwarf planet? Nobody knows yet."},
+    {"id": "take", "say": "Those photos were public for years. Somebody had to ask where nobody was looking."},
+    {"id": "end", "dur": 2.8}
+  ]
+}

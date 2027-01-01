@@ -1,0 +1,25 @@
+{
+  "title": "Why doesn't ChatGPT know what time it is?",
+  "description": "Your microwave knows the time. The AI often doesn't, because it only sees what somebody sends it. OpenAI says its models have no built-in access to the current time, so the app, a tool, or you have to tell them. Has an AI ever been sure about the wrong day?",
+  "hashtags": ["#chatgpt", "#ai", "#claude", "#vibecoding", "#howitworks"],
+  "question": "why doesn't ChatGPT know what time it is",
+  "sources": [
+    "The question, asked on OpenAI's forum in June 2026, and OpenAI support's answer that models don't know the time by themselves and need the app, a system prompt or a tool to tell them: https://community.openai.com/t/feature-request-know-the-actual-time/1382594",
+    "The Verge, 'Why can't ChatGPT tell time?': OpenAI's spokesperson says the models have no built-in access to the current time; with Search on, it can look: https://www.theverge.com/report/829137/openai-chatgpt-time-date",
+    "'Why ChatGPT by API doesn't know today's date?': an OpenAI employee says ChatGPT adds today's date to its system prompt, and that developers can do the same: https://community.openai.com/t/why-chatgpt-by-api-doesnt-know-todays-date/449761",
+    "Building with it: send the date as text, in the user's time zone: https://fly.io/phoenix-files/chatgpt-doesnt-know-what-day-it-is/",
+    "A Claude Code user on the time between messages, which the model is not shown: https://github.com/anthropics/claude-code/issues/93110"
+  ],
+  "music": "curious",
+  "scenes": [
+    {"id": "ask", "say": "Why doesn't ChatGPT know what time it is? Even your microwave knows."},
+    {"id": "sub", "say": "Picture a submarine. No windows. No clock. That's where the AI lives."},
+    {"id": "books", "say": "It learned from a huge pile of text, loaded in the harbor. Then the hatch closed."},
+    {"id": "tube", "say": "Now, news only comes down this tube. Your message. And a note the app slips in."},
+    {"id": "note", "say": "OpenAI has said ChatGPT's note includes today's date. So it can know the day, and still guess the hour."},
+    {"id": "gap", "say": "Now leave, and come back two days later. Unless someone writes that down, the AI can't tell."},
+    {"id": "look", "say": "Some chats can go up and look, with a tool like web search. Then it can get the time right."},
+    {"id": "build", "say": "Building your own AI app? Often, nobody writes that note but you. So send the date, the time, and the time zone."},
+    {"id": "end", "dur": 2.8}
+  ]
+}

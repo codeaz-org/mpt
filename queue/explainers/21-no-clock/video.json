@@ -17,9 +17,9 @@
     {"id": "books", "say": "It learned from a huge pile of text, loaded in the harbor. Then the hatch closed."},
     {"id": "tube", "say": "Now, news only comes down this tube. Your message. And a note the app slips in."},
     {"id": "note", "say": "OpenAI has said ChatGPT's note includes today's date. So it can know the day, and still guess the hour."},
-    {"id": "gap", "say": "Now leave, and come back two days later. Unless someone writes that down, the AI can't tell."},
+    {"id": "gap", "say": "Now leave, and come back two days later. Unless someone writes that down, the AI can't tell.", "tail": 0.8},
     {"id": "look", "say": "Some chats can go up and look, with a tool like web search. Then it can get the time right."},
-    {"id": "build", "say": "Building your own AI app? Often, nobody writes that note but you. So send the date, the time, and the time zone."},
+    {"id": "build", "say": "Building your own AI app? Often, nobody writes that note but you. So send the date, the time, and the time zone.", "tail": 1.6},
     {"id": "end", "dur": 2.8}
   ]
 }

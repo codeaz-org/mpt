@@ -11,11 +11,11 @@
   ],
   "music": "calm",
   "scenes": [
-    {"id": "ask", "say": "This little world is twice as far away as Pluto. A small team found it, with help from an AI."},
+    {"id": "ask", "say": "This little world is twice as far as Pluto. A small team found it, with help from an AI."},
     {"id": "idea", "say": "Joshua Wolk calls himself an amateur. His idea: look where the big searches didn't. Claude read up, he says, and found the place. The crowded Milky Way."},
     {"id": "dots", "say": "There, in photos from a giant telescope in Chile, one dot moved. Stars stay put."},
     {"id": "paths", "say": "But a few dots can fit billions of different paths. Older photos tell you which."},
-    {"id": "back", "say": "So you run the paths back in time, and check old photos there. For a week, he says, nothing."},
+    {"id": "back", "say": "So run the paths back in time, and check old photos there. For a week, he says, nothing."},
     {"id": "bug", "say": "Then a newer Claude model spotted a bug in the orbit code. He doesn't say what it was."},
     {"id": "hit", "say": "They fixed it, and tested about 50 billion paths. One fit. It was in 13 old photos."},
     {"id": "size", "say": "It's maybe 590 kilometers wide. Is it round, like a dwarf planet? Nobody knows yet."},

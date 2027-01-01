@@ -391,7 +391,8 @@
       "Is it safe to let an AI read your email?",
       "This scanner didn't work on Linux. An AI wrote the missing driver.",
       "Why did ChatGPT freak out over a seahorse emoji?",
-      "An AI gave this $9 music player a new brain"
+      "An AI gave this $9 music player a new brain",
+      "Why does AI give you a different answer every time?"
     ]
   },
   "uploads": [
@@ -9052,6 +9053,33 @@
       "linkedin_post_id": "6b36da07392b2fb2d3631e89",
       "archetype": "Explainer",
       "ts": "2026-12-31T22:40:29"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "Why does AI give you a different answer every time?",
+      "title": "Why does AI give you a different answer every time?",
+      "question": "why does the answer vary for the same question asked multiple times",
+      "question_id": null,
+      "question_url": null,
+      "rescue": null,
+      "rescue_format": null,
+      "mode": "explainer",
+      "item": "14-same-question-twice",
+      "repo": null,
+      "repo_url": null,
+      "repo_stars": null,
+      "repo_replaces": null,
+      "youtube": "iT9g_sUgjKU",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b375c061ce30ac4b7e75aba",
+      "tiktok_caption": "Why does AI give you a different answer every time?\n\nPart of it is luck, added on purpose. But one lab turned the luck off, asked the same question 1,000 times, and still got 80 different answers. Did two answers from an AI ever contradict each other for you?\n\n#ai #chatgpt #claudeai #vibecoding #howitworks",
+      "instagram": true,
+      "instagram_post_id": "6b375c114ded4d9c91d38e2a",
+      "linkedin": true,
+      "linkedin_post_id": "6b375c1c7dc5efb2731a6369",
+      "archetype": "Explainer",
+      "ts": "2027-01-01T07:55:37"
     }
   ],
   "repos": {

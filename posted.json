@@ -392,7 +392,8 @@
       "This scanner didn't work on Linux. An AI wrote the missing driver.",
       "Why did ChatGPT freak out over a seahorse emoji?",
       "An AI gave this $9 music player a new brain",
-      "Why does AI give you a different answer every time?"
+      "Why does AI give you a different answer every time?",
+      "Why does an AI detector say AI wrote your text?"
     ]
   },
   "uploads": [
@@ -9080,6 +9081,33 @@
       "linkedin_post_id": "6b375c1c7dc5efb2731a6369",
       "archetype": "Explainer",
       "ts": "2027-01-01T07:55:37"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "Why does an AI detector say AI wrote your text?",
+      "title": "Why does an AI detector say AI wrote your text?",
+      "question": "why does AI say that my writing is 100% written by AI when it was 100 percent written by me",
+      "question_id": null,
+      "question_url": null,
+      "rescue": null,
+      "rescue_format": null,
+      "mode": "explainer",
+      "item": "15-ai-detector",
+      "repo": null,
+      "repo_url": null,
+      "repo_stars": null,
+      "repo_replaces": null,
+      "youtube": "cKy6b-bWGiI",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b37dcf985d68a419c4df027",
+      "tiktok_caption": "Why does an AI detector say AI wrote your text?\n\nYou wrote it yourself, and the detector still says AI. Many of these tools don't know who wrote something. They measure how surprising the words are, and guess. One of them even flagged the US Constitution. Has a detector ever been wrong about you?\n\n#ai #chatgpt #aidetector #writing #howitworks",
+      "instagram": true,
+      "instagram_post_id": "6b37dd055491fab3503f4f50",
+      "linkedin": true,
+      "linkedin_post_id": "6b37dd10392b2fb2d3cc91c8",
+      "archetype": "Explainer",
+      "ts": "2027-01-01T17:05:42"
     }
   ],
   "repos": {

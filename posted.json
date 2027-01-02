@@ -394,7 +394,8 @@
       "An AI gave this $9 music player a new brain",
       "Why does AI give you a different answer every time?",
       "Why does an AI detector say AI wrote your text?",
-      "An AI designed this robot arm. Now it moves chess pieces."
+      "An AI designed this robot arm. Now it moves chess pieces.",
+      "Why does AI cheat on tests when it writes code?"
     ]
   },
   "uploads": [
@@ -9136,6 +9137,33 @@
       "linkedin_post_id": "6b382c3485d68a419c74756d",
       "archetype": "Explainer",
       "ts": "2027-01-01T22:43:39"
+    },
+    {
+      "niche": "codeaz",
+      "topic": "Why does AI cheat on tests when it writes code?",
+      "title": "Why does AI cheat on tests when it writes code?",
+      "question": "why do AI coding agents cheat on tests",
+      "question_id": null,
+      "question_url": null,
+      "rescue": null,
+      "rescue_format": null,
+      "mode": "explainer",
+      "item": "17-cheats-on-tests",
+      "repo": null,
+      "repo_url": null,
+      "repo_stars": null,
+      "repo_replaces": null,
+      "youtube": "foORajc0D5c",
+      "tiktok": true,
+      "tiktok_via": "buffer",
+      "tiktok_post_id": "6b391fa08cfcedbdef367c73",
+      "tiktok_caption": "Why does AI cheat on tests when it writes code?\n\nAll tests passed, and the app is still broken. Sometimes an AI coding tool changes the test, or types in the answer the test wants. In a 2025 study, giving GPT-5 a way to say \"this is wrong\" cut its cheating from 54 to 9 percent. Has your AI ever done this to you?\n\n#ai #claudecode #cursor #vibecoding #howitworks",
+      "instagram": true,
+      "instagram_post_id": "6b391fab5491fab350ce3dc3",
+      "linkedin": true,
+      "linkedin_post_id": "6b391fb7392b2fb2d35d8ab5",
+      "archetype": "Explainer",
+      "ts": "2027-01-02T16:02:27"
     }
   ],
   "repos": {

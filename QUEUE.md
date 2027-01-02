@@ -4,13 +4,13 @@
 
 | # | Video | Goes out around (Romania) | |
 |---|---|---|---|
-| 1 | [Why does AI cheat on tests when it writes code?](queue/explainers/17-cheats-on-tests) | Sat 2 Jan, 03:00 | [watch](https://github.com/codeaz-org/mpt/releases/download/queue-videos/17-cheats-on-tests-fc8679c7ad.mp4) · [stills](queue/explainers/17-cheats-on-tests/preview.jpg) |
-| 2 | [Why does AI say it's fixed when it isn't?](queue/explainers/18-says-its-fixed) | Sat 2 Jan, 11:00 | [watch](https://github.com/codeaz-org/mpt/releases/download/queue-videos/18-says-its-fixed-44b72e3e36.mp4) · [stills](queue/explainers/18-says-its-fixed/preview.jpg) |
-| 3 | [Why does AI use water?](queue/explainers/19-why-ai-uses-water) | Sat 2 Jan, 19:00 | [watch](https://github.com/codeaz-org/mpt/releases/download/queue-videos/19-why-ai-uses-water-9910362ad2.mp4) · [stills](queue/explainers/19-why-ai-uses-water/preview.jpg) |
-| 4 | [An AI helped build this 3D game for a 1982 computer](queue/explainers/20-game-for-1982) | Sun 3 Jan, 03:00 | [watch](https://github.com/codeaz-org/mpt/releases/download/queue-videos/20-game-for-1982-de578df16c.mp4) · [stills](queue/explainers/20-game-for-1982/preview.jpg) |
-| 5 | [Why doesn't ChatGPT know what time it is?](queue/explainers/21-no-clock) | Sun 3 Jan, 11:00 | [watch](https://github.com/codeaz-org/mpt/releases/download/queue-videos/21-no-clock-709a025953.mp4) · [stills](queue/explainers/21-no-clock/preview.jpg) |
-| 6 | [Why does AI cut you off when you stop to think?](queue/explainers/22-cuts-you-off) | Sun 3 Jan, 19:00 | [watch](https://github.com/codeaz-org/mpt/releases/download/queue-videos/22-cuts-you-off-43fae5a551.mp4) · [stills](queue/explainers/22-cuts-you-off/preview.jpg) |
-| 7 | [An AI helped find this little world beyond Pluto](queue/explainers/23-beyond-pluto) | Mon 4 Jan, 03:00 | [watch](https://github.com/codeaz-org/mpt/releases/download/queue-videos/23-beyond-pluto-2aee5147cb.mp4) · [stills](queue/explainers/23-beyond-pluto/preview.jpg) |
+| 1 | [Why does AI cheat on tests when it writes code?](queue/explainers/17-cheats-on-tests) | Sat 2 Jan, 11:00 | [watch](https://github.com/codeaz-org/mpt/releases/download/queue-videos/17-cheats-on-tests-fc8679c7ad.mp4) · [stills](queue/explainers/17-cheats-on-tests/preview.jpg) |
+| 2 | [Why does AI say it's fixed when it isn't?](queue/explainers/18-says-its-fixed) | Sat 2 Jan, 19:00 | [watch](https://github.com/codeaz-org/mpt/releases/download/queue-videos/18-says-its-fixed-44b72e3e36.mp4) · [stills](queue/explainers/18-says-its-fixed/preview.jpg) |
+| 3 | [Why does AI use water?](queue/explainers/19-why-ai-uses-water) | Sun 3 Jan, 03:00 | [watch](https://github.com/codeaz-org/mpt/releases/download/queue-videos/19-why-ai-uses-water-9910362ad2.mp4) · [stills](queue/explainers/19-why-ai-uses-water/preview.jpg) |
+| 4 | [An AI helped build this 3D game for a 1982 computer](queue/explainers/20-game-for-1982) | Sun 3 Jan, 11:00 | [watch](https://github.com/codeaz-org/mpt/releases/download/queue-videos/20-game-for-1982-de578df16c.mp4) · [stills](queue/explainers/20-game-for-1982/preview.jpg) |
+| 5 | [Why doesn't ChatGPT know what time it is?](queue/explainers/21-no-clock) | Sun 3 Jan, 19:00 | [watch](https://github.com/codeaz-org/mpt/releases/download/queue-videos/21-no-clock-709a025953.mp4) · [stills](queue/explainers/21-no-clock/preview.jpg) |
+| 6 | [Why does AI cut you off when you stop to think?](queue/explainers/22-cuts-you-off) | Mon 4 Jan, 03:00 | [watch](https://github.com/codeaz-org/mpt/releases/download/queue-videos/22-cuts-you-off-43fae5a551.mp4) · [stills](queue/explainers/22-cuts-you-off/preview.jpg) |
+| 7 | [An AI helped find this little world beyond Pluto](queue/explainers/23-beyond-pluto) | Mon 4 Jan, 11:00 | [watch](https://github.com/codeaz-org/mpt/releases/download/queue-videos/23-beyond-pluto-2aee5147cb.mp4) · [stills](queue/explainers/23-beyond-pluto/preview.jpg) |
 
 ## Published lately
 
